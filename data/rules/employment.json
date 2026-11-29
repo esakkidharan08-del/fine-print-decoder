@@ -1,0 +1,318 @@
+[
+  {
+    "id": "EMP_NOTICE_UNPAID_SERVE",
+    "docTypes": [
+      "employment"
+    ],
+    "family": "notice",
+    "severity": "high",
+    "weight": 12,
+    "playbookId": "unpaid-notice-squeeze",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "notice\\s+period[^.]{0,80}?(?:must|shall|has\\s+to)[^.]{0,40}?(?:be\\s+)?served",
+        "(?:cannot|can\\s+not|may\\s+not|not\\s+allowed\\s+to)\\s+(?:buy\\s+out|buyout|pay\\s+in\\s+lieu)",
+        "(?:no|without)\\s+(?:any\\s+)?(?:buy\\s*out|buyout|payment\\s+in\\s+lieu)",
+        "notice\\s+period[^.]{0,60}?(?:mandatory|compulsory)"
+      ],
+      "noneOf": [
+        "(?:may|can|allowed\\s+to)\\s+pay\\s+in\\s+lieu",
+        "buy\\s*out(?:is\\s+)?(?:allowed|permitted|available)",
+        "notice\\s+period[^.]{0,60}?(?:can|may)\\s+be\\s+bought\\s+out"
+      ]
+    }
+  },
+  {
+    "id": "EMP_NOTICE_LONG",
+    "docTypes": [
+      "employment"
+    ],
+    "family": "notice",
+    "severity": "high",
+    "weight": 13,
+    "playbookId": "unpaid-notice-squeeze",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "\\bnotice\\b"
+      ]
+    },
+    "numeric": {
+      "extract": "days",
+      "pattern": "(?:(?<=notice[^.]{0,120}?)|(?=[0-9]+(?:\\.[0-9]+)?\\s*days?[^.]{0,60}?notice))([0-9]+(?:\\.[0-9]+)?)\\s*days?",
+      "compare": "gt",
+      "value": 60,
+      "label": "days"
+    }
+  },
+  {
+    "id": "EMP_BOND_HARSH",
+    "docTypes": [
+      "employment"
+    ],
+    "family": "bond",
+    "severity": "critical",
+    "weight": 18,
+    "playbookId": "bond-handcuffs",
+    "kind": "present",
+    "evaluator": "employment-bond"
+  },
+  {
+    "id": "EMP_NONCOMPETE_BROAD",
+    "docTypes": [
+      "employment"
+    ],
+    "family": "noncompete",
+    "severity": "critical",
+    "weight": 17,
+    "playbookId": "variable-pay-mirage",
+    "kind": "present",
+    "evaluator": "employment-noncompete"
+  },
+  {
+    "id": "EMP_NONSOLICIT_BROAD",
+    "docTypes": [
+      "employment"
+    ],
+    "family": "nonsolicit",
+    "severity": "high",
+    "weight": 11,
+    "playbookId": "bond-handcuffs",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "(?:shall\\s+not|will\\s+not|may\\s+not|agrees\\s+not\\s+to)[^.]{0,60}?solicit[^.]{0,80}?(?:clients?|customers?|employees?|staff|colleagues?)",
+        "solicit[^.]{0,40}?(?:clients?|customers?|employees?|staff)[^.]{0,60}?(?:during|after|for\\s+a\\s+period)",
+        "(?:non[-\\s]?solicit|non[-\\s]?solicitation)[^.]{0,80}?(?:any|all)(?:clients?|customers?|employees?)"
+      ],
+      "noneOf": [
+        "(?:only\\s+)?(?:specific|named|identified|particular)\\s+(?:clients?|customers?)[^.]{0,40}?only",
+        "(?:narrowly|strictly)\\s+limited",
+        "limited\\s+to(?:the\\s+)?(?:clients?|customers?)[^.]{0,40}?(?:worked\\s+with|dealt\\s+with)"
+      ]
+    }
+  },
+  {
+    "id": "EMP_VARIABLE_PAY_DISCRETION",
+    "docTypes": [
+      "employment"
+    ],
+    "family": "variable-pay",
+    "severity": "high",
+    "weight": 13,
+    "playbookId": "variable-pay-mirage",
+    "kind": "present",
+    "evaluator": "employment-variable-pay"
+  },
+  {
+    "id": "EMP_PROBATION_EXTEND",
+    "docTypes": [
+      "employment"
+    ],
+    "family": "probation",
+    "severity": "caution",
+    "weight": 8,
+    "playbookId": "probation-trapdoor",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "probation[^.]{0,80}?(?:may|can|shall\\s+be|is\\s+liable\\s+to\\s+be)[^.]{0,40}?(?:extend|renew)",
+        "(?:extend|extension)[^.]{0,60}?probation",
+        "(?:further|additional)\\s+extension[^.]{0,60}?(?:discretion|company|management)"
+      ],
+      "noneOf": [
+        "(?:maximum|total|aggregate)\\s+probation",
+        "probation[^.]{0,40}?(?:shall\\s+not\\s+exceed|capped\\s+at|limited\\s+to)[^.]{0,40}?[0-9]+"
+      ]
+    }
+  },
+  {
+    "id": "EMP_SALARY_WITHHOLD",
+    "docTypes": [
+      "employment"
+    ],
+    "family": "salary-withholding",
+    "severity": "critical",
+    "weight": 16,
+    "playbookId": "salary-clawback",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "(?:salary|wages?|pay)[^.]{0,80}?(?:may|can|will)\\s+be\\s+withheld",
+        "(?:company|employer|management)[^.]{0,80}?(?:withhold|hold\\s+back)[^.]{0,60}?(?:salary|wages?|pay)",
+        "(?:deduct|deduction)[^.]{0,60}?(?:from\\s+)?(?:salary|wages?)[^.]{0,60}?without(?:any\\s+)?(?:notice|intimation|consent)"
+      ],
+      "noneOf": [
+        "(?:withhold|deduct)[^.]{0,80}?(?:as\\s+per(?:statutory|applicable)\\s+law|statutory\\s+deductions?)"
+      ]
+    }
+  },
+  {
+    "id": "EMP_CLAWBACK",
+    "docTypes": [
+      "employment"
+    ],
+    "family": "clawback",
+    "severity": "high",
+    "weight": 12,
+    "playbookId": "salary-clawback",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "(?:recover|recovery|reimburse)[^.]{0,80}?(?:training(?:cost|expense)|joining\\s+bonus|signing\\s+bonus)",
+        "claw\\s*back",
+        "(?:repay|repayment|return)[^.]{0,80}?(?:joining\\s+bonus|signing\\s+bonus|training(?:cost|expense))"
+      ]
+    },
+    "excludeIfAny": [
+      "\\bservice\\s+bond\\b",
+      "\\bbond\\s+amount\\b",
+      "\\btraining\\s+bond\\b",
+      "\\bminimum\\s+service\\b"
+    ]
+  },
+  {
+    "id": "EMP_UNILATERAL_POLICY",
+    "docTypes": [
+      "employment"
+    ],
+    "family": "policy-changes",
+    "severity": "high",
+    "weight": 11,
+    "playbookId": "unilateral-change-switch",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "(?:modify|amend|change|revise)[^.]{0,80}?(?:polic|rules?|guidelines?|handbook)[^.]{0,80}?(?:at\\s+any\\s+time|without(?:any\\s+)?(?:prior\\s+)?(?:notice|consent|approval))",
+        "(?:company|employer|management)[^.]{0,80}?(?:may|can|reserves?\\s+the\\s+right\\s+to)[^.]{0,60}?(?:modify|amend|change)[^.]{0,60}?(?:polic|rules?)",
+        "(?:polic|rules?)[^.]{0,60}?(?:subject\\s+to\\s+change|may\\s+be\\s+changed)[^.]{0,60}?(?:sole\\s+discretion|at\\s+any\\s+time)"
+      ],
+      "noneOf": [
+        "with(?:prior\\s+)?(?:written\\s+)?consent\\s+of(?:the\\s+)?employee",
+        "after(?:consulting|consultation\\s+with)(?:the\\s+)?employees?"
+      ]
+    }
+  },
+  {
+    "id": "EMP_IP_OVERREACH",
+    "docTypes": [
+      "employment"
+    ],
+    "family": "ip",
+    "severity": "high",
+    "weight": 11,
+    "playbookId": "ip-grab",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "(?:all|any)\\s+inventions?[^.]{0,120}?(?:personal|outside(?:working|office)\\s+hours|before(?:joining|employment))",
+        "(?:assign|transfer)[^.]{0,80}?(?:all|any)[^.]{0,40}?(?:intellectual\\s+property|ip\\s+rights)",
+        "(?:work\\s+product|inventions?)[^.]{0,80}?(?:outside(?:working|office)\\s+hours|during(?:personal|own)\\s+time)",
+        "(?:intellectual\\s+property|ip)[^.]{0,80}?(?:created|developed)[^.]{0,60}?(?:outside|personal)"
+      ],
+      "noneOf": [
+        "(?:related|relating)\\s+to(?:the\\s+)?employment",
+        "created(?:by|for)(?:the\\s+)?(?:employee|you)[^.]{0,60}?(?:in\\s+the\\s+course\\s+of|for\\s+the\\s+company)",
+        "work\\s+created\\s+for(?:the\\s+)?company"
+      ]
+    }
+  },
+  {
+    "id": "EMP_RELOCATION_TRANSFER",
+    "docTypes": [
+      "employment"
+    ],
+    "family": "relocation",
+    "severity": "caution",
+    "weight": 7,
+    "playbookId": "relocation-reroute",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "(?:transfer|relocate|post)[^.]{0,80}?(?:to\\s+)?any(?:location|place|city|office|site)",
+        "(?:relocate|transfer)[^.]{0,80}?without(?:the\\s+)?(?:employee'?s\\s+)?(?:prior\\s+)?(?:written\\s+)?consent",
+        "(?:company|employer)[^.]{0,80}?(?:may|can|reserves?\\s+the\\s+right\\s+to)[^.]{0,60}?(?:transfer|relocate)[^.]{0,60}?(?:at\\s+its(?:sole\\s+)?discretion)"
+      ],
+      "noneOf": [
+        "with(?:the\\s+)?(?:employee'?s\\s+)?(?:prior\\s+)?(?:written\\s+)?consent",
+        "within(?:the\\s+)?same(?:city|office|location)"
+      ]
+    }
+  },
+  {
+    "id": "EMP_DOCUMENT_RETENTION",
+    "docTypes": [
+      "employment"
+    ],
+    "family": "documents",
+    "severity": "high",
+    "weight": 10,
+    "playbookId": "document-hostage",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "original(?:documents?|certificates?)[^.]{0,80}?(?:retained|held|kept|withheld)\\s+by(?:the\\s+)?(?:company|employer)",
+        "(?:company|employer)[^.]{0,80}?(?:retain|hold|keep|withhold)[^.]{0,60}?original(?:documents?|certificates?)",
+        "(?:will\\s+not|shall\\s+not|won'?t)\\s+return[^.]{0,60}?original(?:documents?|certificates?)",
+        "(?:certificates?|documents?)[^.]{0,60}?(?:held|kept)\\s+by(?:the\\s+)?company"
+      ],
+      "noneOf": [
+        "returned(?:to\\s+the\\s+employee\\s+)?(?:on|upon)(?:exit|separation|termination|request)",
+        "return(?:the\\s+)?original(?:documents?|certificates?)(?:on|upon|within)"
+      ]
+    }
+  },
+  {
+    "id": "EMP_FNF_DELAY",
+    "docTypes": [
+      "employment"
+    ],
+    "family": "final-settlement",
+    "severity": "high",
+    "weight": 12,
+    "playbookId": "full-final-delay",
+    "kind": "present",
+    "evaluator": "employment-fnf"
+  },
+  {
+    "id": "EMP_NO_GRIEVANCE",
+    "docTypes": [
+      "employment"
+    ],
+    "family": "grievance",
+    "severity": "caution",
+    "weight": 6,
+    "playbookId": "unilateral-change-switch",
+    "kind": "missing",
+    "requiresAny": [
+      "\\b(?:employee|employer|employment|company)\\b"
+    ],
+    "absent": [
+      "\\bgrievance\\b",
+      "\\bappeal(?:process|mechanism|procedure)\\b",
+      "\\bcomplaint(?:process|procedure|mechanism|redressal)\\b",
+      "(?:redressal|grievance)\\s+(?:cell|committee|officer)"
+    ]
+  },
+  {
+    "id": "EMP_NO_WRITTEN_SALARY",
+    "docTypes": [
+      "employment"
+    ],
+    "family": "salary-transparency",
+    "severity": "caution",
+    "weight": 6,
+    "playbookId": "variable-pay-mirage",
+    "kind": "missing",
+    "requiresAny": [
+      "\\b(?:employee|appointment|offer\\s+letter|employment)\\b"
+    ],
+    "absent": [
+      "(?:fixed|gross|net|monthly|annual)\\s+(?:salary|pay|compensation)",
+      "\\bctc\\b",
+      "\\bcompensation(?:package|structure)\\b",
+      "(?:salary|remuneration)\\s+(?:of|shall\\s+be|is)\\s+(?:₹|rs\\.?|inr|\\$|usd)"
+    ]
+  }
+]

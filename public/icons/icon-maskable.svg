@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Fine Print Decoder, maskable icon</title>
+  <rect width="512" height="512" fill="#F4F7F8"/>
+  <rect x="120" y="104" width="272" height="304" rx="5" fill="#FFFFFF" stroke="#9FB4BC" stroke-width="4"/>
+  <path d="M176 104V408" fill="none" stroke="#9D174D" stroke-width="5"/>
+  <g fill="#3F5964">
+    <rect x="202" y="144" width="150" height="9" rx="3"/>
+    <rect x="202" y="172" width="122" height="9" rx="3"/>
+    <rect x="202" y="200" width="144" height="9" rx="3"/>
+    <rect x="202" y="234" width="108" height="9" rx="3"/>
+    <rect x="202" y="262" width="146" height="9" rx="3"/>
+    <rect x="202" y="290" width="126" height="9" rx="3"/>
+  </g>
+  <path d="M198 280C232 276 268 284 308 278" fill="none" stroke="#0E2430" stroke-width="9" stroke-linecap="round"/>
+  <path d="M306 344l17 19 36-44" fill="none" stroke="#0F6E75" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

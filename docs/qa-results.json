@@ -1,0 +1,252 @@
+{
+  "at": "2026-11-29T12:05:34.244Z",
+  "baseUrl": "http://127.0.0.1:3000",
+  "executablePath": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "checks": [
+    {
+      "name": "home loads",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "masthead visible",
+      "passed": true,
+      "detail": "H1 present"
+    },
+    {
+      "name": "home offers a guide link",
+      "passed": true,
+      "detail": "1 guide link(s)"
+    },
+    {
+      "name": "desktop has no horizontal overflow",
+      "passed": true,
+      "detail": "1440px scroll width at 1440px viewport"
+    },
+    {
+      "name": "skip link receives first Tab",
+      "passed": true,
+      "detail": "focused element: Skip to main content"
+    },
+    {
+      "name": "language control switches document language",
+      "passed": true,
+      "detail": "html lang=ta"
+    },
+    {
+      "name": "Hindi is selectable",
+      "passed": true,
+      "detail": "html lang=hi"
+    },
+    {
+      "name": "1440px en text fits",
+      "passed": true,
+      "detail": "1440px scroll width at 1440px viewport"
+    },
+    {
+      "name": "1440px ta text fits",
+      "passed": true,
+      "detail": "1440px scroll width at 1440px viewport"
+    },
+    {
+      "name": "1440px hi text fits",
+      "passed": true,
+      "detail": "1440px scroll width at 1440px viewport"
+    },
+    {
+      "name": "768px en text fits",
+      "passed": true,
+      "detail": "768px scroll width at 768px viewport"
+    },
+    {
+      "name": "768px ta text fits",
+      "passed": true,
+      "detail": "768px scroll width at 768px viewport"
+    },
+    {
+      "name": "768px hi text fits",
+      "passed": true,
+      "detail": "768px scroll width at 768px viewport"
+    },
+    {
+      "name": "390px en text fits",
+      "passed": true,
+      "detail": "390px scroll width at 390px viewport"
+    },
+    {
+      "name": "390px ta text fits",
+      "passed": true,
+      "detail": "390px scroll width at 390px viewport"
+    },
+    {
+      "name": "390px hi text fits",
+      "passed": true,
+      "detail": "390px scroll width at 390px viewport"
+    },
+    {
+      "name": "360px en text fits",
+      "passed": true,
+      "detail": "360px scroll width at 360px viewport"
+    },
+    {
+      "name": "360px ta text fits",
+      "passed": true,
+      "detail": "360px scroll width at 360px viewport"
+    },
+    {
+      "name": "360px hi text fits",
+      "passed": true,
+      "detail": "360px scroll width at 360px viewport"
+    },
+    {
+      "name": "large text mode toggles",
+      "passed": true,
+      "detail": "large-text class=true"
+    },
+    {
+      "name": "high contrast mode toggles",
+      "passed": true,
+      "detail": "high-contrast class=true"
+    },
+    {
+      "name": "representative text meets WCAG AA contrast",
+      "passed": true,
+      "detail": "body copy 20.1:1, margin note 12.84:1, metadata 11.1:1"
+    },
+    {
+      "name": "primary nav destinations exist",
+      "passed": true,
+      "detail": "all destinations present"
+    },
+    {
+      "name": "empty input shows an error",
+      "passed": true,
+      "detail": "Paste some text or choose a file first."
+    },
+    {
+      "name": "sample opens the result sheet",
+      "passed": true,
+      "detail": "result heading visible"
+    },
+    {
+      "name": "clause x-ray toggles",
+      "passed": true,
+      "detail": "plain language column visible"
+    },
+    {
+      "name": "cost slider updates",
+      "passed": true,
+      "detail": "month label=12"
+    },
+    {
+      "name": "cost assumptions open",
+      "passed": true,
+      "detail": "assumption list visible"
+    },
+    {
+      "name": "print checklist button calls print",
+      "passed": true,
+      "detail": "print called=true"
+    },
+    {
+      "name": "copy message gives feedback",
+      "passed": true,
+      "detail": "button changed to Copied"
+    },
+    {
+      "name": "no document storage is written",
+      "passed": true,
+      "detail": "{\"local\":0,\"session\":0,\"cookies\":0}"
+    },
+    {
+      "name": "result refresh shows empty state",
+      "passed": true,
+      "detail": "React-only state confirmed"
+    },
+    {
+      "name": "comparison renders",
+      "passed": true,
+      "detail": "result section visible"
+    },
+    {
+      "name": "playbook filter narrows the list",
+      "passed": true,
+      "detail": "25 total, 9 rental"
+    },
+    {
+      "name": "playbook detail loads",
+      "passed": true,
+      "detail": "detail heading visible"
+    },
+    {
+      "name": "guide page opens with four steps",
+      "passed": true,
+      "detail": "HTTP 200, 4 steps"
+    },
+    {
+      "name": "guide step links are keyboard focusable",
+      "passed": true,
+      "detail": "focused=true"
+    },
+    {
+      "name": "static route /privacy",
+      "passed": true,
+      "detail": "HTTP 200, H1 visible=true"
+    },
+    {
+      "name": "static route /help",
+      "passed": true,
+      "detail": "HTTP 200, H1 visible=true"
+    },
+    {
+      "name": "static route /offline",
+      "passed": true,
+      "detail": "HTTP 200, H1 visible=true"
+    },
+    {
+      "name": "404 route returns 404",
+      "passed": true,
+      "detail": "HTTP 404"
+    },
+    {
+      "name": "360px layout has no horizontal overflow",
+      "passed": true,
+      "detail": "360px scroll width at 360px viewport"
+    },
+    {
+      "name": "mobile menu opens",
+      "passed": true,
+      "detail": "mobile nav visible"
+    },
+    {
+      "name": "tap targets meet 44px",
+      "passed": true,
+      "detail": "tab height=44px"
+    },
+    {
+      "name": "no unexpected console errors",
+      "passed": true,
+      "detail": "none"
+    },
+    {
+      "name": "no page errors",
+      "passed": true,
+      "detail": "none"
+    },
+    {
+      "name": "no AI route calls with AI off",
+      "passed": true,
+      "detail": "none"
+    }
+  ],
+  "consoleErrors": [
+    {
+      "label": "desktop",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://127.0.0.1:3000/this-page-does-not-exist"
+    }
+  ],
+  "unexpectedConsoleErrors": [],
+  "pageErrors": [],
+  "documentRequests": []
+}

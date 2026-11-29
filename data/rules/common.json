@@ -1,0 +1,70 @@
+[
+  {
+    "id": "COMMON_NO_GOVERNING_LAW",
+    "docTypes": [],
+    "family": "governing-law",
+    "severity": "info",
+    "weight": 4,
+    "playbookId": "arbitration-shield",
+    "kind": "missing",
+    "absent": [
+      "governing\\s+law",
+      "\\bjurisdiction\\b",
+      "venue\\s+of(?:the\\s+)?(?:courts?|proceedings)",
+      "laws\\s+of(?:the\\s+)?(?:state|country|union|india)"
+    ]
+  },
+  {
+    "id": "COMMON_ENTIRE_AGREEMENT",
+    "docTypes": [],
+    "family": "entire-agreement",
+    "severity": "info",
+    "weight": 3,
+    "playbookId": "unilateral-change-switch",
+    "kind": "missing",
+    "absent": [
+      "entire\\s+agreement",
+      "whole\\s+agreement",
+      "entire\\s+understanding",
+      "complete\\s+agreement",
+      "supersede(?:all|any)(?:prior|previous)(?:agreements?|understandings?)"
+    ]
+  },
+  {
+    "id": "COMMON_AMBIGUOUS_TERMS",
+    "docTypes": [],
+    "family": "ambiguity",
+    "severity": "caution",
+    "weight": 6,
+    "playbookId": "unilateral-change-switch",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "(?:sole\\s+and\\s+absolute|sole|absolute)\\s+discretion",
+        "as\\s+deemed(?:appropriate|fit|necessary)\\s+by(?:the\\s+)?(?:company|employer|lender|provider|landlord)",
+        "from\\s+time\\s+to\\s+time\\s+without(?:any\\s+)?(?:reason|notice|explanation)",
+        "at(?:its|the\\s+company'?s)(?:sole\\s+)?discretion"
+      ],
+      "noneOf": [
+        "reasonable\\s+(?:prior\\s+)?notice",
+        "mutually\\s+agreed",
+        "with(?:the\\s+)?(?:prior\\s+)?(?:written\\s+)?consent\\s+of\\s+both\\s+parties"
+      ]
+    }
+  },
+  {
+    "id": "COMMON_NO_AMENDMENT_WRITING",
+    "docTypes": [],
+    "family": "amendment",
+    "severity": "caution",
+    "weight": 5,
+    "playbookId": "unilateral-change-switch",
+    "kind": "missing",
+    "absent": [
+      "in\\s+writing",
+      "written(?:amendment|agreement|consent|notice)",
+      "signed\\s+in\\s+writing",
+      "instrument\\s+in\\s+writing"
+    ]
+  }
+]

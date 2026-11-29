@@ -1,0 +1,341 @@
+[
+  {
+    "id": "RENTAL_DEPOSIT_HIGH",
+    "docTypes": [
+      "rental"
+    ],
+    "family": "deposit-size",
+    "severity": "high",
+    "weight": 13,
+    "playbookId": "deposit-black-hole",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "\\bdeposit\\b"
+      ],
+      "noneOf": [
+        "(?:refund|return)[^.]{0,80}\\bwithin\\s+(?:[0-9]+|\\w+)\\s+days?",
+        "\\b(?:refunded|returned)\\b[^.]{0,60}\\bwithin\\s+(?:[0-9]+|\\w+)\\s+days?"
+      ]
+    },
+    "numeric": {
+      "extract": "months",
+      "pattern": "(?:(?<=deposit[^.]{0,140}?)|(?=[0-9]+(?:\\.[0-9]+)?\\s*months?[^.]{0,60}?deposit))([0-9]+(?:\\.[0-9]+)?)\\s*months?",
+      "compare": "gt",
+      "value": 2,
+      "label": "months"
+    }
+  },
+  {
+    "id": "RENTAL_DEPOSIT_NO_REFUND_TIMELINE",
+    "docTypes": [
+      "rental"
+    ],
+    "family": "deposit-refund",
+    "severity": "high",
+    "weight": 9,
+    "playbookId": "deposit-black-hole",
+    "kind": "missing",
+    "requiresAny": [
+      "\\bdeposit\\b"
+    ],
+    "absent": [
+      "(?:refund|return)[^.]{0,80}\\bwithin\\s+(?:[0-9]+|\\w+)\\s+days?",
+      "\\b(?:refunded|returned)\\b[^.]{0,60}\\bwithin\\s+(?:[0-9]+|\\w+)\\s+days?",
+      "\\bdeposit\\b[^.]{0,80}\\b(?:refund|return)\\b[^.]{0,60}\\bdays\\b"
+    ]
+  },
+  {
+    "id": "RENTAL_DEPOSIT_UNEXPLAINED_DEDUCTIONS",
+    "docTypes": [
+      "rental"
+    ],
+    "family": "deposit-deductions",
+    "severity": "high",
+    "weight": 12,
+    "playbookId": "deposit-black-hole",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "(?:deduct|deduction)[^.]{0,80}?(?:sole|absolute)\\s+discretion",
+        "(?:sole|absolute)\\s+discretion[^.]{0,80}?(?:deduct|deduction)",
+        "\\barbitrary\\s+(?:deductions?|amounts?)",
+        "(?:deduct|deduction)[^.]{0,80}?without\\s+(?:any\\s+)?(?:reason|explanation)",
+        "no\\s+(?:reason|explanation)[^.]{0,30}\\s+required"
+      ],
+      "noneOf": [
+        "itemi[sz]ed\\s+(?:reason|explanation|list)",
+        "with\\s+(?:a\\s+)?reasonable\\s+explanation"
+      ]
+    }
+  },
+  {
+    "id": "RENTAL_LOCKIN_PENALTY",
+    "docTypes": [
+      "rental"
+    ],
+    "family": "lock-in",
+    "severity": "critical",
+    "weight": 18,
+    "playbookId": "exit-fee-maze",
+    "kind": "present",
+    "evaluator": "rental-lockin"
+  },
+  {
+    "id": "RENTAL_NOTICE_ASYMMETRY",
+    "docTypes": [
+      "rental"
+    ],
+    "family": "notice",
+    "severity": "critical",
+    "weight": 18,
+    "playbookId": "one-way-eviction",
+    "kind": "present",
+    "evaluator": "rental-notice-asymmetry"
+  },
+  {
+    "id": "RENTAL_ESCALATION_HIGH",
+    "docTypes": [
+      "rental"
+    ],
+    "family": "rent-escalation",
+    "severity": "high",
+    "weight": 12,
+    "playbookId": "rent-escalation-ramp",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "\\b(?:increas(?:e|es|ed|ing)|escalat(?:e|es|ed|ion|ing)|revis(?:e|es|ed|ion))\\b",
+        "\\bincrease\\b[^.]{0,40}\\brent\\b"
+      ],
+      "noneOf": [
+        "(?:no|not)\\s+(?:any\\s+)?(?:increase|escalation)",
+        "(?:shall\\s+)?not\\s+(?:be\\s+)?(?:increased|escalated)",
+        "\\b(?:capped|limited)\\s+at\\s+(?:[0-5](?:\\.[0-9]+)?|six)\\s*%"
+      ]
+    },
+    "numeric": {
+      "extract": "percent",
+      "pattern": "(?:(?<=(?:increase|escalat|revision)[^.]{0,140}?)|(?=[0-9]+(?:\\.[0-9]+)?\\s*%[^.]{0,60}?(?:increase|escalat|revision)))([0-9]+(?:\\.[0-9]+)?)\\s*%",
+      "compare": "gt",
+      "value": 8,
+      "label": "%"
+    }
+  },
+  {
+    "id": "RENTAL_ENTRY_NO_NOTICE",
+    "docTypes": [
+      "rental"
+    ],
+    "family": "landlord-entry",
+    "severity": "high",
+    "weight": 11,
+    "playbookId": "entry-without-knock",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "(?:enter|entry|access)[^.]{0,80}\\bat\\s+any\\s+time",
+        "(?:enter|entry|access)[^.]{0,80}?without\\s+(?:prior\\s+)?(?:notice|permission|consent)",
+        "no\\s+prior\\s+notice[^.]{0,60}?(?:enter|entry|access)",
+        "(?:landlord|owner)[^.]{0,80}?(?:enter|entry)[^.]{0,60}?(?:as\\s+and\\s+when|at\\s+will)"
+      ],
+      "noneOf": [
+        "reasonable\\s+(?:prior\\s+)?notice",
+        "(?:24|twenty[-\\s]?four)\\s*(?:hours?|hrs?)[^.]{0,40}\\bnotice\\b",
+        "\\bnotice\\b[^.]{0,40}(?:24|twenty[-\\s]?four)\\s*hours?",
+        "with(?:the\\s+)?tenant'?s(?:prior\\s+)?consent"
+      ]
+    }
+  },
+  {
+    "id": "RENTAL_MAINTENANCE_TENANT",
+    "docTypes": [
+      "rental"
+    ],
+    "family": "repairs",
+    "severity": "caution",
+    "weight": 7,
+    "playbookId": "paint-and-patch-bill",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "tenant[^.]{0,60}?(?:responsible|liable)[^.]{0,60}?(?:all|any|every)\\s+(?:repairs|maintenance)",
+        "tenant\\s+shall\\s+(?:maintain|repair|keep)[^.]{0,80}?(?:premises|property|flat|unit)",
+        "(?:all|any)\\s+repairs[^.]{0,60}?(?:shall\\s+be\\s+)?(?:borne|paid|undertaken)\\s+by(?:the\\s+)?tenant"
+      ],
+      "noneOf": [
+        "(?:landlord|owner)[^.]{0,80}?(?:structural|major)\\s+repairs",
+        "structural\\s+repairs[^.]{0,60}?(?:landlord|owner)",
+        "(?:landlord|owner)[^.]{0,60}?responsible[^.]{0,60}?repairs"
+      ]
+    }
+  },
+  {
+    "id": "RENTAL_PAINTING_FEE",
+    "docTypes": [
+      "rental"
+    ],
+    "family": "exit-charges",
+    "severity": "high",
+    "weight": 10,
+    "playbookId": "paint-and-patch-bill",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "(?:painting|repainting|whitewash)[^.]{0,60}?(?:charges?|cost|fee|amount)",
+        "(?:charges?|cost|fee)[^.]{0,60}?(?:painting|repainting)",
+        "cleaning\\s+(?:charges?|fee)[^.]{0,80}?(?:exit|vacat|move[-\\s]?out|end\\s+of\\s+tenancy)",
+        "(?:exit|vacat|move[-\\s]?out)[^.]{0,80}?(?:cleaning|painting)\\s+(?:charges?|cost|fee)"
+      ]
+    }
+  },
+  {
+    "id": "RENTAL_SUBLET_BAN",
+    "docTypes": [
+      "rental"
+    ],
+    "family": "subletting",
+    "severity": "caution",
+    "weight": 6,
+    "playbookId": "sublet-stranglehold",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "(?:tenant|lessee)[^.]{0,80}?(?:shall\\s+not|may\\s+not|must\\s+not|will\\s+not)\\s+sublet",
+        "(?:sublet|subletting|sublease)[^.]{0,60}?(?:is\\s+)?(?:prohibited|forbidden|not\\s+allowed)",
+        "(?:shall\\s+not|may\\s+not)[^.]{0,40}?(?:sublet|sublease|assign)"
+      ],
+      "noneOf": [
+        "(?:with|upon)\\s+(?:the\\s+)?(?:prior\\s+)?written\\s+consent",
+        "with(?:landlord'?s|owner'?s)(?:prior\\s+)?(?:written\\s+)?permission",
+        "consent(?:of|from)(?:the\\s+)?(?:landlord|owner)"
+      ]
+    }
+  },
+  {
+    "id": "RENTAL_UTILITY_CHARGES_VAGUE",
+    "docTypes": [
+      "rental"
+    ],
+    "family": "utilities",
+    "severity": "caution",
+    "weight": 7,
+    "playbookId": "utility-bill-drift",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "(?:all\\s+)?(?:charges?|utilities)[^.]{0,80}?as(?:demanded|required|intimated)",
+        "(?:utilities|charges?)[^.]{0,80}?at(?:the\\s+)?(?:landlord'?s|owner'?s)(?:sole\\s+)?discretion",
+        "society\\s+charges[^.]{0,80}?(?:without(?:any\\s+)?(?:proof|receipt|bill)|as\\s+demanded)",
+        "(?:electricity|water)\\s+(?:charges?|bill)[^.]{0,80}?without(?:any\\s+)?(?:proof|receipt|bill)"
+      ],
+      "noneOf": [
+        "(?:supported|accompanied)\\s+by(?:the\\s+)?(?:bills?|receipts?)",
+        "as\\s+per(?:actual\\s+)?(?:bill|usage|meter)"
+      ]
+    }
+  },
+  {
+    "id": "RENTAL_STAMP_DUTY_TENANT",
+    "docTypes": [
+      "rental"
+    ],
+    "family": "registration-cost",
+    "severity": "caution",
+    "weight": 7,
+    "playbookId": "deposit-black-hole",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "stamp\\s+duty[^.]{0,80}?(?:borne|paid|bear|payable)\\s+by(?:the\\s+)?tenant",
+        "tenant[^.]{0,80}?(?:shall|will|agrees\\s+to)\\s+(?:bear|pay)[^.]{0,60}?(?:stamp\\s+duty|registration(?:charges?|fees?))",
+        "(?:stamp\\s+duty|registration\\s+charges)[^.]{0,60}?(?:tenant|lessee)"
+      ]
+    },
+    "legalNote": true
+  },
+  {
+    "id": "RENTAL_REGISTRATION_TENANT",
+    "docTypes": [
+      "rental"
+    ],
+    "family": "registration-cost",
+    "severity": "caution",
+    "weight": 6,
+    "playbookId": "deposit-black-hole",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "registration(?:expenses?|charges?|cost|fees?)[^.]{0,80}?(?:borne|paid|bear|payable)\\s+by(?:the\\s+)?tenant",
+        "(?:get|have|cause)[^.]{0,60}?lease[^.]{0,40}?register(?:ed)?[^.]{0,80}?(?:at|by)\\s+(?:the\\s+)?tenant'?s\\s+(?:own\\s+)?(?:cost|expense)",
+        "tenant[^.]{0,60}?(?:shall|will)\\s+(?:get|have)[^.]{0,60}?lease[^.]{0,40}?registered"
+      ]
+    },
+    "excludeIfAny": [
+      "registration(?:expenses?|charges?|cost|fees?)[^.]{0,80}?(?:borne|paid|shared)\\s+(?:equally\\s+)?by(?:both|landlord|owner)"
+    ],
+    "legalNote": true
+  },
+  {
+    "id": "RENTAL_POLICE_VERIFICATION_COST",
+    "docTypes": [
+      "rental"
+    ],
+    "family": "registration-cost",
+    "severity": "info",
+    "weight": 4,
+    "playbookId": "deposit-black-hole",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "police\\s+verification[^.]{0,80}?(?:charges?|cost|fee|expenses?)[^.]{0,60}?(?:borne|paid|bear|payable)\\s+by(?:the\\s+)?tenant",
+        "tenant[^.]{0,80}?(?:shall|will|agrees\\s+to)\\s+(?:bear|pay)[^.]{0,60}?police\\s+verification",
+        "police\\s+verification[^.]{0,80}?tenant'?s(?:cost|expense|charge)"
+      ]
+    },
+    "legalNote": true
+  },
+  {
+    "id": "RENTAL_EVICTION_SOLE_DISCRETION",
+    "docTypes": [
+      "rental"
+    ],
+    "family": "eviction",
+    "severity": "critical",
+    "weight": 16,
+    "playbookId": "one-way-eviction",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "(?:landlord|owner|lessor)[^.]{0,80}?(?:may|can)[^.]{0,60}?evict[^.]{0,60}?(?:at\\s+any\\s+time|without\\s+notice|at(?:his|its|their)(?:sole\\s+)?discretion)",
+        "(?:tenant|lessee)[^.]{0,80}?vacate[^.]{0,60}?immediately[^.]{0,60}?(?:at|on)\\s+(?:the\\s+)?(?:landlord'?s|owner'?s)(?:sole\\s+)?discretion",
+        "(?:landlord|owner|lessor)[^.]{0,80}?(?:may|can)?[^.]{0,80}?(?:terminate|end\\s+the\\s+tenancy|evict)[^.]{0,80}?without(?:\\s+any\\s+|\\s+)notice",
+        "(?:termination|eviction)[^.]{0,60}?at(?:the\\s+)?(?:landlord'?s|owner'?s)\\s+sole\\s+discretion"
+      ],
+      "noneOf": [
+        "(?:with|after)\\s+(?:[0-9]+\\s*(?:days?|months?)\\s+)?(?:prior\\s+)?written\\s+notice",
+        "reasonable\\s+(?:prior\\s+)?notice"
+      ]
+    }
+  },
+  {
+    "id": "RENTAL_NO_TERMINATION_CLAUSE",
+    "docTypes": [
+      "rental"
+    ],
+    "family": "termination",
+    "severity": "high",
+    "weight": 9,
+    "playbookId": "exit-fee-maze",
+    "kind": "missing",
+    "requiresAny": [
+      "\\b(?:rent|rental|tenant|landlord|lease|tenancy|premises|deposit)\\b"
+    ],
+    "absent": [
+      "\\bterminat",
+      "\\bnotice\\b",
+      "\\bvacat",
+      "quit\\s+the\\s+premises"
+    ]
+  }
+]

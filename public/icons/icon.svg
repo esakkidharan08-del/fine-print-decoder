@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Fine Print Decoder</title>
+  <rect width="512" height="512" fill="#F4F7F8"/>
+  <rect x="88" y="56" width="336" height="400" rx="5" fill="#FFFFFF" stroke="#9FB4BC" stroke-width="4"/>
+  <path d="M152 56V456" fill="none" stroke="#9D174D" stroke-width="5"/>
+  <g fill="#3F5964">
+    <rect x="184" y="104" width="176" height="10" rx="3"/>
+    <rect x="184" y="136" width="144" height="10" rx="3"/>
+    <rect x="184" y="168" width="168" height="10" rx="3"/>
+    <rect x="184" y="208" width="128" height="10" rx="3"/>
+    <rect x="184" y="240" width="172" height="10" rx="3"/>
+    <rect x="184" y="272" width="148" height="10" rx="3"/>
+    <rect x="184" y="312" width="164" height="10" rx="3"/>
+    <rect x="184" y="344" width="120" height="10" rx="3"/>
+  </g>
+  <path d="M180 258C222 253 266 261 316 254" fill="none" stroke="#0E2430" stroke-width="10" stroke-linecap="round"/>
+  <path d="M336 380l20 22 44-54" fill="none" stroke="#0F6E75" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

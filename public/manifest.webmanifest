@@ -1,0 +1,36 @@
+{
+  "name": "Fine Print Decoder",
+  "short_name": "Fine Print",
+  "description": "Spot the costs, lock-ins and one-sided clauses in a contract before you sign. Documents stay on your device.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F4F7F8",
+  "theme_color": "#F4F7F8",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Read a document",
+      "short_name": "Read",
+      "url": "/result"
+    },
+    {
+      "name": "Negotiation playbooks",
+      "short_name": "Playbooks",
+      "url": "/playbooks"
+    }
+  ]
+}

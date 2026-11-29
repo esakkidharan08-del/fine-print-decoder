@@ -1,0 +1,864 @@
+{
+  "generatedBy": "scripts/generate-fixtures.mjs",
+  "warning": "All documents are synthetic. No real agreement, client data, or legal advice is included.",
+  "count": 56,
+  "fixtures": [
+    {
+      "id": "rental-safe",
+      "docType": "rental",
+      "category": "false-positive",
+      "title": "rental / false-positive / rental-safe",
+      "text": "RENTAL AGREEMENT\n1. Premises. The Landlord leases the apartment at 12 Church Road to the Tenant for an eleven month tenancy. Monthly rent is INR 45,000 payable on the first day of each month.\n2. Notice. Either party may terminate with sixty days written notice. The tenant may vacate after giving the same notice and the landlord may terminate on the same terms.\n3. Law and records. This lease is governed by the laws of the state. The venue of proceedings is the local court. The entire agreement supersedes all prior agreements. Any amendment must be in writing.\n\n4. Deposit\nThe Tenant shall pay a security deposit equal to 1 month of rent. It shall be refunded within 30 days of vacating with an itemised list of deductions.\n\n5. Deductions\nDeductions require an itemised list and a reasonable explanation with receipts.\n\n6. Exit\nThis tenancy has no lock-in period. Either party may end it on the notice stated above with no charge.\n\n7. Notice\nThe tenant gives 30 days notice. The landlord gives 30 days notice for termination.\n\n8. Rent revision\nThe rent shall not be increased during the term and any change must be agreed by both parties in writing.\n\n9. Access\nThe Landlord may enter after reasonable prior notice and with the tenant's consent.\n\n10. Repairs\nThe landlord is responsible for structural repairs and major maintenance of the premises.\n\n11. Exit charges\nNormal wear and tear is not charged. The landlord repaints at its own expense.\n\n12. Subletting\nThe tenant may sublet with the prior written consent of the landlord.\n\n13. Utilities\nElectricity and water charges are payable as per actual bill and meter reading.",
+      "expectedPresent": [],
+      "expectedMissing": [],
+      "expectedAbsent": [
+        "RENTAL_DEPOSIT_HIGH",
+        "RENTAL_DEPOSIT_NO_REFUND_TIMELINE",
+        "RENTAL_DEPOSIT_UNEXPLAINED_DEDUCTIONS",
+        "RENTAL_LOCKIN_PENALTY",
+        "RENTAL_NOTICE_ASYMMETRY",
+        "RENTAL_EVICTION_SOLE_DISCRETION",
+        "RENTAL_ESCALATION_HIGH",
+        "RENTAL_ENTRY_NO_NOTICE",
+        "RENTAL_MAINTENANCE_TENANT",
+        "RENTAL_PAINTING_FEE",
+        "RENTAL_SUBLET_BAN",
+        "RENTAL_UTILITY_CHARGES_VAGUE"
+      ]
+    },
+    {
+      "id": "rental-minimal",
+      "docType": "rental",
+      "category": "missing-protections",
+      "title": "rental / missing-protections / rental-minimal",
+      "text": "RENTAL AGREEMENT\n1. Rent. The tenant pays monthly rent of INR 30,000 for the premises.\n2. Deposit. The landlord holds a security deposit from the tenant.",
+      "expectedPresent": [],
+      "expectedMissing": [
+        "RENTAL_NO_TERMINATION_CLAUSE",
+        "COMMON_NO_GOVERNING_LAW",
+        "COMMON_ENTIRE_AGREEMENT",
+        "COMMON_NO_AMENDMENT_WRITING"
+      ],
+      "expectedAbsent": []
+    },
+    {
+      "id": "rental-01",
+      "docType": "rental",
+      "category": "risk",
+      "title": "rental / risk / rental-01",
+      "text": "RENTAL AGREEMENT\n1. Premises. The Landlord leases the apartment at 12 Church Road to the Tenant for an eleven month tenancy. Monthly rent is INR 45,000 payable on the first day of each month.\n2. Notice. Either party may terminate with sixty days written notice. The tenant may vacate after giving the same notice and the landlord may terminate on the same terms.\n3. Law and records. This lease is governed by the laws of the state. The venue of proceedings is the local court. The entire agreement supersedes all prior agreements. Any amendment must be in writing.\n\n4. Deposit\nThe Tenant shall pay a security deposit equal to 3 months of rent. The Landlord may hold it for the whole term.",
+      "expectedPresent": [
+        "RENTAL_DEPOSIT_HIGH"
+      ],
+      "expectedMissing": [
+        "RENTAL_DEPOSIT_NO_REFUND_TIMELINE"
+      ],
+      "expectedAbsent": []
+    },
+    {
+      "id": "rental-02",
+      "docType": "rental",
+      "category": "risk",
+      "title": "rental / risk / rental-02",
+      "text": "RENTAL AGREEMENT\n1. Premises. The Landlord leases the apartment at 12 Church Road to the Tenant for an eleven month tenancy. Monthly rent is INR 45,000 payable on the first day of each month.\n2. Notice. Either party may terminate with sixty days written notice. The tenant may vacate after giving the same notice and the landlord may terminate on the same terms.\n3. Law and records. This lease is governed by the laws of the state. The venue of proceedings is the local court. The entire agreement supersedes all prior agreements. Any amendment must be in writing.\n\n5. Deductions\nDeductions from the security deposit may be made at the sole discretion of the Landlord and no explanation is given.",
+      "expectedPresent": [
+        "RENTAL_DEPOSIT_UNEXPLAINED_DEDUCTIONS",
+        "COMMON_AMBIGUOUS_TERMS"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": []
+    },
+    {
+      "id": "rental-03",
+      "docType": "rental",
+      "category": "risk",
+      "title": "rental / risk / rental-03",
+      "text": "RENTAL AGREEMENT\n1. Premises. The Landlord leases the apartment at 12 Church Road to the Tenant for an eleven month tenancy. Monthly rent is INR 45,000 payable on the first day of each month.\n2. Notice. Either party may terminate with sixty days written notice. The tenant may vacate after giving the same notice and the landlord may terminate on the same terms.\n3. Law and records. This lease is governed by the laws of the state. The venue of proceedings is the local court. The entire agreement supersedes all prior agreements. Any amendment must be in writing.\n\n6. Exit\nThe tenant is in a lock-in for 12 months. An early exit penalty of 2 months' rent is payable if the tenant leaves sooner.",
+      "expectedPresent": [
+        "RENTAL_LOCKIN_PENALTY"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": []
+    },
+    {
+      "id": "rental-04",
+      "docType": "rental",
+      "category": "risk",
+      "title": "rental / risk / rental-04",
+      "text": "RENTAL AGREEMENT\n1. Premises. The Landlord leases the apartment at 12 Church Road to the Tenant for an eleven month tenancy. Monthly rent is INR 45,000 payable on the first day of each month.\n2. Notice. Either party may terminate with sixty days written notice. The tenant may vacate after giving the same notice and the landlord may terminate on the same terms.\n3. Law and records. This lease is governed by the laws of the state. The venue of proceedings is the local court. The entire agreement supersedes all prior agreements. Any amendment must be in writing.\n\n7. Notice\nThe tenant must give notice of 90 days before vacating. The landlord may terminate at any time without notice.",
+      "expectedPresent": [
+        "RENTAL_NOTICE_ASYMMETRY",
+        "RENTAL_EVICTION_SOLE_DISCRETION"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": []
+    },
+    {
+      "id": "rental-05",
+      "docType": "rental",
+      "category": "risk",
+      "title": "rental / risk / rental-05",
+      "text": "RENTAL AGREEMENT\n1. Premises. The Landlord leases the apartment at 12 Church Road to the Tenant for an eleven month tenancy. Monthly rent is INR 45,000 payable on the first day of each month.\n2. Notice. Either party may terminate with sixty days written notice. The tenant may vacate after giving the same notice and the landlord may terminate on the same terms.\n3. Law and records. This lease is governed by the laws of the state. The venue of proceedings is the local court. The entire agreement supersedes all prior agreements. Any amendment must be in writing.\n\n8. Rent revision\nThe monthly rent may increase by 12% each year on the anniversary date.",
+      "expectedPresent": [
+        "RENTAL_ESCALATION_HIGH"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": []
+    },
+    {
+      "id": "rental-06",
+      "docType": "rental",
+      "category": "risk",
+      "title": "rental / risk / rental-06",
+      "text": "RENTAL AGREEMENT\n1. Premises. The Landlord leases the apartment at 12 Church Road to the Tenant for an eleven month tenancy. Monthly rent is INR 45,000 payable on the first day of each month.\n2. Notice. Either party may terminate with sixty days written notice. The tenant may vacate after giving the same notice and the landlord may terminate on the same terms.\n3. Law and records. This lease is governed by the laws of the state. The venue of proceedings is the local court. The entire agreement supersedes all prior agreements. Any amendment must be in writing.\n\n9. Access\nThe Landlord may enter the premises at any time for inspection.",
+      "expectedPresent": [
+        "RENTAL_ENTRY_NO_NOTICE"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": []
+    },
+    {
+      "id": "rental-07",
+      "docType": "rental",
+      "category": "risk",
+      "title": "rental / risk / rental-07",
+      "text": "RENTAL AGREEMENT\n1. Premises. The Landlord leases the apartment at 12 Church Road to the Tenant for an eleven month tenancy. Monthly rent is INR 45,000 payable on the first day of each month.\n2. Notice. Either party may terminate with sixty days written notice. The tenant may vacate after giving the same notice and the landlord may terminate on the same terms.\n3. Law and records. This lease is governed by the laws of the state. The venue of proceedings is the local court. The entire agreement supersedes all prior agreements. Any amendment must be in writing.\n\n10. Repairs\nThe tenant is responsible for all repairs and maintenance of the premises.",
+      "expectedPresent": [
+        "RENTAL_MAINTENANCE_TENANT"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": []
+    },
+    {
+      "id": "rental-08",
+      "docType": "rental",
+      "category": "risk",
+      "title": "rental / risk / rental-08",
+      "text": "RENTAL AGREEMENT\n1. Premises. The Landlord leases the apartment at 12 Church Road to the Tenant for an eleven month tenancy. Monthly rent is INR 45,000 payable on the first day of each month.\n2. Notice. Either party may terminate with sixty days written notice. The tenant may vacate after giving the same notice and the landlord may terminate on the same terms.\n3. Law and records. This lease is governed by the laws of the state. The venue of proceedings is the local court. The entire agreement supersedes all prior agreements. Any amendment must be in writing.\n\n4. Deposit\nThe Tenant shall pay a security deposit equal to 3 months of rent. The Landlord may hold it for the whole term.\n\n5. Deductions\nDeductions from the security deposit may be made at the sole discretion of the Landlord and no explanation is given.",
+      "expectedPresent": [
+        "RENTAL_DEPOSIT_HIGH",
+        "RENTAL_DEPOSIT_UNEXPLAINED_DEDUCTIONS",
+        "COMMON_AMBIGUOUS_TERMS"
+      ],
+      "expectedMissing": [
+        "RENTAL_DEPOSIT_NO_REFUND_TIMELINE"
+      ],
+      "expectedAbsent": []
+    },
+    {
+      "id": "rental-09",
+      "docType": "rental",
+      "category": "risk",
+      "title": "rental / risk / rental-09",
+      "text": "RENTAL AGREEMENT\n1. Premises. The Landlord leases the apartment at 12 Church Road to the Tenant for an eleven month tenancy. Monthly rent is INR 45,000 payable on the first day of each month.\n2. Notice. Either party may terminate with sixty days written notice. The tenant may vacate after giving the same notice and the landlord may terminate on the same terms.\n3. Law and records. This lease is governed by the laws of the state. The venue of proceedings is the local court. The entire agreement supersedes all prior agreements. Any amendment must be in writing.\n\n6. Exit\nThe tenant is in a lock-in for 12 months. An early exit penalty of 2 months' rent is payable if the tenant leaves sooner.\n\n7. Notice\nThe tenant must give notice of 90 days before vacating. The landlord may terminate at any time without notice.",
+      "expectedPresent": [
+        "RENTAL_LOCKIN_PENALTY",
+        "RENTAL_NOTICE_ASYMMETRY",
+        "RENTAL_EVICTION_SOLE_DISCRETION"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": []
+    },
+    {
+      "id": "rental-10",
+      "docType": "rental",
+      "category": "risk",
+      "title": "rental / risk / rental-10",
+      "text": "RENTAL AGREEMENT\n1. Premises. The Landlord leases the apartment at 12 Church Road to the Tenant for an eleven month tenancy. Monthly rent is INR 45,000 payable on the first day of each month.\n2. Notice. Either party may terminate with sixty days written notice. The tenant may vacate after giving the same notice and the landlord may terminate on the same terms.\n3. Law and records. This lease is governed by the laws of the state. The venue of proceedings is the local court. The entire agreement supersedes all prior agreements. Any amendment must be in writing.\n\n8. Rent revision\nThe monthly rent may increase by 12% each year on the anniversary date.\n\n9. Access\nThe Landlord may enter the premises at any time for inspection.",
+      "expectedPresent": [
+        "RENTAL_ESCALATION_HIGH",
+        "RENTAL_ENTRY_NO_NOTICE"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": []
+    },
+    {
+      "id": "rental-11",
+      "docType": "rental",
+      "category": "risk",
+      "title": "rental / risk / rental-11",
+      "text": "RENTAL AGREEMENT\n1. Premises. The Landlord leases the apartment at 12 Church Road to the Tenant for an eleven month tenancy. Monthly rent is INR 45,000 payable on the first day of each month.\n2. Notice. Either party may terminate with sixty days written notice. The tenant may vacate after giving the same notice and the landlord may terminate on the same terms.\n3. Law and records. This lease is governed by the laws of the state. The venue of proceedings is the local court. The entire agreement supersedes all prior agreements. Any amendment must be in writing.\n\n5. Deductions\nDeductions from the security deposit may be made at the sole discretion of the Landlord and no explanation is given.\n\n8. Rent revision\nThe monthly rent may increase by 12% each year on the anniversary date.\n\n11. Exit charges\nA painting fee of INR 8,000 is payable at the end of tenancy.",
+      "expectedPresent": [
+        "RENTAL_DEPOSIT_UNEXPLAINED_DEDUCTIONS",
+        "COMMON_AMBIGUOUS_TERMS",
+        "RENTAL_ESCALATION_HIGH",
+        "RENTAL_PAINTING_FEE"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": []
+    },
+    {
+      "id": "rental-12",
+      "docType": "rental",
+      "category": "risk",
+      "title": "rental / risk / rental-12",
+      "text": "RENTAL AGREEMENT\n1. Premises. The Landlord leases the apartment at 12 Church Road to the Tenant for an eleven month tenancy. Monthly rent is INR 45,000 payable on the first day of each month.\n2. Notice. Either party may terminate with sixty days written notice. The tenant may vacate after giving the same notice and the landlord may terminate on the same terms.\n3. Law and records. This lease is governed by the laws of the state. The venue of proceedings is the local court. The entire agreement supersedes all prior agreements. Any amendment must be in writing.\n\n4. Deposit\nThe Tenant shall pay a security deposit equal to 3 months of rent. The Landlord may hold it for the whole term.\n\n6. Exit\nThe tenant is in a lock-in for 12 months. An early exit penalty of 2 months' rent is payable if the tenant leaves sooner.\n\n9. Access\nThe Landlord may enter the premises at any time for inspection.\n\n12. Subletting\nThe tenant shall not sublet the premises during the term.",
+      "expectedPresent": [
+        "RENTAL_DEPOSIT_HIGH",
+        "RENTAL_LOCKIN_PENALTY",
+        "RENTAL_ENTRY_NO_NOTICE",
+        "RENTAL_SUBLET_BAN"
+      ],
+      "expectedMissing": [
+        "RENTAL_DEPOSIT_NO_REFUND_TIMELINE"
+      ],
+      "expectedAbsent": []
+    },
+    {
+      "id": "employment-safe",
+      "docType": "employment",
+      "category": "false-positive",
+      "title": "employment / false-positive / employment-safe",
+      "text": "APPOINTMENT LETTER\n1. Role. The Employee is appointed as Product Designer with effect from 01/07/2026.\n2. Compensation. The fixed monthly salary is INR 90,000 and the annual CTC is INR 10.8 lakh.\n3. Notice. Either party may end employment with 30 days notice or pay in lieu. Notice period can be bought out.\n4. Law and records. This employment is governed by the laws of the state. The entire agreement supersedes prior agreements. Amendments must be in writing.\n5. Grievance. A grievance process is available for the employee.\n\n6. Notice\nThe notice period may be bought out by paying in lieu of service.\n\n7. Training\nThe employee may leave with 30 days notice. No service bond applies and no training cost is recovered.\n\n8. Restrictions\nThe employee may work elsewhere after leaving, subject only to confidentiality of company information.\n\n10. Variable pay\nA guaranteed performance bonus of 10% is paid quarterly.",
+      "expectedPresent": [],
+      "expectedMissing": [],
+      "expectedAbsent": [
+        "EMP_NOTICE_UNPAID_SERVE",
+        "EMP_NOTICE_LONG",
+        "EMP_BOND_HARSH",
+        "EMP_NONCOMPETE_BROAD",
+        "EMP_VARIABLE_PAY_DISCRETION"
+      ]
+    },
+    {
+      "id": "employment-minimal",
+      "docType": "employment",
+      "category": "missing-protections",
+      "title": "employment / missing-protections / employment-minimal",
+      "text": "EMPLOYMENT OFFER\n1. Role. The Employee is appointed as Analyst.\n2. Place of work. The office is in Chennai.",
+      "expectedPresent": [],
+      "expectedMissing": [
+        "EMP_NO_WRITTEN_SALARY",
+        "EMP_NO_GRIEVANCE",
+        "COMMON_NO_GOVERNING_LAW",
+        "COMMON_ENTIRE_AGREEMENT",
+        "COMMON_NO_AMENDMENT_WRITING"
+      ],
+      "expectedAbsent": []
+    },
+    {
+      "id": "employment-01",
+      "docType": "employment",
+      "category": "risk",
+      "title": "employment / risk / employment-01",
+      "text": "APPOINTMENT LETTER\n1. Role. The Employee is appointed as Product Designer with effect from 01/07/2026.\n2. Compensation. The fixed monthly salary is INR 90,000 and the annual CTC is INR 10.8 lakh.\n3. Notice. Either party may end employment with 30 days notice or pay in lieu. Notice period can be bought out.\n4. Law and records. This employment is governed by the laws of the state. The entire agreement supersedes prior agreements. Amendments must be in writing.\n5. Grievance. A grievance process is available for the employee.\n\n6. Notice\nThe notice period must be served in full and cannot be bought out.",
+      "expectedPresent": [
+        "EMP_NOTICE_UNPAID_SERVE"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": []
+    },
+    {
+      "id": "employment-02",
+      "docType": "employment",
+      "category": "risk",
+      "title": "employment / risk / employment-02",
+      "text": "APPOINTMENT LETTER\n1. Role. The Employee is appointed as Product Designer with effect from 01/07/2026.\n2. Compensation. The fixed monthly salary is INR 90,000 and the annual CTC is INR 10.8 lakh.\n3. Notice. Either party may end employment with 30 days notice or pay in lieu. Notice period can be bought out.\n4. Law and records. This employment is governed by the laws of the state. The entire agreement supersedes prior agreements. Amendments must be in writing.\n5. Grievance. A grievance process is available for the employee.\n\n6. Notice\nThe notice period is 90 days and must be served before leaving.",
+      "expectedPresent": [
+        "EMP_NOTICE_LONG",
+        "EMP_NOTICE_UNPAID_SERVE"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": []
+    },
+    {
+      "id": "employment-03",
+      "docType": "employment",
+      "category": "risk",
+      "title": "employment / risk / employment-03",
+      "text": "APPOINTMENT LETTER\n1. Role. The Employee is appointed as Product Designer with effect from 01/07/2026.\n2. Compensation. The fixed monthly salary is INR 90,000 and the annual CTC is INR 10.8 lakh.\n3. Notice. Either party may end employment with 30 days notice or pay in lieu. Notice period can be bought out.\n4. Law and records. This employment is governed by the laws of the state. The entire agreement supersedes prior agreements. Amendments must be in writing.\n5. Grievance. A grievance process is available for the employee.\n\n7. Service bond\nThe Employee must serve 18 months or repay training cost of INR 150,000. The entire amount is non-refundable.",
+      "expectedPresent": [
+        "EMP_BOND_HARSH"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": []
+    },
+    {
+      "id": "employment-04",
+      "docType": "employment",
+      "category": "risk",
+      "title": "employment / risk / employment-04",
+      "text": "APPOINTMENT LETTER\n1. Role. The Employee is appointed as Product Designer with effect from 01/07/2026.\n2. Compensation. The fixed monthly salary is INR 90,000 and the annual CTC is INR 10.8 lakh.\n3. Notice. Either party may end employment with 30 days notice or pay in lieu. Notice period can be bought out.\n4. Law and records. This employment is governed by the laws of the state. The entire agreement supersedes prior agreements. Amendments must be in writing.\n5. Grievance. A grievance process is available for the employee.\n\n8. Non-compete\nFor 2 years after leaving, the employee shall not work for any competitor anywhere in India.",
+      "expectedPresent": [
+        "EMP_NONCOMPETE_BROAD"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": []
+    },
+    {
+      "id": "employment-05",
+      "docType": "employment",
+      "category": "risk",
+      "title": "employment / risk / employment-05",
+      "text": "APPOINTMENT LETTER\n1. Role. The Employee is appointed as Product Designer with effect from 01/07/2026.\n2. Compensation. The fixed monthly salary is INR 90,000 and the annual CTC is INR 10.8 lakh.\n3. Notice. Either party may end employment with 30 days notice or pay in lieu. Notice period can be bought out.\n4. Law and records. This employment is governed by the laws of the state. The entire agreement supersedes prior agreements. Amendments must be in writing.\n5. Grievance. A grievance process is available for the employee.\n\n9. Non-solicit\nThe employee shall not solicit any clients or employees after leaving.",
+      "expectedPresent": [
+        "EMP_NONSOLICIT_BROAD"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": []
+    },
+    {
+      "id": "employment-06",
+      "docType": "employment",
+      "category": "risk",
+      "title": "employment / risk / employment-06",
+      "text": "APPOINTMENT LETTER\n1. Role. The Employee is appointed as Product Designer with effect from 01/07/2026.\n2. Compensation. The fixed monthly salary is INR 90,000 and the annual CTC is INR 10.8 lakh.\n3. Notice. Either party may end employment with 30 days notice or pay in lieu. Notice period can be bought out.\n4. Law and records. This employment is governed by the laws of the state. The entire agreement supersedes prior agreements. Amendments must be in writing.\n5. Grievance. A grievance process is available for the employee.\n\n10. Variable pay\nThe employee may receive 30% variable pay at sole discretion and it is not guaranteed.",
+      "expectedPresent": [
+        "EMP_VARIABLE_PAY_DISCRETION"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": []
+    },
+    {
+      "id": "employment-07",
+      "docType": "employment",
+      "category": "risk",
+      "title": "employment / risk / employment-07",
+      "text": "APPOINTMENT LETTER\n1. Role. The Employee is appointed as Product Designer with effect from 01/07/2026.\n2. Compensation. The fixed monthly salary is INR 90,000 and the annual CTC is INR 10.8 lakh.\n3. Notice. Either party may end employment with 30 days notice or pay in lieu. Notice period can be bought out.\n4. Law and records. This employment is governed by the laws of the state. The entire agreement supersedes prior agreements. Amendments must be in writing.\n5. Grievance. A grievance process is available for the employee.\n\n11. Probation\nThe probation period may be extended at the discretion of management.",
+      "expectedPresent": [
+        "EMP_PROBATION_EXTEND"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": []
+    },
+    {
+      "id": "employment-08",
+      "docType": "employment",
+      "category": "risk",
+      "title": "employment / risk / employment-08",
+      "text": "APPOINTMENT LETTER\n1. Role. The Employee is appointed as Product Designer with effect from 01/07/2026.\n2. Compensation. The fixed monthly salary is INR 90,000 and the annual CTC is INR 10.8 lakh.\n3. Notice. Either party may end employment with 30 days notice or pay in lieu. Notice period can be bought out.\n4. Law and records. This employment is governed by the laws of the state. The entire agreement supersedes prior agreements. Amendments must be in writing.\n5. Grievance. A grievance process is available for the employee.\n\n6. Notice\nThe notice period must be served in full and cannot be bought out.\n\n6. Notice\nThe notice period is 90 days and must be served before leaving.",
+      "expectedPresent": [
+        "EMP_NOTICE_UNPAID_SERVE",
+        "EMP_NOTICE_LONG"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": []
+    },
+    {
+      "id": "employment-09",
+      "docType": "employment",
+      "category": "risk",
+      "title": "employment / risk / employment-09",
+      "text": "APPOINTMENT LETTER\n1. Role. The Employee is appointed as Product Designer with effect from 01/07/2026.\n2. Compensation. The fixed monthly salary is INR 90,000 and the annual CTC is INR 10.8 lakh.\n3. Notice. Either party may end employment with 30 days notice or pay in lieu. Notice period can be bought out.\n4. Law and records. This employment is governed by the laws of the state. The entire agreement supersedes prior agreements. Amendments must be in writing.\n5. Grievance. A grievance process is available for the employee.\n\n7. Service bond\nThe Employee must serve 18 months or repay training cost of INR 150,000. The entire amount is non-refundable.\n\n8. Non-compete\nFor 2 years after leaving, the employee shall not work for any competitor anywhere in India.",
+      "expectedPresent": [
+        "EMP_BOND_HARSH",
+        "EMP_NONCOMPETE_BROAD"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": []
+    },
+    {
+      "id": "employment-10",
+      "docType": "employment",
+      "category": "risk",
+      "title": "employment / risk / employment-10",
+      "text": "APPOINTMENT LETTER\n1. Role. The Employee is appointed as Product Designer with effect from 01/07/2026.\n2. Compensation. The fixed monthly salary is INR 90,000 and the annual CTC is INR 10.8 lakh.\n3. Notice. Either party may end employment with 30 days notice or pay in lieu. Notice period can be bought out.\n4. Law and records. This employment is governed by the laws of the state. The entire agreement supersedes prior agreements. Amendments must be in writing.\n5. Grievance. A grievance process is available for the employee.\n\n9. Non-solicit\nThe employee shall not solicit any clients or employees after leaving.\n\n10. Variable pay\nThe employee may receive 30% variable pay at sole discretion and it is not guaranteed.",
+      "expectedPresent": [
+        "EMP_NONSOLICIT_BROAD",
+        "EMP_VARIABLE_PAY_DISCRETION"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": []
+    },
+    {
+      "id": "employment-11",
+      "docType": "employment",
+      "category": "risk",
+      "title": "employment / risk / employment-11",
+      "text": "APPOINTMENT LETTER\n1. Role. The Employee is appointed as Product Designer with effect from 01/07/2026.\n2. Compensation. The fixed monthly salary is INR 90,000 and the annual CTC is INR 10.8 lakh.\n3. Notice. Either party may end employment with 30 days notice or pay in lieu. Notice period can be bought out.\n4. Law and records. This employment is governed by the laws of the state. The entire agreement supersedes prior agreements. Amendments must be in writing.\n5. Grievance. A grievance process is available for the employee.\n\n6. Notice\nThe notice period is 90 days and must be served before leaving.\n\n9. Non-solicit\nThe employee shall not solicit any clients or employees after leaving.\n\n12. Withholding\nThe employer may withhold salary pending clearance.",
+      "expectedPresent": [
+        "EMP_NOTICE_LONG",
+        "EMP_NOTICE_UNPAID_SERVE",
+        "EMP_NONSOLICIT_BROAD",
+        "EMP_SALARY_WITHHOLD"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": []
+    },
+    {
+      "id": "employment-12",
+      "docType": "employment",
+      "category": "risk",
+      "title": "employment / risk / employment-12",
+      "text": "APPOINTMENT LETTER\n1. Role. The Employee is appointed as Product Designer with effect from 01/07/2026.\n2. Compensation. The fixed monthly salary is INR 90,000 and the annual CTC is INR 10.8 lakh.\n3. Notice. Either party may end employment with 30 days notice or pay in lieu. Notice period can be bought out.\n4. Law and records. This employment is governed by the laws of the state. The entire agreement supersedes prior agreements. Amendments must be in writing.\n5. Grievance. A grievance process is available for the employee.\n\n6. Notice\nThe notice period must be served in full and cannot be bought out.\n\n7. Service bond\nThe Employee must serve 18 months or repay training cost of INR 150,000. The entire amount is non-refundable.\n\n10. Variable pay\nThe employee may receive 30% variable pay at sole discretion and it is not guaranteed.\n\n13. Policies\nThe company may modify the handbook at any time without notice.",
+      "expectedPresent": [
+        "EMP_NOTICE_UNPAID_SERVE",
+        "EMP_BOND_HARSH",
+        "EMP_VARIABLE_PAY_DISCRETION",
+        "EMP_UNILATERAL_POLICY"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": []
+    },
+    {
+      "id": "terms-safe",
+      "docType": "terms",
+      "category": "false-positive",
+      "title": "terms / false-positive / terms-safe",
+      "text": "TERMS AND CONDITIONS\n1. Service. The subscription provides access to the platform for users with an account.\n2. Price. The monthly subscription fee is INR 499. The price is fixed for the term.\n3. Cancellation. You may cancel at any time in one click in the app. Cancellation is free.\n4. Refund. A refund is issued within 15 days of cancellation.\n5. Privacy. The privacy policy is linked on the website.\n6. Law. These terms are governed by the laws of the state. The entire agreement supersedes prior terms. Changes require written notice.\n\n7. Renewal\nThe plan renews only after you confirm in writing.\n\n8. Trial\nThe trial ends without any charge and you must opt in to start the plan.\n\n13. Data\nWe collect data only with your prior explicit consent and provide an opt out in the app.\n\n14. Disputes\nArbitration is optional and voluntary for both parties.",
+      "expectedPresent": [],
+      "expectedMissing": [],
+      "expectedAbsent": [
+        "TERMS_NO_CANCELLATION",
+        "TERMS_NO_REFUND_TIMELINE",
+        "TERMS_PRIVACY_LINK_MISSING",
+        "TERMS_AUTO_RENEW",
+        "TERMS_TRIAL_TO_PAID",
+        "TERMS_DATA_SHARING",
+        "TERMS_ARBITRATION"
+      ]
+    },
+    {
+      "id": "terms-minimal",
+      "docType": "terms",
+      "category": "missing-protections",
+      "title": "terms / missing-protections / terms-minimal",
+      "text": "TERMS OF SERVICE\n1. Service. The subscription service gives the user access to the platform.\n2. Payment. The monthly fee is INR 299.",
+      "expectedPresent": [],
+      "expectedMissing": [
+        "TERMS_NO_CANCELLATION",
+        "TERMS_NO_REFUND_TIMELINE",
+        "TERMS_PRIVACY_LINK_MISSING",
+        "COMMON_NO_GOVERNING_LAW",
+        "COMMON_ENTIRE_AGREEMENT",
+        "COMMON_NO_AMENDMENT_WRITING"
+      ],
+      "expectedAbsent": []
+    },
+    {
+      "id": "terms-01",
+      "docType": "terms",
+      "category": "risk",
+      "title": "terms / risk / terms-01",
+      "text": "TERMS AND CONDITIONS\n1. Service. The subscription provides access to the platform for users with an account.\n2. Price. The monthly subscription fee is INR 499. The price is fixed for the term.\n3. Cancellation. You may cancel at any time in one click in the app. Cancellation is free.\n4. Refund. A refund is issued within 15 days of cancellation.\n5. Privacy. The privacy policy is linked on the website.\n6. Law. These terms are governed by the laws of the state. The entire agreement supersedes prior terms. Changes require written notice.\n\n7. Renewal\nThe subscription will automatically renew unless cancelled seven days before the term ends.",
+      "expectedPresent": [
+        "TERMS_AUTO_RENEW"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": [
+        "TERMS_NO_CANCELLATION",
+        "TERMS_NO_REFUND_TIMELINE",
+        "TERMS_PRIVACY_LINK_MISSING"
+      ]
+    },
+    {
+      "id": "terms-02",
+      "docType": "terms",
+      "category": "risk",
+      "title": "terms / risk / terms-02",
+      "text": "TERMS AND CONDITIONS\n1. Service. The subscription provides access to the platform for users with an account.\n2. Price. The monthly subscription fee is INR 499. The price is fixed for the term.\n3. Cancellation. You may cancel at any time in one click in the app. Cancellation is free.\n4. Refund. A refund is issued within 15 days of cancellation.\n5. Privacy. The privacy policy is linked on the website.\n6. Law. These terms are governed by the laws of the state. The entire agreement supersedes prior terms. Changes require written notice.\n\n8. Trial\nThe free trial will automatically convert to a paid subscription at the end of the trial.",
+      "expectedPresent": [
+        "TERMS_TRIAL_TO_PAID"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": [
+        "TERMS_NO_CANCELLATION",
+        "TERMS_NO_REFUND_TIMELINE",
+        "TERMS_PRIVACY_LINK_MISSING"
+      ]
+    },
+    {
+      "id": "terms-03",
+      "docType": "terms",
+      "category": "risk",
+      "title": "terms / risk / terms-03",
+      "text": "TERMS AND CONDITIONS\n1. Service. The subscription provides access to the platform for users with an account.\n2. Price. The monthly subscription fee is INR 499. The price is fixed for the term.\n3. Cancellation. You may cancel at any time in one click in the app. Cancellation is free.\n4. Refund. A refund is issued within 15 days of cancellation.\n5. Privacy. The privacy policy is linked on the website.\n6. Law. These terms are governed by the laws of the state. The entire agreement supersedes prior terms. Changes require written notice.\n\n9. Cancellation\nYou must call customer care to cancel your subscription.",
+      "expectedPresent": [
+        "TERMS_CANCEL_FRICTION"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": [
+        "TERMS_NO_CANCELLATION",
+        "TERMS_NO_REFUND_TIMELINE",
+        "TERMS_PRIVACY_LINK_MISSING"
+      ]
+    },
+    {
+      "id": "terms-04",
+      "docType": "terms",
+      "category": "risk",
+      "title": "terms / risk / terms-04",
+      "text": "TERMS AND CONDITIONS\n1. Service. The subscription provides access to the platform for users with an account.\n2. Price. The monthly subscription fee is INR 499. The price is fixed for the term.\n3. Cancellation. You may cancel at any time in one click in the app. Cancellation is free.\n4. Refund. A refund is issued within 15 days of cancellation.\n5. Privacy. The privacy policy is linked on the website.\n6. Law. These terms are governed by the laws of the state. The entire agreement supersedes prior terms. Changes require written notice.\n\n10. Fees\nAll fees are non-refundable.",
+      "expectedPresent": [
+        "TERMS_NON_REFUNDABLE"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": [
+        "TERMS_NO_CANCELLATION",
+        "TERMS_NO_REFUND_TIMELINE",
+        "TERMS_PRIVACY_LINK_MISSING"
+      ]
+    },
+    {
+      "id": "terms-05",
+      "docType": "terms",
+      "category": "risk",
+      "title": "terms / risk / terms-05",
+      "text": "TERMS AND CONDITIONS\n1. Service. The subscription provides access to the platform for users with an account.\n2. Price. The monthly subscription fee is INR 499. The price is fixed for the term.\n3. Cancellation. You may cancel at any time in one click in the app. Cancellation is free.\n4. Refund. A refund is issued within 15 days of cancellation.\n5. Privacy. The privacy policy is linked on the website.\n6. Law. These terms are governed by the laws of the state. The entire agreement supersedes prior terms. Changes require written notice.\n\n11. Charges\nWe may change the subscription fee at any time without notice.",
+      "expectedPresent": [
+        "TERMS_UNILATERAL_PRICE"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": [
+        "TERMS_NO_CANCELLATION",
+        "TERMS_NO_REFUND_TIMELINE",
+        "TERMS_PRIVACY_LINK_MISSING"
+      ]
+    },
+    {
+      "id": "terms-06",
+      "docType": "terms",
+      "category": "risk",
+      "title": "terms / risk / terms-06",
+      "text": "TERMS AND CONDITIONS\n1. Service. The subscription provides access to the platform for users with an account.\n2. Price. The monthly subscription fee is INR 499. The price is fixed for the term.\n3. Cancellation. You may cancel at any time in one click in the app. Cancellation is free.\n4. Refund. A refund is issued within 15 days of cancellation.\n5. Privacy. The privacy policy is linked on the website.\n6. Law. These terms are governed by the laws of the state. The entire agreement supersedes prior terms. Changes require written notice.\n\n12. Updates\nWe may modify these terms at any time.",
+      "expectedPresent": [
+        "TERMS_UNILATERAL_TERMS"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": [
+        "TERMS_NO_CANCELLATION",
+        "TERMS_NO_REFUND_TIMELINE",
+        "TERMS_PRIVACY_LINK_MISSING"
+      ]
+    },
+    {
+      "id": "terms-07",
+      "docType": "terms",
+      "category": "risk",
+      "title": "terms / risk / terms-07",
+      "text": "TERMS AND CONDITIONS\n1. Service. The subscription provides access to the platform for users with an account.\n2. Price. The monthly subscription fee is INR 499. The price is fixed for the term.\n3. Cancellation. You may cancel at any time in one click in the app. Cancellation is free.\n4. Refund. A refund is issued within 15 days of cancellation.\n5. Privacy. The privacy policy is linked on the website.\n6. Law. These terms are governed by the laws of the state. The entire agreement supersedes prior terms. Changes require written notice.\n\n13. Data\nWe share your personal data with third party partners for advertising.",
+      "expectedPresent": [
+        "TERMS_DATA_SHARING"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": [
+        "TERMS_NO_CANCELLATION",
+        "TERMS_NO_REFUND_TIMELINE",
+        "TERMS_PRIVACY_LINK_MISSING"
+      ]
+    },
+    {
+      "id": "terms-08",
+      "docType": "terms",
+      "category": "risk",
+      "title": "terms / risk / terms-08",
+      "text": "TERMS AND CONDITIONS\n1. Service. The subscription provides access to the platform for users with an account.\n2. Price. The monthly subscription fee is INR 499. The price is fixed for the term.\n3. Cancellation. You may cancel at any time in one click in the app. Cancellation is free.\n4. Refund. A refund is issued within 15 days of cancellation.\n5. Privacy. The privacy policy is linked on the website.\n6. Law. These terms are governed by the laws of the state. The entire agreement supersedes prior terms. Changes require written notice.\n\n7. Renewal\nThe subscription will automatically renew unless cancelled seven days before the term ends.\n\n8. Trial\nThe free trial will automatically convert to a paid subscription at the end of the trial.",
+      "expectedPresent": [
+        "TERMS_AUTO_RENEW",
+        "TERMS_TRIAL_TO_PAID"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": [
+        "TERMS_NO_CANCELLATION",
+        "TERMS_NO_REFUND_TIMELINE",
+        "TERMS_PRIVACY_LINK_MISSING"
+      ]
+    },
+    {
+      "id": "terms-09",
+      "docType": "terms",
+      "category": "risk",
+      "title": "terms / risk / terms-09",
+      "text": "TERMS AND CONDITIONS\n1. Service. The subscription provides access to the platform for users with an account.\n2. Price. The monthly subscription fee is INR 499. The price is fixed for the term.\n3. Cancellation. You may cancel at any time in one click in the app. Cancellation is free.\n4. Refund. A refund is issued within 15 days of cancellation.\n5. Privacy. The privacy policy is linked on the website.\n6. Law. These terms are governed by the laws of the state. The entire agreement supersedes prior terms. Changes require written notice.\n\n9. Cancellation\nYou must call customer care to cancel your subscription.\n\n10. Fees\nAll fees are non-refundable.",
+      "expectedPresent": [
+        "TERMS_CANCEL_FRICTION",
+        "TERMS_NON_REFUNDABLE"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": [
+        "TERMS_NO_CANCELLATION",
+        "TERMS_NO_REFUND_TIMELINE",
+        "TERMS_PRIVACY_LINK_MISSING"
+      ]
+    },
+    {
+      "id": "terms-10",
+      "docType": "terms",
+      "category": "risk",
+      "title": "terms / risk / terms-10",
+      "text": "TERMS AND CONDITIONS\n1. Service. The subscription provides access to the platform for users with an account.\n2. Price. The monthly subscription fee is INR 499. The price is fixed for the term.\n3. Cancellation. You may cancel at any time in one click in the app. Cancellation is free.\n4. Refund. A refund is issued within 15 days of cancellation.\n5. Privacy. The privacy policy is linked on the website.\n6. Law. These terms are governed by the laws of the state. The entire agreement supersedes prior terms. Changes require written notice.\n\n11. Charges\nWe may change the subscription fee at any time without notice.\n\n12. Updates\nWe may modify these terms at any time.",
+      "expectedPresent": [
+        "TERMS_UNILATERAL_PRICE",
+        "TERMS_UNILATERAL_TERMS"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": [
+        "TERMS_NO_CANCELLATION",
+        "TERMS_NO_REFUND_TIMELINE",
+        "TERMS_PRIVACY_LINK_MISSING"
+      ]
+    },
+    {
+      "id": "terms-11",
+      "docType": "terms",
+      "category": "risk",
+      "title": "terms / risk / terms-11",
+      "text": "TERMS AND CONDITIONS\n1. Service. The subscription provides access to the platform for users with an account.\n2. Price. The monthly subscription fee is INR 499. The price is fixed for the term.\n3. Cancellation. You may cancel at any time in one click in the app. Cancellation is free.\n4. Refund. A refund is issued within 15 days of cancellation.\n5. Privacy. The privacy policy is linked on the website.\n6. Law. These terms are governed by the laws of the state. The entire agreement supersedes prior terms. Changes require written notice.\n\n8. Trial\nThe free trial will automatically convert to a paid subscription at the end of the trial.\n\n11. Charges\nWe may change the subscription fee at any time without notice.\n\n14. Disputes\nAll disputes are resolved by binding arbitration.",
+      "expectedPresent": [
+        "TERMS_TRIAL_TO_PAID",
+        "TERMS_UNILATERAL_PRICE",
+        "TERMS_ARBITRATION"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": [
+        "TERMS_NO_CANCELLATION",
+        "TERMS_NO_REFUND_TIMELINE",
+        "TERMS_PRIVACY_LINK_MISSING"
+      ]
+    },
+    {
+      "id": "terms-12",
+      "docType": "terms",
+      "category": "risk",
+      "title": "terms / risk / terms-12",
+      "text": "TERMS AND CONDITIONS\n1. Service. The subscription provides access to the platform for users with an account.\n2. Price. The monthly subscription fee is INR 499. The price is fixed for the term.\n3. Cancellation. You may cancel at any time in one click in the app. Cancellation is free.\n4. Refund. A refund is issued within 15 days of cancellation.\n5. Privacy. The privacy policy is linked on the website.\n6. Law. These terms are governed by the laws of the state. The entire agreement supersedes prior terms. Changes require written notice.\n\n7. Renewal\nThe subscription will automatically renew unless cancelled seven days before the term ends.\n\n9. Cancellation\nYou must call customer care to cancel your subscription.\n\n12. Updates\nWe may modify these terms at any time.\n\n15. Claims\nYou waive the right to a class action.",
+      "expectedPresent": [
+        "TERMS_AUTO_RENEW",
+        "TERMS_CANCEL_FRICTION",
+        "TERMS_UNILATERAL_TERMS",
+        "TERMS_CLASS_WAIVER"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": [
+        "TERMS_NO_CANCELLATION",
+        "TERMS_NO_REFUND_TIMELINE",
+        "TERMS_PRIVACY_LINK_MISSING"
+      ]
+    },
+    {
+      "id": "loan-safe",
+      "docType": "loan",
+      "category": "false-positive",
+      "title": "loan / false-positive / loan-safe",
+      "text": "LOAN AGREEMENT\n1. Loan. The Borrower receives a loan of INR 500,000 from the Lender. The interest rate is fixed at 9%.\n2. Repayment. The repayment schedule lists 36 equal EMIs. A copy is attached to this agreement.\n3. Prepayment. The borrower may prepay the loan without any foreclosure charge.\n4. Charges. Processing fees of INR 2,000 are disclosed in the sanction letter.\n5. Redressal. The lender has a grievance process and ombudsman details for the borrower.\n6. Law. This loan is governed by the laws of the state. The entire agreement supersedes prior agreements. Amendments must be in writing.\n\n7. Foreclosure\nThere is no prepayment charge on this loan.\n\n9. Interest\nThe rate is fixed for the loan term.\n\n10. Security\nThe specific purchased vehicle is the only collateral.\n\n11. Default\nAfter 30 days notice and a cure period the lender may recall the loan.",
+      "expectedPresent": [],
+      "expectedMissing": [],
+      "expectedAbsent": [
+        "LOAN_NO_REPAYMENT_SCHEDULE",
+        "LOAN_NO_PREPAYMENT_RIGHT",
+        "LOAN_NO_GRIEVANCE",
+        "LOAN_PREPAYMENT_FEE_HIGH",
+        "LOAN_INTEREST_CHANGE",
+        "LOAN_COLLATERAL_SWEEP",
+        "LOAN_DEFAULT_ACCELERATION"
+      ]
+    },
+    {
+      "id": "loan-minimal",
+      "docType": "loan",
+      "category": "missing-protections",
+      "title": "loan / missing-protections / loan-minimal",
+      "text": "LOAN AGREEMENT\n1. Loan. The borrower owes the lender INR 200,000 at 10% interest.\n2. EMI. The EMI is INR 9,000 each month.",
+      "expectedPresent": [],
+      "expectedMissing": [
+        "LOAN_NO_REPAYMENT_SCHEDULE",
+        "LOAN_NO_PREPAYMENT_RIGHT",
+        "LOAN_NO_GRIEVANCE",
+        "COMMON_NO_GOVERNING_LAW",
+        "COMMON_ENTIRE_AGREEMENT",
+        "COMMON_NO_AMENDMENT_WRITING"
+      ],
+      "expectedAbsent": []
+    },
+    {
+      "id": "loan-01",
+      "docType": "loan",
+      "category": "risk",
+      "title": "loan / risk / loan-01",
+      "text": "LOAN AGREEMENT\n1. Loan. The Borrower receives a loan of INR 500,000 from the Lender. The interest rate is fixed at 9%.\n2. Repayment. The repayment schedule lists 36 equal EMIs. A copy is attached to this agreement.\n3. Prepayment. The borrower may prepay the loan without any foreclosure charge.\n4. Charges. Processing fees of INR 2,000 are disclosed in the sanction letter.\n5. Redressal. The lender has a grievance process and ombudsman details for the borrower.\n6. Law. This loan is governed by the laws of the state. The entire agreement supersedes prior agreements. Amendments must be in writing.\n\n7. Foreclosure\nA pre-closure charge of 5% of the outstanding principal applies.",
+      "expectedPresent": [
+        "LOAN_PREPAYMENT_FEE_HIGH"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": [
+        "LOAN_NO_REPAYMENT_SCHEDULE",
+        "LOAN_NO_PREPAYMENT_RIGHT",
+        "LOAN_NO_GRIEVANCE"
+      ]
+    },
+    {
+      "id": "loan-02",
+      "docType": "loan",
+      "category": "risk",
+      "title": "loan / risk / loan-02",
+      "text": "LOAN AGREEMENT\n1. Loan. The Borrower receives a loan of INR 500,000 from the Lender. The interest rate is fixed at 9%.\n2. Repayment. The repayment schedule lists 36 equal EMIs. A copy is attached to this agreement.\n3. Prepayment. The borrower may prepay the loan without any foreclosure charge.\n4. Charges. Processing fees of INR 2,000 are disclosed in the sanction letter.\n5. Redressal. The lender has a grievance process and ombudsman details for the borrower.\n6. Law. This loan is governed by the laws of the state. The entire agreement supersedes prior agreements. Amendments must be in writing.\n\n8. Fees\nProcessing charges are as applicable as per the lender's policy.",
+      "expectedPresent": [
+        "LOAN_PROCESSING_FEE_VAGUE"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": [
+        "LOAN_NO_REPAYMENT_SCHEDULE",
+        "LOAN_NO_PREPAYMENT_RIGHT",
+        "LOAN_NO_GRIEVANCE"
+      ]
+    },
+    {
+      "id": "loan-03",
+      "docType": "loan",
+      "category": "risk",
+      "title": "loan / risk / loan-03",
+      "text": "LOAN AGREEMENT\n1. Loan. The Borrower receives a loan of INR 500,000 from the Lender. The interest rate is fixed at 9%.\n2. Repayment. The repayment schedule lists 36 equal EMIs. A copy is attached to this agreement.\n3. Prepayment. The borrower may prepay the loan without any foreclosure charge.\n4. Charges. Processing fees of INR 2,000 are disclosed in the sanction letter.\n5. Redressal. The lender has a grievance process and ombudsman details for the borrower.\n6. Law. This loan is governed by the laws of the state. The entire agreement supersedes prior agreements. Amendments must be in writing.\n\n9. Interest\nThe interest rate may be revised by the lender at its discretion without notice.",
+      "expectedPresent": [
+        "LOAN_INTEREST_CHANGE"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": [
+        "LOAN_NO_REPAYMENT_SCHEDULE",
+        "LOAN_NO_PREPAYMENT_RIGHT",
+        "LOAN_NO_GRIEVANCE"
+      ]
+    },
+    {
+      "id": "loan-04",
+      "docType": "loan",
+      "category": "risk",
+      "title": "loan / risk / loan-04",
+      "text": "LOAN AGREEMENT\n1. Loan. The Borrower receives a loan of INR 500,000 from the Lender. The interest rate is fixed at 9%.\n2. Repayment. The repayment schedule lists 36 equal EMIs. A copy is attached to this agreement.\n3. Prepayment. The borrower may prepay the loan without any foreclosure charge.\n4. Charges. Processing fees of INR 2,000 are disclosed in the sanction letter.\n5. Redressal. The lender has a grievance process and ombudsman details for the borrower.\n6. Law. This loan is governed by the laws of the state. The entire agreement supersedes prior agreements. Amendments must be in writing.\n\n10. Security\nAll assets of the borrower are held as collateral for the loan.",
+      "expectedPresent": [
+        "LOAN_COLLATERAL_SWEEP"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": [
+        "LOAN_NO_REPAYMENT_SCHEDULE",
+        "LOAN_NO_PREPAYMENT_RIGHT",
+        "LOAN_NO_GRIEVANCE"
+      ]
+    },
+    {
+      "id": "loan-05",
+      "docType": "loan",
+      "category": "risk",
+      "title": "loan / risk / loan-05",
+      "text": "LOAN AGREEMENT\n1. Loan. The Borrower receives a loan of INR 500,000 from the Lender. The interest rate is fixed at 9%.\n2. Repayment. The repayment schedule lists 36 equal EMIs. A copy is attached to this agreement.\n3. Prepayment. The borrower may prepay the loan without any foreclosure charge.\n4. Charges. Processing fees of INR 2,000 are disclosed in the sanction letter.\n5. Redressal. The lender has a grievance process and ombudsman details for the borrower.\n6. Law. This loan is governed by the laws of the state. The entire agreement supersedes prior agreements. Amendments must be in writing.\n\n11. Default\nOn default, the entire loan amount shall become due immediately.",
+      "expectedPresent": [
+        "LOAN_DEFAULT_ACCELERATION"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": [
+        "LOAN_NO_REPAYMENT_SCHEDULE",
+        "LOAN_NO_PREPAYMENT_RIGHT",
+        "LOAN_NO_GRIEVANCE"
+      ]
+    },
+    {
+      "id": "loan-06",
+      "docType": "loan",
+      "category": "risk",
+      "title": "loan / risk / loan-06",
+      "text": "LOAN AGREEMENT\n1. Loan. The Borrower receives a loan of INR 500,000 from the Lender. The interest rate is fixed at 9%.\n2. Repayment. The repayment schedule lists 36 equal EMIs. A copy is attached to this agreement.\n3. Prepayment. The borrower may prepay the loan without any foreclosure charge.\n4. Charges. Processing fees of INR 2,000 are disclosed in the sanction letter.\n5. Redressal. The lender has a grievance process and ombudsman details for the borrower.\n6. Law. This loan is governed by the laws of the state. The entire agreement supersedes prior agreements. Amendments must be in writing.\n\n12. Reporting\nThe lender may report borrower data to credit bureaus.",
+      "expectedPresent": [
+        "LOAN_DATA_SHARING"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": [
+        "LOAN_NO_REPAYMENT_SCHEDULE",
+        "LOAN_NO_PREPAYMENT_RIGHT",
+        "LOAN_NO_GRIEVANCE"
+      ]
+    },
+    {
+      "id": "loan-07",
+      "docType": "loan",
+      "category": "risk",
+      "title": "loan / risk / loan-07",
+      "text": "LOAN AGREEMENT\n1. Loan. The Borrower receives a loan of INR 500,000 from the Lender. The interest rate is fixed at 9%.\n2. Repayment. The repayment schedule lists 36 equal EMIs. A copy is attached to this agreement.\n3. Prepayment. The borrower may prepay the loan without any foreclosure charge.\n4. Charges. Processing fees of INR 2,000 are disclosed in the sanction letter.\n5. Redressal. The lender has a grievance process and ombudsman details for the borrower.\n6. Law. This loan is governed by the laws of the state. The entire agreement supersedes prior agreements. Amendments must be in writing.\n\n13. Disputes\nAll disputes are subject to mandatory arbitration.",
+      "expectedPresent": [
+        "LOAN_ARBITRATION"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": [
+        "LOAN_NO_REPAYMENT_SCHEDULE",
+        "LOAN_NO_PREPAYMENT_RIGHT",
+        "LOAN_NO_GRIEVANCE"
+      ]
+    },
+    {
+      "id": "loan-08",
+      "docType": "loan",
+      "category": "risk",
+      "title": "loan / risk / loan-08",
+      "text": "LOAN AGREEMENT\n1. Loan. The Borrower receives a loan of INR 500,000 from the Lender. The interest rate is fixed at 9%.\n2. Repayment. The repayment schedule lists 36 equal EMIs. A copy is attached to this agreement.\n3. Prepayment. The borrower may prepay the loan without any foreclosure charge.\n4. Charges. Processing fees of INR 2,000 are disclosed in the sanction letter.\n5. Redressal. The lender has a grievance process and ombudsman details for the borrower.\n6. Law. This loan is governed by the laws of the state. The entire agreement supersedes prior agreements. Amendments must be in writing.\n\n7. Foreclosure\nA pre-closure charge of 5% of the outstanding principal applies.\n\n8. Fees\nProcessing charges are as applicable as per the lender's policy.",
+      "expectedPresent": [
+        "LOAN_PREPAYMENT_FEE_HIGH",
+        "LOAN_PROCESSING_FEE_VAGUE"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": [
+        "LOAN_NO_REPAYMENT_SCHEDULE",
+        "LOAN_NO_PREPAYMENT_RIGHT",
+        "LOAN_NO_GRIEVANCE"
+      ]
+    },
+    {
+      "id": "loan-09",
+      "docType": "loan",
+      "category": "risk",
+      "title": "loan / risk / loan-09",
+      "text": "LOAN AGREEMENT\n1. Loan. The Borrower receives a loan of INR 500,000 from the Lender. The interest rate is fixed at 9%.\n2. Repayment. The repayment schedule lists 36 equal EMIs. A copy is attached to this agreement.\n3. Prepayment. The borrower may prepay the loan without any foreclosure charge.\n4. Charges. Processing fees of INR 2,000 are disclosed in the sanction letter.\n5. Redressal. The lender has a grievance process and ombudsman details for the borrower.\n6. Law. This loan is governed by the laws of the state. The entire agreement supersedes prior agreements. Amendments must be in writing.\n\n9. Interest\nThe interest rate may be revised by the lender at its discretion without notice.\n\n10. Security\nAll assets of the borrower are held as collateral for the loan.",
+      "expectedPresent": [
+        "LOAN_INTEREST_CHANGE",
+        "LOAN_COLLATERAL_SWEEP"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": [
+        "LOAN_NO_REPAYMENT_SCHEDULE",
+        "LOAN_NO_PREPAYMENT_RIGHT",
+        "LOAN_NO_GRIEVANCE"
+      ]
+    },
+    {
+      "id": "loan-10",
+      "docType": "loan",
+      "category": "risk",
+      "title": "loan / risk / loan-10",
+      "text": "LOAN AGREEMENT\n1. Loan. The Borrower receives a loan of INR 500,000 from the Lender. The interest rate is fixed at 9%.\n2. Repayment. The repayment schedule lists 36 equal EMIs. A copy is attached to this agreement.\n3. Prepayment. The borrower may prepay the loan without any foreclosure charge.\n4. Charges. Processing fees of INR 2,000 are disclosed in the sanction letter.\n5. Redressal. The lender has a grievance process and ombudsman details for the borrower.\n6. Law. This loan is governed by the laws of the state. The entire agreement supersedes prior agreements. Amendments must be in writing.\n\n11. Default\nOn default, the entire loan amount shall become due immediately.\n\n12. Reporting\nThe lender may report borrower data to credit bureaus.",
+      "expectedPresent": [
+        "LOAN_DEFAULT_ACCELERATION",
+        "LOAN_DATA_SHARING"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": [
+        "LOAN_NO_REPAYMENT_SCHEDULE",
+        "LOAN_NO_PREPAYMENT_RIGHT",
+        "LOAN_NO_GRIEVANCE"
+      ]
+    },
+    {
+      "id": "loan-11",
+      "docType": "loan",
+      "category": "risk",
+      "title": "loan / risk / loan-11",
+      "text": "LOAN AGREEMENT\n1. Loan. The Borrower receives a loan of INR 500,000 from the Lender. The interest rate is fixed at 9%.\n2. Repayment. The repayment schedule lists 36 equal EMIs. A copy is attached to this agreement.\n3. Prepayment. The borrower may prepay the loan without any foreclosure charge.\n4. Charges. Processing fees of INR 2,000 are disclosed in the sanction letter.\n5. Redressal. The lender has a grievance process and ombudsman details for the borrower.\n6. Law. This loan is governed by the laws of the state. The entire agreement supersedes prior agreements. Amendments must be in writing.\n\n8. Fees\nProcessing charges are as applicable as per the lender's policy.\n\n11. Default\nOn default, the entire loan amount shall become due immediately.\n\n7. Foreclosure\nA pre-closure charge of 5% of the outstanding principal applies.",
+      "expectedPresent": [
+        "LOAN_PROCESSING_FEE_VAGUE",
+        "LOAN_DEFAULT_ACCELERATION",
+        "LOAN_PREPAYMENT_FEE_HIGH"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": [
+        "LOAN_NO_REPAYMENT_SCHEDULE",
+        "LOAN_NO_PREPAYMENT_RIGHT",
+        "LOAN_NO_GRIEVANCE"
+      ]
+    },
+    {
+      "id": "loan-12",
+      "docType": "loan",
+      "category": "risk",
+      "title": "loan / risk / loan-12",
+      "text": "LOAN AGREEMENT\n1. Loan. The Borrower receives a loan of INR 500,000 from the Lender. The interest rate is fixed at 9%.\n2. Repayment. The repayment schedule lists 36 equal EMIs. A copy is attached to this agreement.\n3. Prepayment. The borrower may prepay the loan without any foreclosure charge.\n4. Charges. Processing fees of INR 2,000 are disclosed in the sanction letter.\n5. Redressal. The lender has a grievance process and ombudsman details for the borrower.\n6. Law. This loan is governed by the laws of the state. The entire agreement supersedes prior agreements. Amendments must be in writing.\n\n7. Foreclosure\nA pre-closure charge of 5% of the outstanding principal applies.\n\n9. Interest\nThe interest rate may be revised by the lender at its discretion without notice.\n\n12. Reporting\nThe lender may report borrower data to credit bureaus.\n\n8. Fees\nProcessing charges are as applicable as per the lender's policy.",
+      "expectedPresent": [
+        "LOAN_PREPAYMENT_FEE_HIGH",
+        "LOAN_INTEREST_CHANGE",
+        "LOAN_DATA_SHARING",
+        "LOAN_PROCESSING_FEE_VAGUE"
+      ],
+      "expectedMissing": [],
+      "expectedAbsent": [
+        "LOAN_NO_REPAYMENT_SCHEDULE",
+        "LOAN_NO_PREPAYMENT_RIGHT",
+        "LOAN_NO_GRIEVANCE"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+[
+  {
+    "id": "LOAN_PREPAYMENT_FEE_HIGH",
+    "docTypes": [
+      "loan"
+    ],
+    "family": "prepayment-fee",
+    "severity": "critical",
+    "weight": 16,
+    "playbookId": "prepayment-penalty",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "\\b(?:pre[-\\s]?payment|foreclosure|pre[-\\s]?closure|early\\s+closure)\\b"
+      ]
+    },
+    "numeric": {
+      "extract": "percent",
+      "pattern": "(?:(?<=(?:pre[-\\s]?payment|foreclosure|pre[-\\s]?closure|early\\s+closure)[^.]{0,140}?)|(?=[0-9]+(?:\\.[0-9]+)?\\s*%[^.]{0,60}?(?:pre[-\\s]?payment|foreclosure|pre[-\\s]?closure|early\\s+closure)))([0-9]+(?:\\.[0-9]+)?)\\s*%",
+      "compare": "gt",
+      "value": 2.5,
+      "label": "%"
+    }
+  },
+  {
+    "id": "LOAN_PROCESSING_FEE_VAGUE",
+    "docTypes": [
+      "loan"
+    ],
+    "family": "fees",
+    "severity": "caution",
+    "weight": 7,
+    "playbookId": "prepayment-penalty",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "(?:processing|administrative|documentation)\\s+(?:charges?|fees?)[^.]{0,80}?(?:as\\s+applicable|as\\s+per(?:the\\s+)?(?:lender|bank)?'?s?(?:policy|discretion)|at(?:the\\s+)?(?:lender|bank)?'?s?\\s+discretion)",
+        "(?:fees?|charges?)[^.]{0,60}?as\\s+per(?:the\\s+)?(?:lender|bank)'?s?\\s+policy",
+        "(?:processing\\s+fees?|charges?)[^.]{0,80}?(?:not\\s+specified|to\\s+be\\s+intimated|as\\s+determined)"
+      ],
+      "noneOf": [
+        "(?:processing|administrative|documentation)\\s+(?:charges?|fees?)[^.]{0,60}?(?:of|is|are|shall\\s+be)[^.]{0,40}(?:₹|rs\\.?|inr|\\$|usd)",
+        "(?:fees?|charges?)[^.]{0,60}?(?:disclosed|specified)[^.]{0,40}(?:amount|₹|rs\\.?)"
+      ]
+    }
+  },
+  {
+    "id": "LOAN_INTEREST_CHANGE",
+    "docTypes": [
+      "loan"
+    ],
+    "family": "interest-rate",
+    "severity": "high",
+    "weight": 12,
+    "playbookId": "unilateral-change-switch",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "(?:interest\\s+rate|rate\\s+of\\s+interest)[^.]{0,100}?(?:may|can|shall)\\s+(?:be\\s+)?(?:change|revise|vary|fluctuate)[^.]{0,80}?(?:discretion|without(?:any\\s+)?notice|at\\s+any\\s+time)",
+        "(?:lender|bank)[^.]{0,80}?(?:may|can|reserves?\\s+the\\s+right\\s+to)[^.]{0,60}?(?:revise|change|vary)[^.]{0,60}?(?:interest|rate)",
+        "(?:variable|floating)\\s+rate[^.]{0,80}?without(?:any\\s+)?(?:prior\\s+)?notice"
+      ],
+      "noneOf": [
+        "rate(?:is|shall\\s+be)\\s+fixed",
+        "(?:change|revision)[^.]{0,60}?(?:with(?:at\\s+least\\s+)?[0-9]+(?:days?|months?)[^.]{0,30}?notice|with\\s+prior\\s+notice)"
+      ]
+    }
+  },
+  {
+    "id": "LOAN_COLLATERAL_SWEEP",
+    "docTypes": [
+      "loan"
+    ],
+    "family": "collateral",
+    "severity": "high",
+    "weight": 12,
+    "playbookId": "loan-collateral-sweep",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "(?:all|any|every)(?:of(?:the\\s+)?(?:borrower'?s|your)\\s+)?(?:assets|properties|movable\\s+and\\s+immovable)[^.]{0,80}?(?:collateral|security|charge|lien)",
+        "(?:collateral|security|lien)[^.]{0,80}?(?:all|any|every)(?:assets|properties)",
+        "(?:assets|properties)[^.]{0,80}?(?:of|belonging\\s+to)\\s+(?:the\\s+)?(?:borrower|you)[^.]{0,80}?(?:collateral|security|charge|lien)",
+      "(?:any|all)\\s+future(?:assets|property|income)",
+        "blanket\\s+lien"
+      ],
+      "noneOf": [
+        "(?:specific|identified|particular)(?:asset|property)[^.]{0,60}?(?:as\\s+)?collateral",
+        "limited\\s+to(?:the\\s+)?(?:financed|purchased)(?:asset|property|vehicle)"
+      ]
+    }
+  },
+  {
+    "id": "LOAN_DEFAULT_ACCELERATION",
+    "docTypes": [
+      "loan"
+    ],
+    "family": "acceleration",
+    "severity": "critical",
+    "weight": 15,
+    "playbookId": "prepayment-penalty",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "(?:entire|whole|full)\\s*(?:loan|outstanding|amount|balance)[^.]{0,80}?(?:become|due|payable|repayable)[^.]{0,60}?(?:on|upon|in\\s+event\\s+of)\\s+default",
+        "(?:accelerate|acceleration)[^.]{0,80}?(?:whole|entire|full)(?:amount|loan|balance)",
+        "(?:immediate|forthwith)\\s+repayment[^.]{0,80}?(?:full|entire|whole)(?:balance|amount|loan)",
+        "on\\s+default[^.]{0,120}?(?:entire|whole|full)\\s+loan\\s+amount[^.]{0,40}?due",
+      "on\\s+default[^.]{0,80}?(?:entire|whole|full)\\s*(?:loan|amount|balance)(?:\\s+shall)?(?:\\s+become)?\\s+due"
+      ],
+      "noneOf": [
+        "(?:after|upon)\\s+(?:[0-9]+|\\w+)(?:days?|months?)[^.]{0,60}?(?:notice|cure\\s+period)",
+        "default[^.]{0,80}?(?:cure|rectify)[^.]{0,40}?within"
+      ]
+    }
+  },
+  {
+    "id": "LOAN_NO_REPAYMENT_SCHEDULE",
+    "docTypes": [
+      "loan"
+    ],
+    "family": "repayment-schedule",
+    "severity": "high",
+    "weight": 9,
+    "playbookId": "prepayment-penalty",
+    "kind": "missing",
+    "requiresAny": [
+      "\\b(?:loan|emi|borrower|installment|instalment)\\b"
+    ],
+    "absent": [
+      "repayment\\s+schedule",
+      "emi\\s+schedule",
+      "(?:schedule|chart)[^.]{0,40}?(?:repayment|emis?)",
+      "amorti[sz]ation\\s+schedule"
+    ]
+  },
+  {
+    "id": "LOAN_NO_PREPAYMENT_RIGHT",
+    "docTypes": [
+      "loan"
+    ],
+    "family": "prepayment-right",
+    "severity": "high",
+    "weight": 9,
+    "playbookId": "prepayment-penalty",
+    "kind": "missing",
+    "requiresAny": [
+      "\\b(?:loan|borrower|emi)\\b"
+    ],
+    "absent": [
+      "pre[-\\s]?payment",
+      "foreclosure",
+      "pre[-\\s]?closure",
+      "early\\s+closure"
+    ]
+  },
+  {
+    "id": "LOAN_DATA_SHARING",
+    "docTypes": [
+      "loan"
+    ],
+    "family": "data-sharing",
+    "severity": "high",
+    "weight": 10,
+    "playbookId": "data-broker-deal",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "(?:share|disclose|report)[^.]{0,80}?(?:credit(?:information|data|history)|borrower(?:data|information))",
+        "(?:report|submit)[^.]{0,80}?credit\\s+bureaus?",
+        "(?:credit\\s+bureau|bureaus)[^.]{0,80}?(?:receive|access|use)[^.]{0,60}?(?:information|data)",
+        "(?:share|provide)[^.]{0,60}?(?:borrower|customer)(?:data|information)[^.]{0,60}?(?:third\\s+part(?:y|ies)|lender|partner)"
+      ]
+    }
+  },
+  {
+    "id": "LOAN_ARBITRATION",
+    "docTypes": [
+      "loan"
+    ],
+    "family": "arbitration",
+    "severity": "high",
+    "weight": 11,
+    "playbookId": "arbitration-shield",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "\\barbitration\\b",
+        "\\barbitrator\\b",
+        "\\barbitral\\b"
+      ],
+      "noneOf": [
+        "arbitration(?:is\\s+)?optional",
+        "voluntary\\s+arbitration"
+      ]
+    }
+  },
+  {
+    "id": "LOAN_NO_GRIEVANCE",
+    "docTypes": [
+      "loan"
+    ],
+    "family": "grievance",
+    "severity": "caution",
+    "weight": 6,
+    "playbookId": "unilateral-change-switch",
+    "kind": "missing",
+    "requiresAny": [
+      "\\b(?:lender|borrower|bank|loan)\\b"
+    ],
+    "absent": [
+      "\\bgrievance\\b",
+      "\\bcomplaint\\b",
+      "\\bombudsman\\b",
+      "\\btribunal\\b",
+      "customer\\s+care(?:cell|redressal)"
+    ]
+  }
+]

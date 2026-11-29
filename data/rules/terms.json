@@ -1,0 +1,302 @@
+[
+  {
+    "id": "TERMS_AUTO_RENEW",
+    "docTypes": [
+      "terms"
+    ],
+    "family": "auto-renewal",
+    "severity": "critical",
+    "weight": 17,
+    "playbookId": "silent-auto-renewal",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "(?:automatically|auto[-\\s]?)\\s*renew",
+        "renew(?:al|ed)?\\s+unless(?:cancelled|canceled|terminated)",
+        "(?:subscription|membership|plan)[^.]{0,80}?renew[^.]{0,60}?automatically",
+        "unless(?:you\\s+)?(?:cancel|terminate)[^.]{0,60}?(?:renew|charge)"
+      ],
+      "noneOf": [
+        "cancel(?:anytime|at\\s+any\\s+time)[^.]{0,60}?without(?:any\\s+)?penalty",
+        "one[-\\s]?click\\s+cancel(?:lation)?",
+        "cancel[^.]{0,40}?(?:in\\s+one\\s+click|directly\\s+in\\s+the\\s+app)"
+      ]
+    }
+  },
+  {
+    "id": "TERMS_TRIAL_TO_PAID",
+    "docTypes": [
+      "terms"
+    ],
+    "family": "trial-conversion",
+    "severity": "high",
+    "weight": 12,
+    "playbookId": "silent-auto-renewal",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "(?:free\\s+)?trial[^.]{0,80}?(?:convert|automatically(?:become|start|begin)|will\\s+begin)",
+        "trial(?:period\\s+)?ends?[^.]{0,80}?(?:subscription|membership|plan)[^.]{0,40}?(?:begin|start|charge)",
+        "(?:card|payment\\s+method)[^.]{0,80}?charged[^.]{0,60}?after(?:the\\s+)?trial",
+        "after(?:the\\s+)?trial[^.]{0,80}?(?:charged|billed|subscription\\s+begins)"
+      ],
+      "noneOf": [
+        "no\\s+charge[^.]{0,40}?after(?:the\\s+)?trial",
+        "trial[^.]{0,40}?(?:ends|expires)[^.]{0,60}?without(?:any\\s+)?charge"
+      ]
+    }
+  },
+  {
+    "id": "TERMS_CANCEL_FRICTION",
+    "docTypes": [
+      "terms"
+    ],
+    "family": "cancellation",
+    "severity": "high",
+    "weight": 11,
+    "playbookId": "cancellation-maze",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "(?:call|contact)[^.]{0,60}?customer\\s*(?:care|support|service)[^.]{0,60}?(?:to|cancel|for\\s+cancel)",
+        "(?:cancellation|cancel)[^.]{0,80}?(?:subject\\s+to(?:approval|confirmation)|requires?\\s+approval)",
+        "(?:cannot|can\\s+not|unable\\s+to)[^.]{0,40}?cancel[^.]{0,60}?(?:online|through\\s+the\\s+app|self[-\\s]?serve)",
+        "(?:cancel|terminate)[^.]{0,60}?(?:only\\s+by|only\\s+through)(?:phone|email|calling)"
+      ],
+      "noneOf": [
+        "cancel(?:anytime|at\\s+any\\s+time)[^.]{0,60}?(?:online|in\\s+one\\s+click|without(?:any\\s+)?penalty)"
+      ]
+    }
+  },
+  {
+    "id": "TERMS_NON_REFUNDABLE",
+    "docTypes": [
+      "terms"
+    ],
+    "family": "refund",
+    "severity": "high",
+    "weight": 11,
+    "playbookId": "cancellation-maze",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "(?:all|any)\\s+(?:fees?|charges?|payments?|amounts?)[^.]{0,40}?(?:are\\s+)?non[-\\s]?refundable",
+        "non[-\\s]?refundable[^.]{0,60}?(?:fees?|charges?|amounts?)",
+        "no\\s+refund[^.]{0,60}?under\\s+any\\s+circumstances",
+        "(?:fees?|charges?)[^.]{0,40}?(?:shall\\s+not\\s+be|cannot\\s+be)\\s+refunded"
+      ]
+    }
+  },
+  {
+    "id": "TERMS_UNILATERAL_PRICE",
+    "docTypes": [
+      "terms"
+    ],
+    "family": "price-changes",
+    "severity": "high",
+    "weight": 12,
+    "playbookId": "unilateral-change-switch",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "(?:change|revise|modify|increase)[^.]{0,80}?(?:price|fees?|charges?|subscription\\s+fee)[^.]{0,80}?(?:at\\s+any\\s+time|without(?:any\\s+)?(?:prior\\s+)?notice)",
+        "(?:we|company|provider)[^.]{0,80}?(?:may|can|reserves?\\s+the\\s+right\\s+to)[^.]{0,60}?(?:change|revise|modify)[^.]{0,60}?(?:price|fees?)",
+        "(?:price|fees?)[^.]{0,60}?(?:subject\\s+to\\s+change|may\\s+change)[^.]{0,60}?(?:at(?:our|its)(?:sole\\s+)?discretion)"
+      ],
+      "noneOf": [
+        "with(?:at\\s+least\\s+)?[0-9]+(?:days?|months?)[^.]{0,40}?notice",
+        "price(?:is|are|shall\\s+be)\\s+fixed"
+      ]
+    }
+  },
+  {
+    "id": "TERMS_UNILATERAL_TERMS",
+    "docTypes": [
+      "terms"
+    ],
+    "family": "terms-changes",
+    "severity": "high",
+    "weight": 11,
+    "playbookId": "unilateral-change-switch",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "(?:modify|amend|change|update)[^.]{0,80}?(?:these|the|this)\\s+terms[^.]{0,80}?(?:without(?:any\\s+)?(?:prior\\s+)?notice|at\\s+any\\s+time)",
+        "(?:we|company|provider)[^.]{0,80}?(?:may|can|reserves?\\s+the\\s+right\\s+to)[^.]{0,60}?(?:modify|amend|change)[^.]{0,60}?(?:terms|policy|policies)",
+        "(?:terms|policy|policies)[^.]{0,80}?(?:at(?:our|its)\\s+sole\\s+discretion|subject\\s+to\\s+change\\s+at\\s+any\\s+time)"
+      ],
+      "noneOf": [
+        "with(?:prior\\s+)?(?:written\\s+)?notice\\s+to(?:you|users|customers)",
+        "after\\s+notifying(?:you|users|customers)"
+      ]
+    }
+  },
+  {
+    "id": "TERMS_DATA_SHARING",
+    "docTypes": [
+      "terms"
+    ],
+    "family": "data-sharing",
+    "severity": "high",
+    "weight": 12,
+    "playbookId": "data-broker-deal",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "(?:share|disclose|provide)[^.]{0,80}?(?:personal\\s*(?:information|data)|your\\s+(?:data|information))[^.]{0,80}?(?:third\\s+part(?:y|ies)|partners?)",
+        "sell[^.]{0,60}?(?:user|customer|your)\\s+(?:data|information)",
+        "(?:partners?|third\\s+part(?:y|ies))[^.]{0,80}?(?:may|can)[^.]{0,40}?use[^.]{0,60}?(?:your|user)(?:data|information)",
+        "(?:share|disclose)[^.]{0,60}?(?:data|information)[^.]{0,60}?(?:advertisers|affiliates)"
+      ],
+      "noneOf": [
+        "opt[-\\s]?out",
+        "with(?:your\\s+)?(?:prior\\s+)?(?:explicit\\s+)?consent",
+        "only\\s+with(?:your\\s+)?consent"
+      ]
+    }
+  },
+  {
+    "id": "TERMS_ARBITRATION",
+    "docTypes": [
+      "terms"
+    ],
+    "family": "arbitration",
+    "severity": "high",
+    "weight": 13,
+    "playbookId": "arbitration-shield",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "binding\\s+arbitration",
+        "mandatory\\s+arbitration",
+        "(?:disputes?|claims?)[^.]{0,80}?(?:resolved|settled)[^.]{0,60}?(?:by|through)[^.]{0,40}?arbitration",
+        "agree\\s+to\\s+arbitration"
+      ],
+      "noneOf": [
+        "voluntary\\s+arbitration",
+        "arbitration(?:is\\s+)?optional"
+      ]
+    }
+  },
+  {
+    "id": "TERMS_CLASS_WAIVER",
+    "docTypes": [
+      "terms"
+    ],
+    "family": "class-waiver",
+    "severity": "high",
+    "weight": 12,
+    "playbookId": "arbitration-shield",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "waiv(?:e|er)[^.]{0,60}?(?:class\\s+action|collective\\s+action|class\\s+arbitration)",
+        "(?:no|not)\\s+(?:any\\s+)?class\\s+action",
+        "class\\s+action\\s+waiver",
+        "(?:agree|shall)[^.]{0,60}?not(?:to\\s+)?participate[^.]{0,60}?(?:class|collective)"
+      ],
+      "noneOf": [
+        "class\\s+action(?:is\\s+)?permitted",
+        "right\\s+to(?:participate\\s+in\\s+)?a\\s+class\\s+action(?:is\\s+)?preserved"
+      ]
+    }
+  },
+  {
+    "id": "TERMS_LIABILITY_CAP",
+    "docTypes": [
+      "terms"
+    ],
+    "family": "liability",
+    "severity": "high",
+    "weight": 11,
+    "playbookId": "liability-umbrella",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "liabilit(?:y|ies)[^.]{0,80}?(?:limited|restricted|capped)[^.]{0,80}?(?:fees?|amounts?)[^.]{0,40}?(?:paid|payable)",
+        "(?:total|aggregate|maximum)\\s+liabilit(?:y|ies)[^.]{0,80}?(?:shall\\s+not\\s+exceed|limited\\s+to|not\\s+exceed)",
+        "not\\s+liable[^.]{0,80}?(?:indirect|consequential|incidental|special)\\s+damages",
+        "(?:exclude|disclaim)[^.]{0,60}?(?:indirect|consequential)\\s+damages"
+      ]
+    }
+  },
+  {
+    "id": "TERMS_TERMINATION_NO_NOTICE",
+    "docTypes": [
+      "terms"
+    ],
+    "family": "termination",
+    "severity": "high",
+    "weight": 11,
+    "playbookId": "one-way-eviction",
+    "kind": "present",
+    "match": {
+      "anyOf": [
+        "(?:terminate|suspend|disable|close)[^.]{0,80}?(?:account|access|subscription|membership)[^.]{0,80}?(?:at\\s+any\\s+time|without(?:any\\s+)?(?:prior\\s+)?notice)",
+        "(?:we|company|provider)[^.]{0,80}?(?:may|can|reserves?\\s+the\\s+right\\s+to)[^.]{0,60}?(?:terminate|suspend)[^.]{0,60}?(?:without(?:any\\s+)?notice|at(?:our|its)\\s+sole\\s+discretion)",
+        "(?:account|access)[^.]{0,60}?(?:may|can)\\s+be(?:terminated|suspended)[^.]{0,60}?without\\s+notice"
+      ],
+      "noneOf": [
+        "with(?:at\\s+least\\s+)?[0-9]+(?:days?|months?)[^.]{0,40}?notice",
+        "after(?:giving\\s+)?(?:prior\\s+)?notice"
+      ]
+    }
+  },
+  {
+    "id": "TERMS_NO_CANCELLATION",
+    "docTypes": [
+      "terms"
+    ],
+    "family": "cancellation",
+    "severity": "high",
+    "weight": 9,
+    "playbookId": "cancellation-maze",
+    "kind": "missing",
+    "requiresAny": [
+      "\\b(?:subscription|service|membership|plan)\\b"
+    ],
+    "absent": [
+      "\\bcancel(?:lation|led)?\\b",
+      "\\bterminat(?:e|ion)\\b",
+      "stop\\s+(?:the\\s+)?subscription"
+    ]
+  },
+  {
+    "id": "TERMS_NO_REFUND_TIMELINE",
+    "docTypes": [
+      "terms"
+    ],
+    "family": "refund",
+    "severity": "caution",
+    "weight": 7,
+    "playbookId": "cancellation-maze",
+    "kind": "missing",
+    "requiresAny": [
+      "\\b(?:subscription|payment|fee|purchase|charge)\\b"
+    ],
+    "absent": [
+      "refund[^.]{0,60}?within\\s+(?:[0-9]+|(?:seven|fifteen|thirty))\\s*(?:business\\s+)?days?",
+      "within\\s+(?:[0-9]+|(?:seven|fifteen|thirty))\\s*(?:business\\s+)?days?[^.]{0,60}?refund",
+      "refund\\s+(?:timeline|window|period)"
+    ]
+  },
+  {
+    "id": "TERMS_PRIVACY_LINK_MISSING",
+    "docTypes": [
+      "terms"
+    ],
+    "family": "privacy",
+    "severity": "info",
+    "weight": 4,
+    "playbookId": "data-broker-deal",
+    "kind": "missing",
+    "requiresAny": [
+      "\\b(?:account|platform|app|website|user)\\b"
+    ],
+    "absent": [
+      "privacy\\s+(?:policy|notice|statement)",
+      "\\bprivacy\\b[^.]{0,40}?(?:link|page|url)",
+      "data\\s+protection\\s+policy"
+    ]
+  }
+]

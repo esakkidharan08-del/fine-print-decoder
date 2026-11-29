@@ -1,0 +1,1206 @@
+{
+  "_review": {
+    "note": "Translations are machine-drafted and marked for native review.",
+    "status": "native review pending"
+  },
+  "RENTAL_DEPOSIT_HIGH": {
+    "en": {
+      "title": "Big security deposit",
+      "plain": "The landlord asks for a large deposit up front, often more than a month of rent. It stays with them while you live there.",
+      "why": "More cash is locked away and a bigger pot can mean more deductions when you leave.",
+      "ask": "Could we lower the deposit to {{months}} months of rent and record exactly what it covers?"
+    },
+    "ta": {
+      "title": "அதிக பாதுகாப்பு வைப்பு",
+      "plain": "வீட்டு உரிமையாளர் ஒரு மாத வாடகையை விட அதிகமான வைப்புத் தொகையை முன்கூட்டியே கேட்கிறார். அது குடியிருக்கும் காலம் முழுவதும் அவரிடம் இருக்கும்.",
+      "why": "அதிக பணம் விரயமாகி, வெளியேறும் போது கழிவுகளுக்கான தொகையும் அதிகமாகலாம்.",
+      "ask": "வைப்புத் தொகையை {{months}} மாத வாடகையாக குறைத்து, அது எதற்காக பயன்படும் என்பதை எழுத்திலே குறிப்பிடலாமா?"
+    },
+    "hi": {
+      "title": "ज़्यादा सिक्योरिटी डिपॉज़िट",
+      "plain": "मकान मालिक एक महीने के किराये से ज़्यादा जमा राशि पहले से मांगता है। वह पूरे किराये के दौरान उसके पास रहती है।",
+      "why": "ज़्यादा पैसे बंध जाते हैं और छोड़ते समय कटौती भी ज़्यादा हो सकती है।",
+      "ask": "क्या जमा राशि {{months}} महीने के किराये तक कम कर सकते हैं और लिखकर बता सकते हैं कि इससे क्या कटेगा?"
+    }
+  },
+  "RENTAL_DEPOSIT_NO_REFUND_TIMELINE": {
+    "en": {
+      "title": "No date for deposit return",
+      "plain": "The agreement does not say when the deposit will come back after you move out. It may simply say it will be returned later.",
+      "why": "Without a date, the money can sit with the landlord for months. [TODO: verify with a lawyer or the current state law]",
+      "ask": "Can we add a promise to return the deposit within {{days}} days of handover with a written deduction list?"
+    },
+    "ta": {
+      "title": "வைப்பு திரும்பும் தேதி இல்லை",
+      "plain": "வெளியேறிய பிறகு வைப்புத் தொகை எப்போது திரும்பும் என ஒப்பந்தத்தில் கூறப்படவில்லை. பிறகு தருவதாக மட்டும் உள்ளது.",
+      "why": "தேதி இல்லாததால் பணம் மாதங்களாக இருக்கலாம். [TODO: வழக்கறிஞர் அல்லது தற்போதைய மாநில சட்டத்துடன் சரிபார்க்கவும்]",
+      "ask": "கையளிப்புக்கு பிறகு {{days}} நாட்களுக்குள், கழிவுகளின் எழுத்து பட்டியலுடன் வைப்புத் தொகையை திரும்ப தர முடியுமா?"
+    },
+    "hi": {
+      "title": "जमा राशि वापसी की कोई तारीख नहीं",
+      "plain": "समझौते में नहीं बताया गया कि छोड़ने के बाद जमा राशि कब लौटेगी। बस बाद में देने का ज़िक्र है।",
+      "why": "तारीख न होने से पैसा महीनों तक रुक सकता है। [TODO: वकील या मौजूदा राज्य कानून से सत्यापन करें]",
+      "ask": "क्या कब्ज़ा सौंपने के {{days}} दिनों के भीतर कटौती की लिखित सूची के साथ जमा राशि लौटाने की बात जोड़ सकते हैं?"
+    }
+  },
+  "RENTAL_DEPOSIT_UNEXPLAINED_DEDUCTIONS": {
+    "en": {
+      "title": "Open-ended deductions",
+      "plain": "The landlord can subtract repair or cleaning costs from the deposit without showing bills or giving you a say.",
+      "why": "A vague clause can shrink your refund and leave you with little proof to challenge it.",
+      "ask": "Could deductions be limited to documented costs, with photos and bills shared before any amount is kept?"
+    },
+    "ta": {
+      "title": "விளக்கமற்ற கழிவுகள்",
+      "plain": "பழுது அல்லது சுத்தம் செலவுகளை வைப்பிலிருந்து கழிக்க உரிமையாளருக்கு அனுமதி உள்ளது. பில் காட்ட வேண்டியதில்லை.",
+      "why": "தேவையற்ற கழிவுகள் திரும்பும் தொகையை குறைக்கும். எதிர்க்க ஆதாரமும் குறைவாக இருக்கும்.",
+      "ask": "கழிவுகளை ஆவணப்படுத்தப்பட்ட செலவுகளுக்கு மட்டும் கொண்டு, தொகை நிறுத்தப்படுவதற்கு முன் புகைப்படங்களும் பில்களும் பகிரலாமா?"
+    },
+    "hi": {
+      "title": "बिना स्पष्टीकरण कटौती",
+      "plain": "मकान मालिक मरम्मत या सफ़ाई के पैसे जमा राशि से काट सकता है। बिल दिखाने की ज़रूरत नहीं है।",
+      "why": "अस्पष्ट कटौती से वापसी कम हो जाती है और विरोध करने के लिए सबूत नहीं बचते।",
+      "ask": "क्या कटौती सिर्फ़ दस्तावेज़ी खर्चों तक सीमित कर सकते हैं और राशि रोकने से पहले बिल और फ़ोटो साझा कर सकते हैं?"
+    }
+  },
+  "RENTAL_LOCKIN_PENALTY": {
+    "en": {
+      "title": "Penalty for leaving early",
+      "plain": "If you leave before the fixed term ends, you owe a set penalty or several months of rent.",
+      "why": "An early exit can cost several months of rent even when you have found a replacement tenant.",
+      "ask": "Could we cap the early exit cost at {{months}} months and allow a replacement tenant?"
+    },
+    "ta": {
+      "title": "முன்கூட்டியே வெளியேற தண்டம்",
+      "plain": "காலம் முடியும் முன் வெளியேறினால் நிர்ணயித்த தண்டம் அல்லது பல மாத வாடகை செலுத்த வேண்டும்.",
+      "why": "மாற்று குடியிருப்பாளரை கண்டிருந்தாலும் பல மாத வாடகை செலவாகலாம்.",
+      "ask": "தண்டத்தை {{months}} மாதங்களாக வரையறுத்து, மாற்று குடியிருப்பாளரை கொண்டுவர அனுமதிக்கலாமா?"
+    },
+    "hi": {
+      "title": "जल्दी छोड़ने पर जुर्माना",
+      "plain": "अवधि खत्म होने से पहले छोड़ने पर तय जुर्माना या कई महीने का किराया देना पड़ता है।",
+      "why": "बदले में कोई किरायेदार मिल जाए तब भी कई महीनों का खर्च हो सकता है।",
+      "ask": "क्या जुर्माना {{months}} महीने तक सीमित करें और बदले में किरायेदार लाने दें?"
+    }
+  },
+  "RENTAL_NOTICE_ASYMMETRY": {
+    "en": {
+      "title": "Notice rules favour the landlord",
+      "plain": "You must give {{tenantMonths}} months notice to leave, but the landlord only needs {{landlordMonths}} months to end the lease.",
+      "why": "The gap gives the landlord more freedom and can leave you scrambling for a new home. [TODO: verify with a lawyer or the current state law]",
+      "ask": "Can we make the notice period the same for both sides, say {{tenantMonths}} months each?"
+    },
+    "ta": {
+      "title": "அறிவிப்பு விதிகள் உரிமையாளருக்கு சாதகம்",
+      "plain": "வெளியேற {{tenantMonths}} மாத முன்னறிவிப்பு தர வேண்டும். உரிமையாளருக்கு {{landlordMonths}} மாதம் போதும்.",
+      "why": "இந்த வேறுபாடு உரிமையாளருக்கு அதிக சுதந்திரம் தரும். உங்களுக்கு வீடு தேட நேரம் குறையலாம். [TODO: வழக்கறிஞர் அல்லது தற்போதைய மாநில சட்டத்துடன் சரிபார்க்கவும்]",
+      "ask": "இரு தரப்பிற்கும் சமமான {{tenantMonths}} மாத அறிவிப்பு வைக்க முடியுமா?"
+    },
+    "hi": {
+      "title": "नोटिस के नियम मकान मालिक के पक्ष में",
+      "plain": "छोड़ने के लिए {{tenantMonths}} महीने का नोटिस चाहिए, पर मकान मालिक को {{landlordMonths}} महीने काफ़ी हैं।",
+      "why": "इस अंतर से मकान मालिक को ज़्यादा छूट मिलती है और आपको नया घर ढूंढने का समय कम पड़ सकता है। [TODO: वकील या मौजूदा राज्य कानून से सत्यापन करें]",
+      "ask": "क्या दोनों पक्षों के लिए बराबर {{tenantMonths}} महीने का नोटिस रख सकते हैं?"
+    }
+  },
+  "RENTAL_ESCALATION_HIGH": {
+    "en": {
+      "title": "Steep rent increases",
+      "plain": "The rent can rise by {{percent}} percent each year or at the landlord's discretion.",
+      "why": "A sharp rise can push your monthly budget up fast with little time to plan a move.",
+      "ask": "Could we cap the annual increase at {{percent}} percent and give at least {{days}} days written notice?"
+    },
+    "ta": {
+      "title": "அதிக வாடகை உயர்வு",
+      "plain": "வாடகை ஒவ்வொரு ஆண்டும் {{percent}} சதவீதம் உயரலாம் அல்லது உரிமையாளர் விருப்பப்படி உயரலாம்.",
+      "why": "சடுதியான உயர்வு மாத செலவை விரைவாக அதிகரிக்கும். மாற்றம் திட்டமிட நேரம் கிடைக்காது.",
+      "ask": "வருடாந்த உயர்வை {{percent}} சதவீதமாக நிர்ணயித்து, குறைந்தது {{days}} நாட்கள் எழுத்து அறிவிப்பு தரலாமா?"
+    },
+    "hi": {
+      "title": "ज़्यादा किराया वृद्धि",
+      "plain": "किराया हर साल {{percent}} प्रतिशत या मकान मालिक की मर्ज़ी से बढ़ सकता है।",
+      "why": "तेज़ वृद्धि से महीने का खर्च जल्दी बढ़ता है और बदलने की योजना बनाने का समय नहीं मिलता।",
+      "ask": "क्या सालाना वृद्धि {{percent}} प्रतिशत तक तय कर सकते हैं और {{days}} दिन पहले लिखित सूचना दे सकते हैं?"
+    }
+  },
+  "RENTAL_ENTRY_NO_NOTICE": {
+    "en": {
+      "title": "Landlord can enter anytime",
+      "plain": "The landlord may enter the flat without asking or without telling you first.",
+      "why": "Unannounced visits disturb your privacy and can make it hard to prove what happened inside. [TODO: verify with a lawyer or the current state law]",
+      "ask": "Could we agree on at least {{days}} days written notice before any visit, except in a real emergency?"
+    },
+    "ta": {
+      "title": "அறிவிப்பின்றி நுழைவு",
+      "plain": "உரிமையாளர் கேட்டுக்கொள்ளாமலும் முன் தகவல் தராமலும் வீட்டிற்குள் வரலாம்.",
+      "why": "அறிவிப்பில்லாத வருகை தனியுரிமையை பாதிக்கும். உள்ளே நடந்ததற்கு ஆதாரம் கிட்டுவதும் கடினம். [TODO: வழக்கறிஞர் அல்லது தற்போதைய மாநில சட்டத்துடன் சரிபார்க்கவும்]",
+      "ask": "அவசரம் தவிர, ஏதேனும் வருகைக்கு {{days}} நாட்கள் எழுத்து அறிவிப்பு தர ஒப்புக்கொள்ளலாமா?"
+    },
+    "hi": {
+      "title": "बिना सूचना प्रवेश",
+      "plain": "मकान मालिक बिना पूछे या बिना पहले बताए घर में आ सकता है।",
+      "why": "अचानक आने से निजता बिघड़ती है और अंदर क्या हुआ, इसका सबूत रखना मुश्किल हो जाता है। [TODO: वकील या मौजूदा राज्य कानून से सत्यापन करें]",
+      "ask": "क्या असली आपदा को छोड़कर हर यात्रा से {{days}} दिन पहले लिखित सूचना दे सकते हैं?"
+    }
+  },
+  "RENTAL_MAINTENANCE_TENANT": {
+    "en": {
+      "title": "All repairs pushed to you",
+      "plain": "The clause makes you pay for repairs and upkeep, even for faults that are not your doing.",
+      "why": "Small fixes can become your bill and your time, including damage you did not cause.",
+      "ask": "Can we split responsibilities so you handle wear and tear and the owner handles structural faults?"
+    },
+    "ta": {
+      "title": "பழுது செலவு முழுவதும் குடியிருப்பாளருக்கு",
+      "plain": "சிறு பழுது முதல் பெரிய பழுது வரை அனைத்து செலவையும் குடியிருப்பாளர் ஏற்க வேண்டும் என உள்ளது.",
+      "why": "தவறு உங்களுடையதல்ல என்றாலும் செலவும் நேரமும் உங்களுக்கு வரலாம்.",
+      "ask": "அன்றாட தேய்மானம் குடியிருப்பாளருக்கும், கட்டமைப்பு பழுது உரிமையாளருக்கும் என பிரிக்கலாமா?"
+    },
+    "hi": {
+      "title": "सारी मरम्मत किरायेदार के सिर",
+      "plain": "छोटी से लेकर बड़ी हर मरम्मत का खर्च किरायेदार को उठाना है, चाहे गलती उसकी न हो।",
+      "why": "बिना गलती के भी पैसा और समय आपका लग सकता है।",
+      "ask": "क्या रोज़मर्रा की टूट-फूट किरायेदार और ढाँचे की मरम्मत मकान मालिक करे, ऐसा बाँट सकते हैं?"
+    }
+  },
+  "RENTAL_PAINTING_FEE": {
+    "en": {
+      "title": "Automatic painting fee",
+      "plain": "You must pay {{value}} for repainting when you leave, whatever the wall condition.",
+      "why": "A fixed fee removes any link to actual work and can be deducted without a bill.",
+      "ask": "Could we charge repainting only if walls need it, with a bill, and cap it at {{value}}?"
+    },
+    "ta": {
+      "title": "தானியங்கி வர்ணம் கட்டணம்",
+      "plain": "சுவர்கள் எந்த நிலையிலும் வெளியேறும் போது {{value}} வர்ணம் செலவு செலுத்த வேண்டும்.",
+      "why": "நிஜமான வேலையுடன் தொடர்பில்லாத கட்டணம் பில் இல்லாமலும் கழிக்கப்படலாம்.",
+      "ask": "சுவர்களுக்கு தேவைப்பட்டால் மட்டும், பில்லுடன், {{value}} வரை வசூலிக்க ஒப்புக்கொள்ளலாமா?"
+    },
+    "hi": {
+      "title": "हमेशा पेंटिंग शुल्क",
+      "plain": "दीवारें कैसी भी हों, छोड़ते समय {{value}} का पेंटिंग खर्च देना पड़ता है।",
+      "why": "यह राशि असली काम से जुड़ी नहीं होती और बिल बिना भी काटी जा सकती है।",
+      "ask": "क्या सिर्फ़ ज़रूरत होने पर, बिल के साथ, {{value}} तक ही पेंटिंग का पैसा ले सकते हैं?"
+    }
+  },
+  "RENTAL_SUBLET_BAN": {
+    "en": {
+      "title": "No subletting at all",
+      "plain": "You cannot let anyone else stay in the flat, even briefly, without written permission.",
+      "why": "A strict ban can trap you in paying full rent when you need to move temporarily.",
+      "ask": "Could we allow short-term subletting with notice, as long as I remain responsible for the flat?"
+    },
+    "ta": {
+      "title": "உபகுத்தளை முழுமையாக தடை",
+      "plain": "எழுத்து அனுமதி இல்லாமல் வேறு யாரும் வீட்டில் தங்கக் கூடாது, குறுகிய காலத்திற்கும் கூட.",
+      "why": "கடுமையான தடை, தற்காலிகமாக வெளியேற வேண்டும் போதும் முழு வாடகை செலுத்த வைக்கலாம்.",
+      "ask": "குறுகிய கால உபகுத்தளைக்கு முன்னறிவிப்பு தந்தால் அனுமதிக்கலாமா? நான் பொறுப்பில் இருப்பேன்."
+    },
+    "hi": {
+      "title": "सबलेट पर पूरी पाबंदी",
+      "plain": "बिना लिखित अनुमति कोई और यहाँ नहीं रह सकता, चाहे थोड़े दिनों के लिए ही क्यों न हो।",
+      "why": "सख़्त पाबंदी से अस्थायी रूप से जाने पर भी पूरा किराया देना पड़ सकता है।",
+      "ask": "क्या थोड़े समय के लिए सबलेट की अनुमति दे सकते हैं, शर्त यह कि मैं ज़िम्मेदार रहूँगा?"
+    }
+  },
+  "RENTAL_UTILITY_CHARGES_VAGUE": {
+    "en": {
+      "title": "Vague utility charges",
+      "plain": "You must pay electricity, water, and other charges as decided by the landlord, with no breakdown.",
+      "why": "Unclear bills can inflate your monthly cost and are hard to dispute later.",
+      "ask": "Can we list which utilities I pay, how they are metered, and ask for copies of bills each month?"
+    },
+    "ta": {
+      "title": "தெளிவற்ற பயன்பாட்டு கட்டணங்கள்",
+      "plain": "மின், நீர் மற்றும் பிற கட்டணங்களை உரிமையாளர் முடிவு செய்யும் விதமாக செலுத்த வேண்டும். விவரம் இல்லை.",
+      "why": "தெளிவில்லாத பில்கள் மாத செலவை அதிகரிக்கும். பிறகு கேள்வி கேட்கவும் கடினம்.",
+      "ask": "நான் செலுத்தும் பயன்பாட்டு கட்டணங்கள், அளவீடு முறை, மற்றும் மாதாந்திர பில் நகல் ஆகியவற்றை குறிப்பிடலாமா?"
+    },
+    "hi": {
+      "title": "अस्पष्ट उपयोगिता शुल्क",
+      "plain": "बिजली, पानी और अन्य शुल्क मकान मालिक तय करे, ऐसा लिखा है। कोई ब्रेकअप नहीं है।",
+      "why": "अस्पष्ट बिल से महीने का खर्च बढ़ सकता है और बाद में सवाल उठाना मुश्किल होता है।",
+      "ask": "क्या बता सकते हैं कि मैं किन उपयोगिताओं का भुगतान करूँगा, मीटर कैसे लगेगा और हर महीने बिल की प्रतिलिपि मिलेगी?"
+    }
+  },
+  "RENTAL_STAMP_DUTY_TENANT": {
+    "en": {
+      "title": "Stamp duty on your plate",
+      "plain": "The agreement says you must pay the stamp duty for the lease, though it is often shared or paid by the owner.",
+      "why": "This adds an upfront cost and can affect how easily the lease is used as proof later. [TODO: verify with a lawyer or the current state law]",
+      "ask": "Could we confirm who pays the stamp duty and split it as required before signing?"
+    },
+    "ta": {
+      "title": "முத்திரை கட்டணம் குடியிருப்பாளருக்கு",
+      "plain": "குத்தகை ஒப்பந்தத்தின் முத்திரை கட்டணத்தை குடியிருப்பாளர் செலுத்த வேண்டும் என உள்ளது.",
+      "why": "இது முன்கூட்டிய செலவை அதிகரிக்கும். பிறகு ஆவணமாக பயன்படுத்துவதிலும் சிக்கல் வரலாம். [TODO: வழக்கறிஞர் அல்லது தற்போதைய மாநில சட்டத்துடன் சரிபார்க்கவும்]",
+      "ask": "முத்திரை கட்டணத்தை யார் செலுத்துகிறார்கள் என்பதை உறுதிப்படுத்தி, கையொப்பத்துக்கு முன் பங்கீடு செய்யலாமா?"
+    },
+    "hi": {
+      "title": "स्टाम्प ड्यूटी किरायेदार के नाम",
+      "plain": "किराये के समझौते की स्टाम्प ड्यूटी किरायेदार को देनी है, ऐसा लिखा गया है।",
+      "why": "इससे शुरुआती खर्च बढ़ता है और बाद में दस्तावेज़ के उपयोग में अड़चन आ सकती है। [TODO: वकील या मौजूदा राज्य कानून से सत्यापन करें]",
+      "ask": "क्या पहले तय कर सकते हैं कि स्टाम्प ड्यूटी कौन देगा और हस्ताक्षर से पहले उसका बँटवारा कैसे होगा?"
+    }
+  },
+  "RENTAL_REGISTRATION_TENANT": {
+    "en": {
+      "title": "Registration cost shifted to you",
+      "plain": "You are asked to register the lease and bear the cost and paperwork yourself.",
+      "why": "Registration can add fees and errands, and skipping it may weaken your written record. [TODO: verify with a lawyer or the current state law]",
+      "ask": "Can we agree who registers the lease and how the fees are shared before we sign?"
+    },
+    "ta": {
+      "title": "பதிவு செலவு குடியிருப்பாளருக்கு",
+      "plain": "குத்தகை ஒப்பந்தத்தை குடியிருப்பாளர் தானே பதிவு செய்து செலவும் கையாள வேண்டும்.",
+      "why": "பதிவு கட்டணமும் அலுவலக வேலையும் கூடுதலாக வரும். பதிவு செய்யாவிட்டால் எழுத்து ஆதாரம் பலவீனமாகலாம். [TODO: வழக்கறிஞர் அல்லது தற்போதைய மாநில சட்டத்துடன் சரிபார்க்கவும்]",
+      "ask": "குத்தகையை யார் பதிவு செய்வார்கள், கட்டணத்தை யார் பங்கிடுவார்கள் என்பதை கையொப்பத்துக்கு முன் ஒப்புக்கொள்ளலாமா?"
+    },
+    "hi": {
+      "title": "पंजीकरण का खर्च किरायेदार पर",
+      "plain": "किराये के समझौते को किरायेदार को ही पंजीकृत कराना है, साथ ही उसका खर्च और कागज़ी काम भी उठाना है।",
+      "why": "पंजीकरण से अतिरिक्त शुल्क और दौड़-धूप बढ़ती है। न करने पर लिखित सबूत कमज़ोर पड़ सकता है। [TODO: वकील या मौजूदा राज्य कानून से सत्यापन करें]",
+      "ask": "क्या हस्ताक्षर से पहले तय कर सकते हैं कि समझौता कौन पंजीकृत करेगा और शुल्क कैसे बाँटा जाएगा?"
+    }
+  },
+  "RENTAL_POLICE_VERIFICATION_COST": {
+    "en": {
+      "title": "Police verification at your cost",
+      "plain": "The tenant must arrange and pay for police verification or local checks before moving in.",
+      "why": "This adds time and expense, and the result may delay your move with no refund. [TODO: verify with a lawyer or the current state law]",
+      "ask": "Could we state who arranges verification, who pays, and how long it should take?"
+    },
+    "ta": {
+      "title": "காவல் சோதனை செலவு குடியிருப்பாளருக்கு",
+      "plain": "நுழைவதற்கு முன் காவல் சோதனை அல்லது உள்ளூர் பரிசோதனையை குடியிருப்பாளர் ஏற்பாடு செய்து பணம் செலுத்த வேண்டும்.",
+      "why": "இதற்கு நேரமும் செலவும் ஆகும். முடிவு தாமதமானால் நுழைவும் தாமதமாகலாம். [TODO: வழக்கறிஞர் அல்லது தற்போதைய மாநில சட்டத்துடன் சரிபார்க்கவும்]",
+      "ask": "சோதனையை யார் ஏற்பாடு செய்வார்கள், யார் பணம் செலுத்துவார்கள், எவ்வளவு நேரம் எடுக்கும் என்பதை குறிப்பிடலாமா?"
+    },
+    "hi": {
+      "title": "पुलिस सत्यापन का खर्च किरायेदार पर",
+      "plain": "घर में आने से पहले पुलिस सत्यापन या स्थानीय जाँच किरायेदार को करवानी है और उसका पैसा भी उसी को देना है।",
+      "why": "इसमें समय और पैसा दोनों लगते हैं। रिपोर्ट देरी से आई तो एंट्री भी रुक सकती है। [TODO: वकील या मौजूदा राज्य कानून से सत्यापन करें]",
+      "ask": "क्या बता सकते हैं कि सत्यापन कौन करवाएगा, पैसा कौन देगा और इसे कितना समय लगेगा?"
+    }
+  },
+  "RENTAL_EVICTION_SOLE_DISCRETION": {
+    "en": {
+      "title": "Eviction at owner's will",
+      "plain": "The landlord can end the tenancy at their sole discretion without giving a reason.",
+      "why": "You can lose your home on short notice with little time to find another place. [TODO: verify with a lawyer or the current state law]",
+      "ask": "Could we list acceptable reasons for ending the lease and give {{days}} days written notice?"
+    },
+    "ta": {
+      "title": "உரிமையாளர் விருப்பப்படி வெளியேற்றம்",
+      "plain": "காரணம் கூறாமல், உரிமையாளரின் சொந்த விருப்பத்தால் குத்தகையை முடிக்க முடியும்.",
+      "why": "குறுகிய காலத்தில் வீடு இழக்க நேரிடலாம். புதிய இடம் தேட எழுத்து அறிவிப்பு கிடைக்காது. [TODO: வழக்கறிஞர் அல்லது தற்போதைய மாநில சட்டத்துடன் சரிபார்க்கவும்]",
+      "ask": "குத்தகை முடிக்கும் காரணங்களை பட்டியலிட்டு, {{days}} நாட்கள் எழுத்து அறிவிப்பு தரலாமா?"
+    },
+    "hi": {
+      "title": "मकान मालिक की मर्ज़ी से बेदख़ली",
+      "plain": "बिना कारण बताए मकान मालिक अपनी मर्ज़ी से किराया समाप्त कर सकता है।",
+      "why": "थोड़े समय में घर छूट सकता है और नई जगह ढूंढने के लिए लिखित सूचना नहीं मिलती। [TODO: वकील या मौजूदा राज्य कानून से सत्यापन करें]",
+      "ask": "क्या समाप्ति के कारणों की सूची बनाकर {{days}} दिन पहले लिखित नोटिस दे सकते हैं?"
+    }
+  },
+  "RENTAL_NO_TERMINATION_CLAUSE": {
+    "en": {
+      "title": "No clear exit route",
+      "plain": "The lease does not explain how you can end it early or hand the flat back.",
+      "why": "Without a process, your deposit and notice may be disputed when you want to leave.",
+      "ask": "Can we add a clause showing how either side can end the lease and how notice is given?"
+    },
+    "ta": {
+      "title": "வெளியேறும் வழி இல்லை",
+      "plain": "காலம் முடிவதற்கு முன் ஒப்பந்தத்தை எவ்வாறு முடிப்பது, வீட்டை எவ்வாறு ஒப்படைப்பது என்பது கூறப்படவில்லை.",
+      "why": "வழிமுறை இல்லாததால் வெளியேறும் போது வைப்புத் தொகையும் அறிவிப்பும் சர்ச்சையாகலாம்.",
+      "ask": "இரு தரப்பும் ஒப்பந்தத்தை எவ்வாறு முடிப்பது, அறிவிப்பு எவ்வாறு தருவது என்பதை சேர்க்கலாமா?"
+    },
+    "hi": {
+      "title": "बाहर निकलने का कोई रास्ता नहीं",
+      "plain": "समझौते में नहीं बताया गया कि समय से पहले उसे कैसे खत्म करें और घर कैसे सौंपें।",
+      "why": "प्रक्रिया न होने से जाते समय जमा राशि और नोटिस पर विवाद हो सकता है।",
+      "ask": "क्या यह जोड़ सकते हैं कि दोनों पक्ष समझौता कैसे समाप्त करें और नोटिस कैसे दें?"
+    }
+  },
+  "EMP_NOTICE_UNPAID_SERVE": {
+    "en": {
+      "title": "Notice while unpaid",
+      "plain": "You must serve notice to resign even if salary is overdue, otherwise your exit is treated as abandonment.",
+      "why": "A missed step can cost you pending pay and weaken your case for dues. [TODO: verify with a lawyer or the current state law]",
+      "ask": "Could we accept written notice by email and confirm that unpaid salary will be settled on exit?"
+    },
+    "ta": {
+      "title": "சம்பளம் நிலுவையில் இருந்தாலும் நோட்டிஸ் தேவை",
+      "plain": "சம்பளம் தாமதமாக இருந்தாலும் ராஜினாமா நோட்டிஸ் கொடுக்க வேண்டும். இல்லையெனில் விட்டுச் சென்றதாக கருதப்படலாம்.",
+      "why": "ஒரு படி தவறினால் நிலுவை பணம் பாதிக்கப்படலாம். [TODO: வழக்கறிஞர் அல்லது தற்போதைய மாநில சட்டத்துடன் சரிபார்க்கவும்]",
+      "ask": "மின்னஞ்சலில் நோட்டிஸ் ஏற்றுக்கொள்ளலாமா? வெளியேறும் போது நிலுவை சம்பளம் தெளிவாக தீர்க்கப்படும் என உறுதி தரலாமா?"
+    },
+    "hi": {
+      "title": "वेतन बकाया होने पर भी नोटिस",
+      "plain": "वेतन देरी से मिल रहा हो तब भी इस्तीफ़ा देना पड़ता है, वरना छोड़ दिया मान लिया जा सकता है।",
+      "why": "एक कदम चूकने से बकाया पैसा प्रभावित हो सकता है। [TODO: वकील या मौजूदा राज्य कानून से सत्यापन करें]",
+      "ask": "क्या ईमेल से नोटिस स्वीकार कर सकते हैं और छोड़ते समय बकाया वेतन का हिसाब लिखकर दे सकते हैं?"
+    }
+  },
+  "EMP_NOTICE_LONG": {
+    "en": {
+      "title": "Long resignation notice",
+      "plain": "You must work {{months}} months after resigning before you can leave.",
+      "why": "A long notice keeps you in a job you are leaving and can delay a new offer. [TODO: verify with a lawyer or the current state law]",
+      "ask": "Could we shorten notice to {{months}} months or allow buyout with pay in lieu?"
+    },
+    "ta": {
+      "title": "நீண்ட ராஜினாமா காலம்",
+      "plain": "ராஜினாமா செய்த பிறகு {{months}} மாதம் வரை வேலை செய்ய வேண்டும்.",
+      "why": "நீண்ட காத்திருப்பு வேறு வாய்ப்பை தாமதப்படுத்தலாம். [TODO: வழக்கறிஞர் அல்லது தற்போதைய மாநில சட்டத்துடன் சரிபார்க்கவும்]",
+      "ask": "காலத்தை {{months}} மாதமாக குறைக்கலாமா? அல்லது பணம் செலுத்தி விடுவிக்க அனுமதிக்கலாமா?"
+    },
+    "hi": {
+      "title": "लंबा इस्तीफ़ा नोटिस",
+      "plain": "इस्तीफ़ा देने के बाद {{months}} महीने तक काम करना पड़ता है।",
+      "why": "लंबा इंतज़ार नई नौकरी शुरू करने में देरी कर सकता है। [TODO: वकील या मौजूदा राज्य कानून से सत्यापन करें]",
+      "ask": "क्या नोटिस {{months}} महीने कर सकते हैं या पैसे देकर छुटकारा दे सकते हैं?"
+    }
+  },
+  "EMP_BOND_HARSH": {
+    "en": {
+      "title": "Heavy exit bond",
+      "plain": "You must pay {{value}} if you leave before a set period, even for a genuine career move.",
+      "why": "The bond turns a normal job change into a large cash loss.",
+      "ask": "Could we reduce the bond to {{value}} and waive it if the company ends the role?"
+    },
+    "ta": {
+      "title": "கடுமையான வெளியேறும் பிணை",
+      "plain": "குறிப்பிட்ட காலத்திற்கு முன் விட்டால் {{value}} செலுத்த வேண்டும், நல்ல காரணம் இருந்தாலும் கூட.",
+      "why": "சாதாரண வேலை மாற்றம் பெரும் பண இழப்பாக மாறலாம்.",
+      "ask": "பிணையை {{value}} ஆக குறைத்து, நிறுவனம் பதவியை நீக்கினால் தள்ளுபடி செய்யலாமா?"
+    },
+    "hi": {
+      "title": "सख़्त एग्ज़िट बॉंड",
+      "plain": "तय समय से पहले छोड़ने पर {{value}} देना पड़ता है, चाहे कारण वाज़बी क्यों न हो।",
+      "why": "सामान्य जॉब बदलने में बड़ा पैसा खर्च हो सकता है।",
+      "ask": "क्या बॉंड {{value}} तक कम कर सकते हैं और कंपनी भूमिका खत्म करे तो माफ़ कर सकते हैं?"
+    }
+  },
+  "EMP_NONCOMPETE_BROAD": {
+    "en": {
+      "title": "Wide non-compete",
+      "plain": "You cannot work for any similar company in any place for {{months}} after leaving.",
+      "why": "This can block your next job and shrink your earning options for months.",
+      "ask": "Could we limit this to named competitors, one city, and {{months}} months?"
+    },
+    "ta": {
+      "title": "பரந்த போட்டித் தடை",
+      "plain": "வெளியேறிய பிறகு {{months}} மாதம் வரை எந்த இடத்திலும் இதே துறையில் வேலை செய்யக் கூடாது.",
+      "why": "அடுத்த வேலை தடைபடலாம். வருமான வாய்ப்புகள் மாதங்களாக குறையலாம்.",
+      "ask": "இதை குறிப்பிட்ட போட்டியாளர்கள், ஒரு நகரம், {{months}} மாதங்கள் என வரையறுக்கலாமா?"
+    },
+    "hi": {
+      "title": "व्यापक नॉन-कंपीट",
+      "plain": "छोड़ने के बाद {{months}} महीने तक कहीं भी इसी क्षेत्र में काम नहीं कर सकते।",
+      "why": "अगली नौकरी रुक सकती है और कमाई के विकल्प महीनों तक सिमट सकते हैं।",
+      "ask": "क्या इसे नामी प्रतिद्वंद्वियों, एक शहर और {{months}} महीनों तक सीमित कर सकते हैं?"
+    }
+  },
+  "EMP_NONSOLICIT_BROAD": {
+    "en": {
+      "title": "Wide non-solicit",
+      "plain": "You cannot contact or hire any colleague or client after leaving, with no time or list limit.",
+      "why": "A broad ban can stop you from working with people who choose to join you.",
+      "ask": "Could we limit this to clients you handled in the last {{months}} months and exclude general colleagues?"
+    },
+    "ta": {
+      "title": "பரந்த தொடர்பு தடை",
+      "plain": "வெளியேறிய பிறகு எந்த சக ஊழியரையும் வாடிக்கையாளரையும் தொடர்பு கொள்ளக் கூடாது. கால வரம்பும் இல்லை.",
+      "why": "தாமாக சேர விரும்பும் நபர்களுடன் வேலை செய்யும் வாய்ப்பு போகலாம்.",
+      "ask": "கடந்த {{months}} மாதங்களில் நீங்கள் கையாண்ட வாடிக்கையாளர்களுக்கு மட்டும் வரையறுத்து, பொதுச் சகாக்களை நீக்கலாமா?"
+    },
+    "hi": {
+      "title": "व्यापक नॉन-सॉलिसिट",
+      "plain": "छोड़ने के बाद किसी भी सहकर्मी या ग्राहक से संपर्क नहीं कर सकते। कोई समय सीमा नहीं है।",
+      "why": "जो लोग खुद जुड़ना चाहें, उनके साथ काम करने का मौका चला जा सकता है।",
+      "ask": "क्या इसे पिछले {{months}} महीनों में आपके संभाले गए ग्राहकों तक सीमित करें और सामान्य सहकर्मियों को हटा दें?"
+    }
+  },
+  "EMP_VARIABLE_PAY_DISCRETION": {
+    "en": {
+      "title": "Discretionary variable pay",
+      "plain": "The {{percent}} percent variable pay depends entirely on management discretion, with no written targets.",
+      "why": "A large part of your salary may never be paid even after good work.",
+      "ask": "Could we write down the targets and payout dates for the {{percent}} percent variable component?"
+    },
+    "ta": {
+      "title": "விருப்பப்படி மாறும் ஊதியம்",
+      "plain": "{{percent}} சதவீத மாறும் ஊதியம் மேலாண்மையின் விருப்பத்தை பொறுத்தது. இலக்குகள் எழுதப்படவில்லை.",
+      "why": "நல்ல வேலை செய்த பிறகும் சம்பளத்தில் ஒரு பகுதி கிடைக்காமல் போகலாம்.",
+      "ask": "{{percent}} சதவீதத்திற்கான இலக்குகளையும் செலுத்தும் தேதிகளையும் எழுத்தில் குறிப்பிடலாமா?"
+    },
+    "hi": {
+      "title": "मर्ज़ी पर निर्भर वेरिएबल पे",
+      "plain": "{{percent}} प्रतिशत वेरिएबल पे पूरी तरह मैनेजमेंट की मर्ज़ी पर है, लक्ष्य लिखे नहीं गए हैं।",
+      "why": "अच्छा काम करने के बाद भी वेतन का कुछ हिस्सा न मिल सकता है।",
+      "ask": "क्या {{percent}} प्रतिशत के लक्ष्य और भुगतान की तारीखें लिखकर दी जा सकती हैं?"
+    }
+  },
+  "EMP_PROBATION_EXTEND": {
+    "en": {
+      "title": "Probation can be extended",
+      "plain": "The company can extend your probation repeatedly without saying why.",
+      "why": "Your job stays insecure longer and benefits may be delayed with no end date.",
+      "ask": "Could we cap probation at {{months}} months and require written reasons for any extension?"
+    },
+    "ta": {
+      "title": "பரீட்சார்த்த காலம் நீட்டிக்கப்படலாம்",
+      "plain": "காரணம் கூறாமல் பரீட்சார்த்த காலத்தை நிறுவனம் மீண்டும் மீண்டும் நீட்டிக்கலாம்.",
+      "why": "வேலை நிலையற்றதாக நீண்ட காலம் இருக்கும். சலுகைகளும் தாமதமாகலாம்.",
+      "ask": "பரீட்சார்த்த காலத்தை {{months}} மாதங்களுக்கு மேல் இல்லாமல், நீட்டிப்புக்கு எழுத்து காரணம் தரலாமா?"
+    },
+    "hi": {
+      "title": "प्रोबेशन बढ़ाने की गुंजाइश",
+      "plain": "कंपनी बिना कारण बताए प्रोबेशन को बार-बार बढ़ा सकती है।",
+      "why": "नौकरी लंबे समय तक अनिश्चित रहती है और सुविधाएँ भी देरी से मिल सकती हैं।",
+      "ask": "क्या प्रोबेशन {{months}} महीने से ज़्यादा नहीं रखें और बढ़ाने पर लिखित कारण दें?"
+    }
+  },
+  "EMP_SALARY_WITHHOLD": {
+    "en": {
+      "title": "Salary can be withheld",
+      "plain": "The company may hold back part of your salary if it judges your work unsatisfactory.",
+      "why": "A vague standard can cut your monthly income without a clear appeal route.",
+      "ask": "Could we define what counts as unsatisfactory and allow a written review before any hold?"
+    },
+    "ta": {
+      "title": "சம்பளம் நிறுத்தி வைக்கலாம்",
+      "plain": "வேலை திருப்திகரமாக இல்லை என நிறுவனம் கருதினால் சம்பளத்தில் ஒரு பகுதியை நிறுத்தலாம்.",
+      "why": "தெளிவற்ற அளவுகோல் மாத வருமானத்தை குறைக்கலாம். மேல்முறையீட்டு வழியும் தெரியாது.",
+      "ask": "திருப்திகரம் என்பதற்கான வரையறையும், நிறுத்துவதற்கு முன் எழுத்து மதிப்பாய்வும் இருக்கலாமா?"
+    },
+    "hi": {
+      "title": "वेतन रोकने की छूट",
+      "plain": "अगर कंपनी को काम संतोषजनक न लगे तो वेतन का कुछ हिस्सा रोक सकती है।",
+      "why": "अस्पष्ट मापदंड से महीने की आय घट सकती है और शिकायत का रास्ता नहीं दिखता।",
+      "ask": "क्या संतोषजनक की परिभाषा तय करें और रोकने से पहले लिखित समीक्षा करें?"
+    }
+  },
+  "EMP_CLAWBACK": {
+    "en": {
+      "title": "Pay can be clawed back",
+      "plain": "Money already paid to you can be recovered later if the company changes its calculation.",
+      "why": "A past payment can become a debt, creating stress and a surprise deduction.",
+      "ask": "Could we limit clawback to clearly identified errors and raise it within {{days}} days?"
+    },
+    "ta": {
+      "title": "செலுத்திய பணம் திரும்ப பெறல்",
+      "plain": "கணக்கு மாற்றம் காரணமாக, ஏற்கனவே செலுத்தப்பட்ட பணத்தை நிறுவனம் பிறகு திரும்ப பெறலாம்.",
+      "why": "கடந்த கால பணம் கடனாக மாறி, எதிர்பாராத கழிவு ஏற்படலாம்.",
+      "ask": "தெளிவான கணக்கு பிழைகளுக்கு மட்டும் வரையறுத்து, {{days}} நாட்களுக்குள் தெரிவிக்கலாமா?"
+    },
+    "hi": {
+      "title": "पहले दिया पैसा वापस लेना",
+      "plain": "अगर कंपनी अपना हिसाब बदल दे तो पहले दिया गया पैसा बाद में वापस ले सकती है।",
+      "why": "पुराना भुगतान कर्ज़ बन सकता है और अचानक कटौती का डर पैदा हो सकता है।",
+      "ask": "क्या इसे स्पष्ट गणितीय गलती तक सीमित करें और {{days}} दिनों के भीतर सूचना दें?"
+    }
+  },
+  "EMP_UNILATERAL_POLICY": {
+    "en": {
+      "title": "Policies can change alone",
+      "plain": "The company can change HR policies at any time without asking you.",
+      "why": "Rules you relied on can shift after you join, affecting pay, leave, or conduct.",
+      "ask": "Could we freeze the policies at joining and give {{days}} days notice plus written consent for changes?"
+    },
+    "ta": {
+      "title": "கொள்கைகளை ஒருதலையாக மாற்றலாம்",
+      "plain": "எச்.ஆர் கொள்கைகளை நிறுவனம் எப்போது வேண்டும் என்றாலும் மாற்றலாம். உங்கள் ஒப்புதல் தேவையில்லை.",
+      "why": "சேர்ந்த பிறகு நீங்கள் நம்பிய நியமங்கள் மாறி ஊதியம், விடுதலை, நடத்தை பாதிக்கலாம்.",
+      "ask": "சேரும் போதிருந்த கொள்கைகளை நிலையாக வைத்து, மாற்றத்திற்கு {{days}} நாட்கள் அறிவிப்பும் எழுத்து ஒப்புதலும் கேட்கலாமா?"
+    },
+    "hi": {
+      "title": "नीतियाँ अकेले बदल सकती हैं",
+      "plain": "कंपनी HR नीतियाँ कभी भी बदल सकती है, आपकी सहमति ज़रूरी नहीं है।",
+      "why": "जुड़ने के बाद जिन नियमों पर भरोसा था, वे बदलकर वेतन, छुट्टी या आचरण को प्रभावित कर सकते हैं।",
+      "ask": "क्या जुड़ते समय की नीतियाँ स्थिर रखें और बदलाव से {{days}} दिन पहले सूचना और लिखित सहमति लें?"
+    }
+  },
+  "EMP_IP_OVERREACH": {
+    "en": {
+      "title": "Very wide IP claim",
+      "plain": "The company claims rights over ideas and work you create outside office hours too.",
+      "why": "A side project or personal creation could become company property.",
+      "ask": "Could we limit the assignment to work made for the company and exclude personal projects?"
+    },
+    "ta": {
+      "title": "மிக பரந்த காப்புரிமை உரிமை",
+      "plain": "வேலை நேரத்திற்கு வெளியே நீங்கள் உருவாக்கும் யோசனைகள் மீதும் நிறுவனம் உரிமை கொண்டாடுகிறது.",
+      "why": "தனிப்பட்ட திட்டம் அல்லது படைப்பு நிறுவனத்திற்கு சொந்தமாகலாம்.",
+      "ask": "நிறுவனத்திற்காக செய்த வேலைக்கு மட்டும் உரிமை வரையறுத்து, தனிப்பட்ட திட்டங்களை விலக்கலாமா?"
+    },
+    "hi": {
+      "title": "बहुत व्यापक IP दावा",
+      "plain": "कंपनी ऑफ़िस समय के बाहर आपके बनाए विचारों और काम पर भी हक जताती है।",
+      "why": "कोई साइड प्रोजेक्ट या निजी रचना कंपनी की संपत्ति बन सकती है।",
+      "ask": "क्या हक सिर्फ़ कंपनी के लिए किए गए काम तक सीमित करें और निजी प्रोजेक्ट्स को छोड़ दें?"
+    }
+  },
+  "EMP_RELOCATION_TRANSFER": {
+    "en": {
+      "title": "Transfer anywhere",
+      "plain": "You can be moved to any city or role at the company's discretion.",
+      "why": "A sudden transfer can raise living costs and disrupt family plans with little notice.",
+      "ask": "Could we require your written consent and {{days}} days notice for any location change?"
+    },
+    "ta": {
+      "title": "எங்கும் மாற்றலாம்",
+      "plain": "நிறுவனம் உங்களை எந்த நகரத்திற்கும், எந்த பதவிக்கும் மாற்றலாம்.",
+      "why": "சடுதி மாற்றம் வாழ்க்கை செலவை அதிகரிக்கும். குடும்ப திட்டங்கள் பாதிக்கலாம்.",
+      "ask": "இடம் மாற்றத்திற்கு எழுத்து ஒப்புதலும் {{days}} நாட்கள் அறிவிப்பும் தரலாமா?"
+    },
+    "hi": {
+      "title": "कहीं भी ट्रांसफ़र",
+      "plain": "कंपनी आपको किसी भी शहर या भूमिका में बदल सकती है।",
+      "why": "अचानक ट्रांसफ़र से रहने का खर्च बढ़ सकता है और पारिवारिक योजनाएँ बिगड़ सकती हैं।",
+      "ask": "क्या स्थान बदलने के लिए लिखित सहमति और {{days}} दिन पहले सूचना रख सकते हैं?"
+    }
+  },
+  "EMP_DOCUMENT_RETENTION": {
+    "en": {
+      "title": "Original documents held",
+      "plain": "The company keeps your original certificates or ID documents for the whole job.",
+      "why": "You may be stuck without your own papers when you need them for other things.",
+      "ask": "Could we keep copies instead and return originals within {{days}} days of joining?"
+    },
+    "ta": {
+      "title": "அசல் ஆவணங்கள் வைத்திருப்பு",
+      "plain": "நிறுவனம் உங்கள் அசல் சான்றிதழ்கள் அல்லது அடையாள ஆவணங்களை வேலை காலம் முழுவதும் வைத்திருக்கும்.",
+      "why": "வேறு காரியங்களுக்கு உங்கள் ஆவணங்கள் தேவைப்படும் போது கிடைக்காமல் இருக்கலாம்.",
+      "ask": "அசலுக்கு பதிலாக நகல்கள் வைத்துக்கொண்டு, அசலை {{days}} நாட்களில் திரும்ப தரலாமா?"
+    },
+    "hi": {
+      "title": "असली दस्तावेज़ रखना",
+      "plain": "कंपनी आपके असली प्रमाणपत्र या पहचान दस्तावेज़ पूरी नौकरी के दौरान अपने पास रखती है।",
+      "why": "दूसरे काम के लिए कागज़ चाहिए तो वे उपलब्ध नहीं हो सकते।",
+      "ask": "क्या असली के बजाय फ़ोटोकॉपी रखें और असली {{days}} दिनों में लौटा दें?"
+    }
+  },
+  "EMP_FNF_DELAY": {
+    "en": {
+      "title": "Delayed final settlement",
+      "plain": "Your final pay is processed at the company's convenience, with no fixed date.",
+      "why": "Money you have earned can stay unpaid for months after exit. [TODO: verify with a lawyer or the current state law]",
+      "ask": "Could we settle all dues within {{days}} days of your last working day with a written breakdown?"
+    },
+    "ta": {
+      "title": "இறுதி தீர்ப்பு தாமதம்",
+      "plain": "வெளியேறிய பிறகு இறுதி பணம் நிறுவனத்தின் வசதியப்படி செலுத்தப்படும். உறுதியான தேதி இல்லை.",
+      "why": "நீங்கள் சம்பாதித்த பணம் மாதங்களாக கிடக்கலாம். [TODO: வழக்கறிஞர் அல்லது தற்போதைய மாநில சட்டத்துடன் சரிபார்க்கவும்]",
+      "ask": "கடைசி வேலை நாளிலிருந்து {{days}} நாட்களுக்குள், எழுத்து விவரத்துடன் அனைத்தும் தீர்க்கலாமா?"
+    },
+    "hi": {
+      "title": "फ़ाइनल सेटलमेंट में देरी",
+      "plain": "छोड़ने के बाद अंतिम भुगतान कंपनी की सुविधा पर होता है, कोई तय तारीख नहीं है।",
+      "why": "आपकी कमाई महीनों तक रुकी रह सकती है। [TODO: वकील या मौजूदा राज्य कानून से सत्यापन करें]",
+      "ask": "क्या आख़िरी कार्यदिवस से {{days}} दिनों के भीतर लिखित हिसाब के साथ सभी बकाया चुकाने की बात जोड़ें?"
+    }
+  },
+  "EMP_NO_GRIEVANCE": {
+    "en": {
+      "title": "No grievance route",
+      "plain": "The policy gives you no clear way to raise a dispute about pay or treatment.",
+      "why": "Small issues can grow into big ones when there is no named person to hear you.",
+      "ask": "Could we name a grievance contact and a written response timeline of {{days}} days?"
+    },
+    "ta": {
+      "title": "புகார் வழி இல்லை",
+      "plain": "ஊதியம் அல்லது நடத்தை குறித்து புகார் கூற யாரிடம் செல்வது என கொள்கையில் கூறப்படவில்லை.",
+      "why": "கேட்க யாரும் இல்லாததால் சிறு பிரச்சினைகள் பெரிதாகலாம்.",
+      "ask": "ஒரு புகார் தொடர்பாளரையும் {{days}} நாட்களுக்குள் எழுத்து பதில் தரும் நடைமுறையையும் சேர்க்கலாமா?"
+    },
+    "hi": {
+      "title": "कोई शिकायत रास्ता नहीं",
+      "plain": "वेतन या व्यवहार की शिकायत किससे करें, यह नीति में नहीं बताया गया है।",
+      "why": "सुनने वाला कोई न होने से छोटी समस्याएँ बड़ी हो सकती हैं।",
+      "ask": "क्या शिकायत के लिए एक संपर्क व्यक्ति और {{days}} दिनों में लिखित जवाब का तरीका जोड़ें?"
+    }
+  },
+  "EMP_NO_WRITTEN_SALARY": {
+    "en": {
+      "title": "Salary not in writing",
+      "plain": "The offer does not state your fixed pay and components in writing.",
+      "why": "Without a written figure, promised pay can be hard to recover later.",
+      "ask": "Could we attach a signed salary sheet showing fixed pay, allowances, and variable pay?"
+    },
+    "ta": {
+      "title": "சம்பளம் எழுத்தில் இல்லை",
+      "plain": "ஆஃபர் லெட்டரில் நிலையான ஊதியமும் அதன் பகுதிகளும் எழுதப்படவில்லை.",
+      "why": "எழுத்து இல்லாததால் வாக்கு செய்த ஊதியத்தை பிறகு நிரூபிக்க கடினம்.",
+      "ask": "நிலையான ஊதியம், அலவன்சு, மாறும் ஊதியம் ஆகியவற்றை காட்டும் கையொப்பமிட்ட பட்டியல் இணைக்கலாமா?"
+    },
+    "hi": {
+      "title": "वेतन लिखा नहीं गया",
+      "plain": "ऑफ़र लेटर में तय वेतन और उसके घटक लिखे नहीं गए हैं।",
+      "why": "लिखित आँकड़े न होने से वादा किया गया वेतन बाद में साबित करना मुश्किल हो सकता है।",
+      "ask": "क्या स्थिर वेतन, भत्ते और वेरिएबल पे दिखाने वाली हस्ताक्षरित सूची जोड़ सकते हैं?"
+    }
+  },
+  "TERMS_AUTO_RENEW": {
+    "en": {
+      "title": "Silent auto renewal",
+      "plain": "The subscription renews by itself unless you cancel before a deadline.",
+      "why": "One forgotten date can lock you into another full billing cycle.",
+      "ask": "Could we send a reminder {{days}} days before charging or switch to opt-in renewal?"
+    },
+    "ta": {
+      "title": "மௌனமாக புதுப்பிப்பு",
+      "plain": "ரத்து செய்யும் காலக்கெடுவுக்கு முன் நீங்கள் நிறுத்தாவிட்டால் சந்தா தானாகவே புதுப்பிக்கப்படும்.",
+      "why": "ஒரு தேதி மறந்தாலும் மற்றொரு முழு கட்டண சுழற்சியில் சிக்கலாம்.",
+      "ask": "செலுத்துவதற்கு {{days}} நாட்கள் முன் நினைவூட்டல் அனுப்பலாமா? அல்லது தானாக புதுப்பிப்பை நிறுத்தலாமா?"
+    },
+    "hi": {
+      "title": "चुपचाप ऑटो-रिन्यू",
+      "plain": "अगर आप तय समय से पहले कैंसल नहीं करते तो सदस्यता अपने आप रिन्यू हो जाती है।",
+      "why": "एक तारीख भूल जाने पर भी अगला पूरा बिल चालू हो सकता है।",
+      "ask": "क्या चार्ज करने से {{days}} दिन पहले रिमाइंडर भेज सकते हैं या ऑटो-रिन्यू बंद कर सकते हैं?"
+    }
+  },
+  "TERMS_TRIAL_TO_PAID": {
+    "en": {
+      "title": "Trial turns paid",
+      "plain": "After the trial ends, paid billing starts automatically without a fresh confirmation.",
+      "why": "You can be charged before you decide the service is worth keeping.",
+      "ask": "Could we require a confirmation click before any charge after the trial?"
+    },
+    "ta": {
+      "title": "சோதனை காலம் பணமாக மாறும்",
+      "plain": "சோதனை முடிந்ததும் புதிய உறுதிப்பாடு இல்லாமல் கட்டணம் தொடங்கும்.",
+      "why": "சேவை விரும்பத்தக்கதா என முடிவு செய்வதற்கு முன்னே பணம் வசூலாகலாம்.",
+      "ask": "சோதனைக்கு பிறகு முதல் கட்டணத்திற்கு முன் ஒரு உறுதிப்பாடு கிளிக்கை கேட்கலாமா?"
+    },
+    "hi": {
+      "title": "ट्रायल के बाद पैसे",
+      "plain": "ट्रायल खत्म होते ही बिना दोबारा पुष्टि किए भुगतान शुरू हो जाता है।",
+      "why": "यह तय करने से पहले ही पैसा कट सकता है कि सेवा काम की है या नहीं।",
+      "ask": "क्या ट्रायल के बाद पहले चार्ज से पहले एक पुष्टि क्लिक मांग सकते हैं?"
+    }
+  },
+  "TERMS_CANCEL_FRICTION": {
+    "en": {
+      "title": "Cancellation hurdles",
+      "plain": "To cancel you must call, email, and wait through several steps.",
+      "why": "Extra steps cost time and can lead to another charge before the account closes.",
+      "ask": "Could we allow one-click cancellation in the account with instant written confirmation?"
+    },
+    "ta": {
+      "title": "ரத்து செய்ய தடைகள்",
+      "plain": "கணக்கை மூட பல படிகள் உள்ளன. அழைப்பு, மின்னஞ்சல், காத்திருப்பு என செய்ய வேண்டும்.",
+      "why": "கூடுதல் படிகள் நேரம் எடுக்கும். மூடுவதற்குள் மற்றொரு கட்டணம் வசூலாகலாம்.",
+      "ask": "கணக்கில் ஒரு கிளிக்கில் ரத்து செய்து, உடன் எழுத்து உறுதி அனுப்பலாமா?"
+    },
+    "hi": {
+      "title": "कैंसल करने में अड़चनें",
+      "plain": "अकाउंट बंद करने के लिए कॉल, ईमेल और कई चरणों से गुज़रना पड़ता है।",
+      "why": "इन चरणों में समय लगता है और बंद होने तक दूसरा शुल्क लग सकता है।",
+      "ask": "क्या अकाउंट में एक क्लिक से कैंसल करके तुरंत लिखित पुष्टि भेज सकते हैं?"
+    }
+  },
+  "TERMS_NON_REFUNDABLE": {
+    "en": {
+      "title": "Everything non-refundable",
+      "plain": "All fees are non-refundable, even if you never use the service.",
+      "why": "You carry the full cost if the service does not work for you.",
+      "ask": "Could we refund unused months on a pro rata basis if I cancel early?"
+    },
+    "ta": {
+      "title": "அனைத்தும் திரும்பப்படாது",
+      "plain": "சேவையை பயன்படுத்தாவிட்டாலும் அனைத்து கட்டணங்களும் திரும்பப்படாது.",
+      "why": "சேவை பொருத்தமில்லாத போதும் முழு செலவு உங்களுக்கு.",
+      "ask": "முன்கூட்டியே ரத்து செய்தால் பயன்படுத்தாத மாதங்களுக்கு விகிதாசார பணம் திரும்ப தரலாமா?"
+    },
+    "hi": {
+      "title": "सब कुछ गैर-रिफंडेबल",
+      "plain": "सेवा इस्तेमाल न की हो तब भी कोई शुल्क वापस नहीं मिलता।",
+      "why": "सेवा काम न आने पर भी पूरा खर्च आपको उठाना पड़ता है।",
+      "ask": "क्या जल्दी कैंसल करने पर बचे महीनों का पैसा अनुपात में लौटा सकते हैं?"
+    }
+  },
+  "TERMS_UNILATERAL_PRICE": {
+    "en": {
+      "title": "Price can change alone",
+      "plain": "The company can change the price at any time and bill you the new rate.",
+      "why": "Your budget can break without warning or a chance to opt out.",
+      "ask": "Could we fix the price for {{months}} months and give {{days}} days notice of any rise?"
+    },
+    "ta": {
+      "title": "விலை ஒருதலையாக மாறலாம்",
+      "plain": "நிறுவனம் எப்போது வேண்டும் என்றாலும் விலையை மாற்றி புதிய தொகையை வசூலிக்கலாம்.",
+      "why": "எச்சரிக்கை இல்லாமல் மாத பட்ஜெட் பாதிக்கலாம். வேறு வழி தேட நேரம் கிடைக்காது.",
+      "ask": "விலையை {{months}} மாதங்களுக்கு நிலையாக வைத்து, உயர்விற்கு {{days}} நாட்கள் முன் அறிவிக்கலாமா?"
+    },
+    "hi": {
+      "title": "कीमत अकेले बदल सकती है",
+      "plain": "कंपनी कभी भी कीमत बदलकर नई दर वसूल सकती है।",
+      "why": "बिना चेतावनी महीने का बजट टूट सकता है और विकल्प ढूंढने का समय नहीं मिलता।",
+      "ask": "क्या कीमत {{months}} महीने स्थिर रखें और बढ़ोतरी से {{days}} दिन पहले बताएँ?"
+    }
+  },
+  "TERMS_UNILATERAL_TERMS": {
+    "en": {
+      "title": "Terms can change alone",
+      "plain": "The provider may revise these terms and your continued use counts as acceptance.",
+      "why": "Rules you agreed to can be replaced without a real choice from you.",
+      "ask": "Could we require written notice and your consent before updated terms apply?"
+    },
+    "ta": {
+      "title": "விதிமுறைகள் ஒருதலையாக மாறலாம்",
+      "plain": "வழங்குநர் விதிமுறைகளை மாற்றலாம். நீங்கள் தொடர்ந்து பயன்படுத்தினால் ஏற்றுக்கொண்டதாக கருதப்படும்.",
+      "why": "நீங்கள் ஒப்புக்கொண்ட நிபந்தனைகள் உண்மையான தேர்வு இல்லாமல் மாறலாம்.",
+      "ask": "புதிய விதிமுறைகள் அமலுக்கு முன் எழுத்து அறிவிப்பும் உங்கள் ஒப்புதலும் தேவை என கூறலாமா?"
+    },
+    "hi": {
+      "title": "शर्तें अकेले बदल सकती हैं",
+      "plain": "प्रदाता शर्तें बदल सकता है और आपके इस्तेमाल जारी रखने को स्वीकृति मान लिया जाता है।",
+      "why": "जिन शर्तों पर आप सहमत हुए थे, वे बिना असली विकल्प के बदल सकती हैं।",
+      "ask": "क्या नई शर्तें लागू होने से पहले लिखित सूचना और आपकी सहमति ज़रूरी कर सकते हैं?"
+    }
+  },
+  "TERMS_DATA_SHARING": {
+    "en": {
+      "title": "Broad data sharing",
+      "plain": "Your personal data may be shared with partners and advertisers for their own use.",
+      "why": "Your details can travel far beyond this service with little control for you.",
+      "ask": "Could we limit sharing to named partners and add an opt-out in settings?"
+    },
+    "ta": {
+      "title": "பரந்த தரவு பகிர்வு",
+      "plain": "உங்கள் தனிப்பட்ட தகவல்கள் கூட்டாளர்கள் மற்றும் விளம்பரதாரர்களுடன் பகிரப்படலாம்.",
+      "why": "உங்கள் விவரங்கள் இந்த சேவையை தாண்டி பல இடங்களுக்கு செல்லலாம். கட்டுப்பாடு குறைவு.",
+      "ask": "பகிர்வை பெயரிடப்பட்ட கூட்டாளர்களுக்கு மட்டும் வரையறுத்து, அமைப்பில் நிராகரிக்கும் விருப்பம் சேர்க்கலாமா?"
+    },
+    "hi": {
+      "title": "व्यापक डेटा साझेदारी",
+      "plain": "आपका व्यक्तिगत डेटा साझेदारों और विज्ञापनदाताओं को उनके अपने उपयोग के लिए दिया जा सकता है।",
+      "why": "आपकी जानकारी इस सेवा से बहुत आगे तक जा सकती है और आपका नियंत्रण कम रहता है।",
+      "ask": "क्या साझेदारी सिर्फ़ नामज़द साझेदारों तक रखें और सेटिंग्स में ऑप्ट-आउट जोड़ें?"
+    }
+  },
+  "TERMS_ARBITRATION": {
+    "en": {
+      "title": "Mandatory arbitration",
+      "plain": "Disputes must go to private arbitration instead of a consumer forum or court.",
+      "why": "You may face higher costs and fewer options when something goes wrong.",
+      "ask": "Could we keep the right to approach a consumer forum or local court?"
+    },
+    "ta": {
+      "title": "கட்டாய நடுவர்மன்றம்",
+      "plain": "சர்ச்சைகளை நுகர்வோர் மன்றம் அல்லது நீதிமன்றத்திற்கு செல்லாமல் தனியார் நடுவர்மன்றத்தில் தீர்க்க வேண்டும்.",
+      "why": "சிக்கல் ஏற்பட்டால் செலவு அதிகரிக்கலாம். உங்கள் விருப்பங்களும் குறையலாம்.",
+      "ask": "நுகர்வோர் மன்றம் அல்லது உள்ளூர் நீதிமன்றத்திற்கு செல்லும் உரிமையை தக்க வைத்துக்கொள்ளலாமா?"
+    },
+    "hi": {
+      "title": "अनिवार्य आर्बिट्रेशन",
+      "plain": "विवाद न्यायालय या उपभोक्ता मंच के बजाय निजी आर्बिट्रेशन में हल करने हैं।",
+      "why": "कुछ गड़बड़ होने पर खर्च बढ़ सकता है और विकल्प कम हो सकते हैं।",
+      "ask": "क्या उपभोक्ता मंच या स्थानीय न्यायालय जाने का अधिकार बरकरार रख सकते हैं?"
+    }
+  },
+  "TERMS_CLASS_WAIVER": {
+    "en": {
+      "title": "Group claim waiver",
+      "plain": "You give up the right to join others with the same complaint.",
+      "why": "A small individual claim may not be worth pursuing alone.",
+      "ask": "Could we remove the waiver so users with the same issue can act together?"
+    },
+    "ta": {
+      "title": "குழு உரிமை தியாகம்",
+      "plain": "அதே புகார் உள்ள மற்றவர்களுடன் இணைந்து நடவடிக்கை எடுக்கும் உரிமையை நீங்கள் விட்டுக்கொடுக்கிறீர்கள்.",
+      "why": "சிறு தனிப்பட்ட உரிமை கோரல் தனியாக செய்ய மதிப்புக்குறைவாகலாம்.",
+      "ask": "இந்த தியாகத்தை நீக்கி, ஒரே பிரச்சினை உள்ள பயனர்கள் ஒன்றாக செயல்பட அனுமதிக்கலாமா?"
+    },
+    "hi": {
+      "title": "सामूहिक दावा छोड़ना",
+      "plain": "आप उसी शिकायत वाले दूसरों के साथ मिलकर कार्रवाई करने का अधिकार छोड़ देते हैं।",
+      "why": "छोटा व्यक्तिगत दावा अकेले करने लायक नहीं हो सकता।",
+      "ask": "क्या यह छोड़ना हटाएँ ताकि एक ही समस्या वाले उपयोगकर्ता साथ मिलकर कदम उठा सकें?"
+    }
+  },
+  "TERMS_LIABILITY_CAP": {
+    "en": {
+      "title": "Tiny liability cap",
+      "plain": "The provider's total liability is capped at a small amount, even for serious failures.",
+      "why": "Your loss may far exceed what you can recover.",
+      "ask": "Could we raise the cap to at least {{value}} for direct losses caused by the service?"
+    },
+    "ta": {
+      "title": "சிறிய பொறுப்பு வரம்பு",
+      "plain": "கடுமையான தோல்வி ஏற்பட்டாலும் வழங்குநரின் மொத்த பொறுப்பு சிறிய தொகையாக வரையறுக்கப்பட்டுள்ளது.",
+      "why": "உங்கள் இழப்பு மீட்கக்கூடிய தொகையை விட அதிகமாக இருக்கலாம்.",
+      "ask": "சேவையால் ஏற்பட்ட நேரடி இழப்பிற்கு பொறுப்பை குறைந்தது {{value}} வரை உயர்த்தலாமா?"
+    },
+    "hi": {
+      "title": "बहुत छोटी ज़िम्मेदारी सीमा",
+      "plain": "गंभीर खामी होने पर भी प्रदाता की कुल ज़िम्मेदारी एक छोटी राशि तक सीमित है।",
+      "why": "आपका नुकसान वापस मिलने वाली राशि से कहीं ज़्यादा हो सकता है।",
+      "ask": "क्या सेवा से हुए सीधे नुकसान के लिए ज़िम्मेदारी कम से कम {{value}} तक बढ़ा सकते हैं?"
+    }
+  },
+  "TERMS_TERMINATION_NO_NOTICE": {
+    "en": {
+      "title": "No notice to terminate",
+      "plain": "The provider can close your account immediately with no notice or reason.",
+      "why": "You can lose access to paid service and stored data without time to react. [TODO: verify with a lawyer or the current state law]",
+      "ask": "Could we require {{days}} days notice and a chance to export data before closure?"
+    },
+    "ta": {
+      "title": "அறிவிப்பின்றி மூடல்",
+      "plain": "வழங்குநர் காரணம் கூறாமல், முன் அறிவிப்பு இல்லாமல் கணக்கை மூடலாம்.",
+      "why": "பணம் செலுத்திய சேவையையும் சேமித்த தரவையும் பாதுகாப்பதற்கு நேரம் கிடைக்காது. [TODO: வழக்கறிஞர் அல்லது தற்போதைய மாநில சட்டத்துடன் சரிபார்க்கவும்]",
+      "ask": "மூடுவதற்கு {{days}} நாட்கள் அறிவிப்பும், அதற்குள் தரவை ஏற்றுக்கொள்ளும் வாய்ப்பும் தரலாமா?"
+    },
+    "hi": {
+      "title": "बिना नोटिस बंद करना",
+      "plain": "प्रदाता बिना कारण और बिना पहले सूचना दिए अकाउंट बंद कर सकता है।",
+      "why": "पैसे दी हुई सेवा और सहेजे गए डेटा को बचाने का समय नहीं मिलता। [TODO: वकील या मौजूदा राज्य कानून से सत्यापन करें]",
+      "ask": "क्या बंद करने से {{days}} दिन पहले सूचना दें और उस दौरान डेटा डाउनलोड करने दें?"
+    }
+  },
+  "TERMS_NO_CANCELLATION": {
+    "en": {
+      "title": "No cancellation right",
+      "plain": "Once you buy, the service cannot be cancelled at all.",
+      "why": "You keep paying even if you stop using it or the service changes.",
+      "ask": "Could we add a cancellation option with a clear end date for billing?"
+    },
+    "ta": {
+      "title": "ரத்து செய்யும் உரிமை இல்லை",
+      "plain": "வாங்கிய பிறகு சேவையை எந்த சூழ்நிலையிலும் ரத்து செய்ய முடியாது.",
+      "why": "பயன்படுத்துவதை நிறுத்தினாலும் அல்லது சேவை மாறினாலும் கட்டணம் தொடரும்.",
+      "ask": "தெளிவான முடிவு தேதியுடன் ரத்து செய்யும் விருப்பம் சேர்க்கலாமா?"
+    },
+    "hi": {
+      "title": "कैंसल करने का कोई अधिकार नहीं",
+      "plain": "एक बार ख़रीदने के बाद सेवा किसी भी हालत में कैंसल नहीं हो सकती।",
+      "why": "इस्तेमाल बंद कर दें या सेवा बदल जाए, तब भी भुगतान जारी रहता है।",
+      "ask": "क्या स्पष्ट समाप्ति तारीख के साथ कैंसल का विकल्प जोड़ सकते हैं?"
+    }
+  },
+  "TERMS_NO_REFUND_TIMELINE": {
+    "en": {
+      "title": "Refund with no deadline",
+      "plain": "Approved refunds are processed whenever the company decides, with no fixed timeline.",
+      "why": "Your money can sit with the provider indefinitely after a promise. [TODO: verify with a lawyer or the current state law]",
+      "ask": "Could we commit to refunding within {{days}} days of approval?"
+    },
+    "ta": {
+      "title": "பணம் திரும்புவதற்கு காலவரையறை இல்லை",
+      "plain": "ஒப்புக்கொண்ட பணம் திரும்பப்படுவதற்கு உறுதியான காலம் இல்லை. நிறுவனம் வசதியப்படி செய்யும்.",
+      "why": "வாக்கு செய்த பிறகும் பணம் நிறுவனத்திடம் நீண்ட நாட்கள் இருக்கலாம். [TODO: வழக்கறிஞர் அல்லது தற்போதைய மாநில சட்டத்துடன் சரிபார்க்கவும்]",
+      "ask": "அனுமதிக்கப்பட்ட பிறகு {{days}} நாட்களுக்குள் பணம் திரும்ப தர உறுதி கூறலாமா?"
+    },
+    "hi": {
+      "title": "रिफंड की कोई समय सीमा नहीं",
+      "plain": "स्वीकृत रिफंड कब मिलेगा, इसकी कोई तय अवधि नहीं है, सब कंपनी की मर्ज़ी पर है।",
+      "why": "मान लेने के बाद भी पैसा कंपनी के पास लंबे समय तक रुक सकता है। [TODO: वकील या मौजूदा राज्य कानून से सत्यापन करें]",
+      "ask": "क्या स्वीकृति के {{days}} दिनों के भीतर पैसा लौटाने की बात लिख सकते हैं?"
+    }
+  },
+  "TERMS_PRIVACY_LINK_MISSING": {
+    "en": {
+      "title": "Privacy policy missing",
+      "plain": "The terms mention a privacy policy but no working link is provided.",
+      "why": "You cannot see how your data is used before agreeing to it.",
+      "ask": "Could you add the privacy policy link here before I accept the terms?"
+    },
+    "ta": {
+      "title": "தனியுரிமை கொள்கை இணைப்பு இல்லை",
+      "plain": "விதிமுறைகளில் தனியுரிமை கொள்கை குறிப்பிடப்பட்டுள்ளது. ஆனால் செயல்படும் இணைப்பு இல்லை.",
+      "why": "தரவு எவ்வாறு பயன்படும் என்பதை ஒப்புக்கொள்ளும் முன் தெரிந்துகொள்ள முடியாது.",
+      "ask": "நான் ஏற்றுக்கொள்ளும் முன் இங்கு தனியுரிமை கொள்கை இணைப்பை சேர்க்கலாமா?"
+    },
+    "hi": {
+      "title": "गोपनीयता नीति का लिंक नहीं",
+      "plain": "शर्तों में गोपनीयता नीति का ज़िक्र है, पर कोई काम करने वाला लिंक नहीं है।",
+      "why": "सहमति देने से पहले यह पता नहीं चलता कि आपका डेटा कैसे इस्तेमाल होगा।",
+      "ask": "क्या मैं शर्तें स्वीकार करने से पहले यहाँ गोपनीयता नीति का लिंक जोड़ सकते हैं?"
+    }
+  },
+  "LOAN_PREPAYMENT_FEE_HIGH": {
+    "en": {
+      "title": "Costly early repayment",
+      "plain": "You must pay {{percent}} percent to repay the loan before the scheduled end.",
+      "why": "Closing the loan early can cost {{value}} even when you have the cash.",
+      "ask": "Could we remove the prepayment fee or cap it at {{percent}} percent?"
+    },
+    "ta": {
+      "title": "அதிக முன்கூட்டிய திருப்பிச் செலுத்து கட்டணம்",
+      "plain": "காலத்திற்கு முன் கடனை அடைக்க {{percent}} சதவீத கட்டணம் செலுத்த வேண்டும்.",
+      "why": "பணம் இருந்தாலும் கடனை மூட {{value}} செலவாகலாம்.",
+      "ask": "முன்கூட்டிய கட்டணத்தை நீக்கலாமா? அல்லது {{percent}} சதவீதமாக வரையறுக்கலாமா?"
+    },
+    "hi": {
+      "title": "ज़्यादा प्रीपेमेंट शुल्क",
+      "plain": "निर्धारित समय से पहले ऋण चुकाने पर {{percent}} प्रतिशत शुल्क देना पड़ता है।",
+      "why": "पैसा होने के बावजूद ऋण बंद करने में {{value}} खर्च हो सकता है।",
+      "ask": "क्या प्रीपेमेंट शुल्क हटा सकते हैं या उसे {{percent}} प्रतिशत तक सीमित कर सकते हैं?"
+    }
+  },
+  "LOAN_PROCESSING_FEE_VAGUE": {
+    "en": {
+      "title": "Unclear processing fee",
+      "plain": "A processing fee is charged, but the amount and what it covers are not stated clearly.",
+      "why": "An unclear fee lowers the money you actually receive and is hard to query later.",
+      "ask": "Could you state the exact fee {{value}} and list what it covers in the sanction letter?"
+    },
+    "ta": {
+      "title": "தெளிவற்ற செயலாக்க கட்டணம்",
+      "plain": "செயலாக்க கட்டணம் வசூலிக்கப்படுகிறது. ஆனால் தொகையும் அதன் நோக்கமும் தெளிவாக இல்லை.",
+      "why": "தெளிவில்லாத கட்டணம் கிடைக்கும் பணத்தை குறைக்கும். பிறகு கேள்வி கேட்க கடினம்.",
+      "ask": "செயலாக்க கட்டணம் {{value}} எனவும், அதில் என்ன உள்ளது எனவும் ஒப்புதல் கடிதத்தில் குறிப்பிடலாமா?"
+    },
+    "hi": {
+      "title": "अस्पष्ट प्रोसेसिंग शुल्क",
+      "plain": "प्रोसेसिंग शुल्क तो लिया जाता है, पर राशि और इसमें क्या शामिल है, यह स्पष्ट नहीं है।",
+      "why": "अस्पष्ट शुल्क से हाथ में मिलने वाली राशि घटती है और बाद में पूछना मुश्किल है।",
+      "ask": "क्या स्वीकृति पत्र में शुल्क {{value}} और उसमें क्या शामिल है, यह लिख सकते हैं?"
+    }
+  },
+  "LOAN_INTEREST_CHANGE": {
+    "en": {
+      "title": "Interest can change",
+      "plain": "The lender can revise the interest rate during the loan term.",
+      "why": "Your monthly payment or total cost can rise without a clear ceiling.",
+      "ask": "Could we fix the rate or cap any increase at {{percent}} percent with {{days}} days notice?"
+    },
+    "ta": {
+      "title": "வட்டி மாறலாம்",
+      "plain": "கடன் காலத்திலேயே கடன் வழங்குநர் வட்டி விகிதத்தை மாற்றலாம்.",
+      "why": "மாத தவணை அல்லது மொத்த செலவு, வரம்பு இல்லாமல் அதிகரிக்கலாம்.",
+      "ask": "வட்டியை நிலையாக வைக்கலாமா? அல்லது உயர்வை {{percent}} சதவீதமாக வரையறுத்து {{days}} நாட்கள் அறிவிக்கலாமா?"
+    },
+    "hi": {
+      "title": "ब्याज दर बदल सकती है",
+      "plain": "ऋण की अवधि के दौरान ऋणदाता ब्याज दर बदल सकता है।",
+      "why": "मासिक किस्त या कुल खर्च बिना स्पष्ट सीमा के बढ़ सकता है।",
+      "ask": "क्या दर स्थिर रखें या वृद्धि {{percent}} प्रतिशत तक सीमित करें और {{days}} दिन पहले बताएँ?"
+    }
+  },
+  "LOAN_COLLATERAL_SWEEP": {
+    "en": {
+      "title": "All accounts as collateral",
+      "plain": "The lender can claim money from any of your accounts, not just the loan security.",
+      "why": "A default elsewhere can put savings or salary funds at risk.",
+      "ask": "Could we limit collateral to the assets named in the loan schedule?"
+    },
+    "ta": {
+      "title": "அனைத்து கணக்குகளும் அடமானம்",
+      "plain": "நீங்கள் கொடுத்த ஆவணங்கள் மட்டுமல்ல, உங்கள் ஏதேனும் கணக்கில் உள்ள பணத்தையும் கடன் வழங்குநர் கோரலாம்.",
+      "why": "வேறு இடத்தில் தவறு ஏற்பட்டாலும் சேமிப்பு அல்லது சம்பள பணம் ஆபத்தில் இருக்கலாம்.",
+      "ask": "அடமானத்தை கடன் அட்டவணையில் பெயரிடப்பட்ட சொத்துக்களுக்கு மட்டும் வரையறுக்கலாமா?"
+    },
+    "hi": {
+      "title": "सभी खाते गिरवी",
+      "plain": "सिर्फ़ दिए गए दस्तावेज़ नहीं, आपके किसी भी खाते के पैसे पर ऋणदाता दावा कर सकता है।",
+      "why": "कहीं और चूक होने पर भी बचत या वेतन का पैसा जोखिम में पड़ सकता है।",
+      "ask": "क्या गिरवी सिर्फ़ ऋण सूची में नामज़द संपत्तियों तक सीमित कर सकते हैं?"
+    }
+  },
+  "LOAN_DEFAULT_ACCELERATION": {
+    "en": {
+      "title": "Full amount due at once",
+      "plain": "One missed payment can make the entire outstanding loan immediately due.",
+      "why": "A short gap can turn into a large demand and extra collection pressure.",
+      "ask": "Could we allow a grace period of {{days}} days before the full amount is called due?"
+    },
+    "ta": {
+      "title": "மொத்த தொகை உடனே கோரப்படலாம்",
+      "plain": "ஒரு தவணை தாமதமானாலும் மீதமுள்ள மொத்த கடனை உடனே செலுத்த வேண்டும்.",
+      "why": "சிறு தாமதம் பெரிய கோரிக்கையாக மாறி, வசூல் அழுத்தம் அதிகரிக்கலாம்.",
+      "ask": "மொத்த தொகை கோருவதற்கு முன் {{days}} நாட்கள் அவகாசம் தரலாமா?"
+    },
+    "hi": {
+      "title": "पूरा ऋण एक साथ देना पड़े",
+      "plain": "एक किस्त देरी से भी बची हुई पूरी राशि तुरंत मांगी जा सकती है।",
+      "why": "थोड़ी देरी बड़ी मांग बन सकती है और वसूली का दबाव बढ़ सकता है।",
+      "ask": "क्या पूरा पैसा मांगने से पहले {{days}} दिनों की छूट दे सकते हैं?"
+    }
+  },
+  "LOAN_NO_REPAYMENT_SCHEDULE": {
+    "en": {
+      "title": "No repayment schedule",
+      "plain": "The agreement does not show a clear EMI amount, due dates, or number of instalments.",
+      "why": "You cannot plan or verify payments, and small errors can grow unnoticed.",
+      "ask": "Could we attach a full repayment schedule with EMI, dates, and total cost?"
+    },
+    "ta": {
+      "title": "திருப்பிச் செலுத்தும் அட்டவணை இல்லை",
+      "plain": "மாத தவணை தொகை, நாள், எண்ணிக்கை ஆகியவை ஒப்பந்தத்தில் தெளிவாக இல்லை.",
+      "why": "திட்டமிட முடியாது. சிறு பிழைகள் கவனிக்கப்படாமல் பெரிதாகலாம்.",
+      "ask": "EMI, தேதிகள், மொத்த செலவு ஆகியவற்றுடன் முழு அட்டவணை இணைக்கலாமா?"
+    },
+    "hi": {
+      "title": "कोई चुकौती अनुसूची नहीं",
+      "plain": "समझौते में EMI राशि, देय तारीख और किस्तों की संख्या स्पष्ट नहीं है।",
+      "why": "योजना नहीं बन पाती और छोटी गलतियाँ बिना ध्यान दिए बढ़ सकती हैं।",
+      "ask": "क्या EMI, तारीखें और कुल लागत सहित पूरी अनुसूची जोड़ सकते हैं?"
+    }
+  },
+  "LOAN_NO_PREPAYMENT_RIGHT": {
+    "en": {
+      "title": "No right to prepay",
+      "plain": "The agreement does not say you can repay the loan early.",
+      "why": "You may be stuck paying interest even when you can clear the debt.",
+      "ask": "Could we add an explicit right to prepay in full or part with {{days}} days notice?"
+    },
+    "ta": {
+      "title": "முன்கூட்டியே அடைக்கும் உரிமை இல்லை",
+      "plain": "கடனை நீங்கள் முன்கூட்டியே அடைக்கலாம் என ஒப்பந்தத்தில் கூறப்படவில்லை.",
+      "why": "பணம் இருந்தாலும் வட்டி செலுத்தியே இருக்க வேண்டும்.",
+      "ask": "முழுமையாகவோ பகுதியாகவோ முன்கூட்டியே அடைக்கும் உரிமையை {{days}} நாட்கள் அறிவிப்புடன் சேர்க்கலாமா?"
+    },
+    "hi": {
+      "title": "प्रीपेमेंट का अधिकार नहीं",
+      "plain": "समझौते में नहीं लिखा गया कि आप ऋण जल्दी चुका सकते हैं।",
+      "why": "पैसा होने पर भी ब्याज देते रहना पड़ सकता है।",
+      "ask": "क्या {{days}} दिन सूचना देकर पूरा या आंशिक प्रीपेमेंट करने का अधिकार जोड़ सकते हैं?"
+    }
+  },
+  "LOAN_DATA_SHARING": {
+    "en": {
+      "title": "Loan data shared widely",
+      "plain": "Your loan and personal data may be shared with bureaus, agents, and other partners.",
+      "why": "Sensitive financial details can reach many hands without clear limits.",
+      "ask": "Could we list who receives the data and bar use beyond loan servicing?"
+    },
+    "ta": {
+      "title": "கடன் தரவு பரந்த பகிர்வு",
+      "plain": "கடன் தகவலும் தனிப்பட்ட தகவல்களும் கடன் தகவல் நிறுவனங்கள், முகவர்கள் மற்றும் பிறருடன் பகிரப்படலாம்.",
+      "why": "நிதி தகவல்கள் பலரிடம் செல்லலாம். அதற்கு தெளிவான எல்லை இல்லை.",
+      "ask": "தகவல் பெறுபவர்களை பட்டியலிட்டு, கடன் நிர்வாகத்திற்கு அப்பாற்பட்ட பயன்பாட்டை தடுக்கலாமா?"
+    },
+    "hi": {
+      "title": "ऋण डेटा व्यापक साझेदारी",
+      "plain": "ऋण की जानकारी और व्यक्तिगत डेटा क्रेडिट ब्यूरो, एजेंटों और अन्य साझेदारों को जा सकता है।",
+      "why": "संवेदनशील वित्तीय जानकारी कई हाथों में जा सकती है, उसकी स्पष्ट सीमा नहीं है।",
+      "ask": "क्या प्राप्तकर्ताओं की सूची दें और डेटा का उपयोग सिर्फ़ ऋण सेवा तक रखें?"
+    }
+  },
+  "LOAN_ARBITRATION": {
+    "en": {
+      "title": "Mandatory arbitration",
+      "plain": "Loan disputes must be resolved in private arbitration chosen by the lender.",
+      "why": "You may pay more to argue and lose access to a public forum.",
+      "ask": "Could we allow disputes to go to a neutral forum chosen by both sides?"
+    },
+    "ta": {
+      "title": "கட்டாய நடுவர்மன்றம்",
+      "plain": "கடன் சர்ச்சைகள் கடன் வழங்குநர் தேர்ந்தெடுத்த தனியார் நடுவர்மன்றத்திற்கே செல்ல வேண்டும்.",
+      "why": "வாதிக்க செலவு அதிகரிக்கலாம். பொது மன்றத்திற்கு செல்லும் வாய்ப்பு போகலாம்.",
+      "ask": "சர்ச்சைகளை இரு தரப்பும் ஏற்ற நடுநிலை மன்றத்திற்கு அனுப்பலாமா?"
+    },
+    "hi": {
+      "title": "अनिवार्य आर्बिट्रेशन",
+      "plain": "ऋण विवाद ऋणदाता द्वारा चुने गए निजी आर्बिट्रेशन में हल करने पड़ते हैं।",
+      "why": "बहस करने का खर्च बढ़ सकता है और सार्वजनिक मंच तक पहुँच नहीं रहती।",
+      "ask": "क्या विवाद दोनों पक्षों द्वारा चुने गए तटस्थ मंच में जा सकते हैं?"
+    }
+  },
+  "LOAN_NO_GRIEVANCE": {
+    "en": {
+      "title": "No complaint route",
+      "plain": "There is no named way to raise a complaint about billing or service.",
+      "why": "Errors can persist for months with nobody accountable to fix them.",
+      "ask": "Could we add a complaint contact and a written reply within {{days}} days?"
+    },
+    "ta": {
+      "title": "புகார் வழி இல்லை",
+      "plain": "பில் அல்லது சேவை குறித்து புகார் கூற யாரிடம் செல்வது என கூறப்படவில்லை.",
+      "why": "பிழைகள் மாதங்களாக நீடிக்கலாம். பொறுப்பாளர் யாரும் இல்லை.",
+      "ask": "புகார் தொடர்பாளரையும் {{days}} நாட்களுக்குள் எழுத்து பதில் தரும் வகையையும் சேர்க்கலாமா?"
+    },
+    "hi": {
+      "title": "कोई शिकायत रास्ता नहीं",
+      "plain": "बिलिंग या सेवा की शिकायत किससे करें, यह नहीं बताया गया है।",
+      "why": "गलतियाँ महीनों तक बनी रह सकती हैं और उन्हें ठीक करने वाला कोई नहीं है।",
+      "ask": "क्या शिकायत संपर्क और {{days}} दिनों में लिखित जवाब जोड़ सकते हैं?"
+    }
+  },
+  "COMMON_NO_GOVERNING_LAW": {
+    "en": {
+      "title": "No governing law",
+      "plain": "The document does not say which state's law applies or where disputes are heard.",
+      "why": "A disagreement can start with an argument over where and how it is heard.",
+      "ask": "Could we name the governing law and the city where disputes will be heard?"
+    },
+    "ta": {
+      "title": "ஆளும் சட்டம் குறிப்பிடப்படவில்லை",
+      "plain": "எந்த மாநில சட்டம் பொருந்தும் என்பதும், சர்ச்சை எங்கு விசாரிக்கப்படும் என்பதும் கூறப்படவில்லை.",
+      "why": "கருத்து வேறுபாடு எங்கு, எப்படி நடைபெறும் என்பதிலிருந்தே தொடங்கலாம்.",
+      "ask": "ஆளும் சட்டத்தையும் சர்ச்சைவிசாரணை நகரையும் குறிப்பிடலாமா?"
+    },
+    "hi": {
+      "title": "कोई लागू कानून नहीं",
+      "plain": "दस्तावेज़ में नहीं बताया गया कि किस राज्य का कानून लागू होगा और विवाद कहाँ सुने जाएँगे।",
+      "why": "विवाद की शुरुआत ही इस बहस से हो सकती है कि सुनवाई कहाँ और कैसे होगी।",
+      "ask": "क्या लागू कानून और सुनवाई का शहर तय करके लिख सकते हैं?"
+    }
+  },
+  "COMMON_ENTIRE_AGREEMENT": {
+    "en": {
+      "title": "Only what is written counts",
+      "plain": "The contract says only this document matters, not emails or verbal promises.",
+      "why": "Promises made during talks may be impossible to enforce later.",
+      "ask": "Could we attach the offer email and side promises as part of this agreement?"
+    },
+    "ta": {
+      "title": "எழுத்தில் உள்ளதே பொருள்",
+      "plain": "இந்த ஆவணம் மட்டுமே நடைமுறையில் இருக்கும் என ஒப்பந்தம் கூறுகிறது. மின்னஞ்சல் அல்லது வாய் வாக்கங்கள் கணக்கில் வராது.",
+      "why": "பேச்சுவார்த்தையின்போது செய்த வாக்கங்களை பிறகு நிறைவேற்ற முடியாமல் போகலாம்.",
+      "ask": "ஆஃபர் மின்னஞ்சலையும் துணை வாக்கங்களையும் ஒப்பந்தத்தில் இணைக்கலாமா?"
+    },
+    "hi": {
+      "title": "सिर्फ़ लिखा हुआ ही मान्य",
+      "plain": "समझौते में लिखा है कि सिर्फ़ यही दस्तावेज़ मायने रखता है, ईमेल या मौखिक वादे नहीं।",
+      "why": "बातचीत के दौरान किए गए वादे बाद में पूरा करवाना मुश्किल हो सकता है।",
+      "ask": "क्या ऑफ़र ईमेल और अन्य वादों को इसी समझौते से जोड़ सकते हैं?"
+    }
+  },
+  "COMMON_AMBIGUOUS_TERMS": {
+    "en": {
+      "title": "Vague key terms",
+      "plain": "Important words like reasonable, promptly, and material are not defined.",
+      "why": "Each side can read the same clause differently when a problem arises.",
+      "ask": "Could we define the key terms with numbers or clear examples before signing?"
+    },
+    "ta": {
+      "title": "தெளிவற்ற முக்கிய சொற்கள்",
+      "plain": "நியாயமான, உடனடியாக, குறிப்பிடத்தக்க போன்ற முக்கிய சொற்களுக்கு வரையறை இல்லை.",
+      "why": "பிரச்சினை வரும்போது ஒரே விதியை இரு தரப்பும் வேறு விதமாக புரிந்துகொள்ளலாம்.",
+      "ask": "முக்கிய சொற்களுக்கு எண்களோ தெளிவான எடுத்துக்காட்டுகளோ கொண்டு வரையறை தரலாமா?"
+    },
+    "hi": {
+      "title": "अस्पष्ट मुख्य शब्द",
+      "plain": "उचित, तुरंत, महत्वपूर्ण जैसे मुख्य शब्दों की कोई परिभाषा नहीं दी गई है।",
+      "why": "समस्या आने पर एक ही शर्त को दोनों पक्ष अलग-अलग समझ सकते हैं।",
+      "ask": "क्या मुख्य शब्दों की परिभाषा आँकड़ों या स्पष्ट उदाहरणों से तय कर सकते हैं?"
+    }
+  },
+  "COMMON_NO_AMENDMENT_WRITING": {
+    "en": {
+      "title": "Changes not in writing",
+      "plain": "The document can be changed by a verbal agreement or a casual message.",
+      "why": "Unclear changes can be disputed later and bind you to something you did not expect.",
+      "ask": "Could we require signed written amendments for any change to this agreement?"
+    },
+    "ta": {
+      "title": "மாற்றங்கள் எழுத்தில் இல்லை",
+      "plain": "வாய் ஒப்புதல் அல்லது சாதாரண செய்தி மூலமும் ஆவணத்தை மாற்றலாம் என உள்ளது.",
+      "why": "தெளிவில்லாத மாற்றங்கள் பிறகு சர்ச்சையாகி, எதிர்பாராத பொறுப்பை தரலாம்.",
+      "ask": "ஒப்பந்தத்தில் எந்த மாற்றத்திற்கும் கையொப்பமிட்ட எழுத்து அவசியம் என கூறலாமா?"
+    },
+    "hi": {
+      "title": "बदलाव लिखित में नहीं",
+      "plain": "मौखिक सहमति या सामान्य संदेश से भी दस्तावेज़ बदला जा सकता है।",
+      "why": "अस्पष्ट बदलाव बाद में विवाद बन सकते हैं और अप्रत्याशित ज़िम्मेदारी दे सकते हैं।",
+      "ask": "क्या हर बदलाव के लिए हस्ताक्षरित लिखित संशोधन ज़रूरी कर सकते हैं?"
+    }
+  }
+}

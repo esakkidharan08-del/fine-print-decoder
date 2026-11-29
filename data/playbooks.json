@@ -1,0 +1,802 @@
+[
+  {
+    "id": "deposit-black-hole",
+    "slug": "deposit-black-hole",
+    "docTypes": ["rental"],
+    "severity": "critical",
+    "relatedRules": ["RENTAL_DEPOSIT_HIGH", "RENTAL_DEPOSIT_NO_REFUND_TIMELINE", "RENTAL_DEPOSIT_UNEXPLAINED_DEDUCTIONS"],
+    "example": "The security deposit shall be refunded at the sole discretion of the Landlord after inspection.",
+    "copy": {
+      "en": {
+        "title": "Deposit black hole",
+        "subtitle": "Your money leaves and the rules for getting it back do not.",
+        "how": "A large deposit is paired with no return date and open-ended deductions. At exit, the landlord controls both the timeline and the bill.",
+        "spot": "Words like sole discretion, as may be decided, and no fixed timeline for refund.",
+        "counter": "Can we set a refund date, limit deductions to billed work, and share photos before move-in?"
+      },
+      "ta": {
+        "title": "வைப்பு கருப்பு துளை",
+        "subtitle": "பணம் போகிறது, திரும்பும் விதிகள் தெரியவில்லை.",
+        "how": "அதிக வைப்புத் தொகையுடன் திரும்பும் தேதியும் இல்லை, கழிவுகளுக்கு வரம்பும் இல்லை. வெளியேறும் போது காலமும் தொகையும் உரிமையாளரிடம்.",
+        "spot": "சொந்த விருப்பம், முடிவு செய்யப்படும் விதம், திரும்புவதற்கு உறுதி காலம் இல்லை போன்ற சொற்கள்.",
+        "counter": "திரும்பும் தேதி நிர்ணயித்து, பில் உள்ள செலவுகளுக்கு மட்டும் கழிவு வரையறுத்து, நுழைவதற்கு முன் புகைப்படங்கள் பகிரலாமா?"
+      },
+      "hi": {
+        "title": "जमा राशि का काला छेद",
+        "subtitle": "पैसा चला गया, वापसी के नियम नहीं दिखते।",
+        "how": "ज़्यादा जमा राशि के साथ न तो वापसी की तारीख है और न कटौती की सीमा। छोड़ते समय समय और बिल दोनों मकान मालिक के हाथ में होते हैं।",
+        "spot": "अपनी मर्ज़ी, जैसा तय किया जाए, वापसी की कोई तय अवधि नहीं, ऐसे शब्द देखें।",
+        "counter": "क्या वापसी की तारीख तय करें, कटौती सिर्फ़ बिल वाले काम तक रखें और आने से पहले फ़ोटो साझा करें?"
+      }
+    },
+    "reviewStatus": "native review pending"
+  },
+  {
+    "id": "silent-auto-renewal",
+    "slug": "silent-auto-renewal",
+    "docTypes": ["terms"],
+    "severity": "critical",
+    "relatedRules": ["TERMS_AUTO_RENEW", "TERMS_TRIAL_TO_PAID"],
+    "example": "The subscription shall automatically renew unless cancelled seven days before expiry.",
+    "copy": {
+      "en": {
+        "title": "Silent auto renewal",
+        "subtitle": "One forgotten date becomes another paid cycle.",
+        "how": "The trial or term rolls into a paid renewal without a reminder. Cancelling a day late means paying again.",
+        "spot": "Automatically renew, unless cancelled, or trial converts to paid without a fresh confirmation.",
+        "counter": "Could you send a reminder before renewal and ask for a fresh confirmation to charge me?"
+      },
+      "ta": {
+        "title": "மௌனமான தானியங்கி புதுப்பிப்பு",
+        "subtitle": "ஒரு தேதி மறந்தால் மற்றொரு கட்டணம்.",
+        "how": "சோதனை அல்லது காலம் நினைவூட்டல் இல்லாமல் பண சந்தாவாக மாறும். ஒரு நாள் தாமதமாக ரத்து செய்தாலும் மீண்டும் செலுத்த வேண்டும்.",
+        "spot": "தானாக புதுப்பிக்கும், ரத்து செய்யாவிட்டால், சோதனை பணமாக மாறும் போன்ற வாக்கியங்கள்.",
+        "counter": "புதுப்பிப்புக்கு முன் நினைவூட்டல் அனுப்பி, பணம் வசூலிக்க மீண்டும் ஒப்புதல் கேட்கலாமா?"
+      },
+      "hi": {
+        "title": "चुपचाप ऑटो-रिन्यू",
+        "subtitle": "एक तारीख भूलने पर दूसरा बिल।",
+        "how": "ट्रायल या अवधि बिना रिमाइंडर के पैसे वाली सदस्यता बन जाती है। एक दिन देरी से कैंसल करने पर दोबारा भुगतान हो जाता है।",
+        "spot": "स्वतः रिन्यू, कैंसल न करने पर, या बिना नई पुष्टि के ट्रायल पैसे में बदलना।",
+        "counter": "क्या रिन्यू से पहले रिमाइंडर भेजें और चार्ज करने से पहले दोबारा पुष्टि लें?"
+      }
+    },
+    "reviewStatus": "native review pending"
+  },
+  {
+    "id": "bond-handcuffs",
+    "slug": "bond-handcuffs",
+    "docTypes": ["employment"],
+    "severity": "critical",
+    "relatedRules": ["EMP_BOND_HARSH", "EMP_NONSOLICIT_BROAD"],
+    "example": "The Employee shall pay Rs 2,00,000 if employment ends within 24 months.",
+    "copy": {
+      "en": {
+        "title": "Bond handcuffs",
+        "subtitle": "A big exit fee makes a normal job change expensive.",
+        "how": "A bond is combined with a wide non-solicit. Leaving for a better role can trigger a cash claim and limit who you can approach.",
+        "spot": "Bond, liquidated damages, trained at company cost, and any colleague or client.",
+        "counter": "Could we reduce the bond, waive it if the role ends, and narrow the non-solicit?"
+      },
+      "ta": {
+        "title": "பிணை விலங்கு",
+        "subtitle": "அதிக வெளியேறும் கட்டணம் சாதாரண வேலை மாற்றத்தை விலை உயர்த்தும்.",
+        "how": "பிணையும் பரந்த தொடர்பு தடையும் இணைந்துள்ளன. நல்ல வாய்ப்பிற்காக செல்லும் போது பண கோரிக்கையும் தொடர்பு வரம்பும் வரலாம்.",
+        "spot": "பிணை, நிர்ணயித்த இழப்பீடு, நிறுவன செலவில் பயிற்சி, எந்த சக ஊழியர் அல்லது வாடிக்கையாளர்.",
+        "counter": "பிணையை குறைத்து, பதவி முடிந்தால் தள்ளுபடி செய்து, தொடர்பு தடையை குறுகியமாக்கலாமா?"
+      },
+      "hi": {
+        "title": "बॉंड की बेड़ियाँ",
+        "subtitle": "ज़्यादा एग्ज़िट फ़ी से सामान्य जॉब बदलना महँगा हो जाता है।",
+        "how": "बॉंड और व्यापक नॉन-सॉलिसिट साथ आते हैं. बेहतर भूमिका के लिए जाने पर पैसा मांगा जा सकता है और संपर्क सीमित हो सकता है।",
+        "spot": "बॉंड, निर्धारित हर्जाना, कंपनी के खर्चे पर प्रशिक्षण, कोई भी सहकर्मी या ग्राहक।",
+        "counter": "क्या बॉंड कम करें, भूमिका खत्म होने पर माफ़ करें और नॉन-सॉलिसिट को सीमित करें?"
+      }
+    },
+    "reviewStatus": "native review pending"
+  },
+  {
+    "id": "unpaid-notice-squeeze",
+    "slug": "unpaid-notice-squeeze",
+    "docTypes": ["employment"],
+    "severity": "high",
+    "relatedRules": ["EMP_NOTICE_UNPAID_SERVE", "EMP_NOTICE_LONG"],
+    "example": "Resignation without two months notice shall be treated as abandonment of service.",
+    "copy": {
+      "en": {
+        "title": "Unpaid notice squeeze",
+        "subtitle": "Notice rules apply even when salary is late.",
+        "how": "You must follow a long notice process while pay is overdue. One missed step is then used to hold pending dues.",
+        "spot": "Abandonment, notice in writing, serve notice, and salary payable after completion.",
+        "counter": "Could we accept email notice, shorten the period, and confirm pending salary on exit?"
+      },
+      "ta": {
+        "title": "சம்பளம் நிலுவையில் நோட்டிஸ் அழுத்தம்",
+        "subtitle": "சம்பளம் தாமதமாக இருந்தாலும் நோட்டிஸ் விதி உள்ளது.",
+        "how": "பணம் நிலுவையில் இருக்கும் போதும் நீண்ட நோட்டிஸ் வழிமுறையை பின்பற்ற வேண்டும். ஒரு படி தவறினால் நிலுவை பணம் தடுக்கப்படலாம்.",
+        "spot": "விட்டுச் சென்றதாக கருத்தல், எழுத்து நோட்டிஸ், முழுமைக்குப் பிறகு சம்பளம் எனும் வாக்கியங்கள்.",
+        "counter": "மின்னஞ்சல் நோட்டிஸ் ஏற்று, காலத்தை குறைத்து, வெளியேறும் போது நிலுவை தீர்க்க உறுதி தரலாமா?"
+      },
+      "hi": {
+        "title": "बकाया वेतन पर नोटिस का दबाव",
+        "subtitle": "वेतन देरी से हो तब भी नोटिस चाहिए।",
+        "how": "पैसा बकाया होने के बावजूद लंबी नोटिस प्रक्रिया निभानी पड़ती है। एक कदम चूकने पर बकाया रोकने के लिए इस्तेमाल होता है।",
+        "spot": "छोड़ दिया मानना, लिखित नोटिस, काम पूरा होने के बाद वेतन, ऐसे वाक्यांश।",
+        "counter": "क्या ईमेल नोटिस स्वीकार करें, अवधि छोटी करें और जाते समय बकाया वेतन का हिसाब दें?"
+      }
+    },
+    "reviewStatus": "native review pending"
+  },
+  {
+    "id": "one-way-eviction",
+    "slug": "one-way-eviction",
+    "docTypes": ["rental", "terms"],
+    "severity": "critical",
+    "relatedRules": ["RENTAL_NOTICE_ASYMMETRY", "RENTAL_EVICTION_SOLE_DISCRETION", "TERMS_TERMINATION_NO_NOTICE"],
+    "example": "The Landlord may terminate this lease at any time at its sole discretion.",
+    "copy": {
+      "en": {
+        "title": "One-way eviction",
+        "subtitle": "They can exit fast, you cannot.",
+        "how": "The landlord ends the lease at will with a short notice while your exit has a longer notice or none at all.",
+        "spot": "Sole discretion, at any time, tenant shall give three months, without cause.",
+        "counter": "Could we use the same notice period for both sides and list valid reasons to end the lease?"
+      },
+      "ta": {
+        "title": "ஒருதலையான வெளியேற்றம்",
+        "subtitle": "அவர்கள் விரைவாக வெளியேறலாம், உங்களுக்கு முடியாது.",
+        "how": "உரிமையாளர் குறுகிய அறிவிப்பில் ஒப்பந்தத்தை முடிக்கலாம். உங்கள் வெளியேற்றத்திற்கு நீண்ட அறிவிப்பு அல்லது எதுவும் இல்லை.",
+        "spot": "சொந்த விருப்பம், எந்நேரமும், குடியிருப்பாளர் மூன்று மாதம் தரவேண்டும், காரணம் இல்லாமல்.",
+        "counter": "இரு தரப்பிற்கும் ஒரே அறிவிப்பு காலம் வைத்து, ஒப்பந்தம் முடிக்கும் காரணங்களை பட்டியலிடலாமா?"
+      },
+      "hi": {
+        "title": "एकतरफ़ा बेदख़ली",
+        "subtitle": "वे जल्दी निकल सकते हैं, आप नहीं।",
+        "how": "मकान मालिक थोड़े नोटिस पर समाप्त कर सकता है, जबकि आपके जाने के लिए लंबा नोटिस या कोई रास्ता ही नहीं है।",
+        "spot": "अपनी मर्ज़ी, किसी भी समय, किरायेदार तीन महीने देगा, बिना कारण।",
+        "counter": "क्या दोनों पक्षों के लिए समान नोटिस रखें और समाप्ति के वाज़बी कारण लिखें?"
+      }
+    },
+    "reviewStatus": "native review pending"
+  },
+  {
+    "id": "variable-pay-mirage",
+    "slug": "variable-pay-mirage",
+    "docTypes": ["employment"],
+    "severity": "high",
+    "relatedRules": ["EMP_VARIABLE_PAY_DISCRETION", "EMP_NO_WRITTEN_SALARY"],
+    "example": "Variable pay up to 30 percent shall be payable at the sole discretion of management.",
+    "copy": {
+      "en": {
+        "title": "Variable pay mirage",
+        "subtitle": "A big number on paper, no written rule to earn it.",
+        "how": "The offer shows a variable component but no targets or payout dates. Since management decides, the promised amount may never arrive.",
+        "spot": "Up to, performance based, at sole discretion, subject to company policy, and no salary break-up.",
+        "counter": "Could we attach a signed salary sheet with targets and payout dates for the variable part?"
+      },
+      "ta": {
+        "title": "மாறும் ஊதிய மாயை",
+        "subtitle": "காகிதத்தில் பெரியத் தொகை, சம்பாதிக்கும் விதி எழுத்தில் இல்லை.",
+        "how": "ஆஃபரில் மாறும் ஊதியம் உள்ளது, ஆனால் இலக்குகளோ செலுத்தும் தேதிகளோ இல்லை. முடிவு மேலாண்மையிடம் இருப்பதால் பணம் வராமல் போகலாம்.",
+        "spot": "அதிகபட்சம், செயல்திறன் அடிப்படையில், சொந்த விருப்பம், கொள்கைக்கு உட்பட்டு, ஊதிய விவரம் இல்லை.",
+        "counter": "மாறும் ஊதியத்திற்கான இலக்குகளும் தேதிகளும் உள்ள கையொப்ப ஊதியப் பட்டியல் இணைக்கலாமா?"
+      },
+      "hi": {
+        "title": "वेरिएबल पे का भ्रम",
+        "subtitle": "कागज़ पर बड़ा अंक, कमाने का कोई लिखित नियम नहीं।",
+        "how": "ऑफ़र में वेरिएबल हिस्सा तो है, पर लक्ष्य या भुगतान तारीख नहीं। फ़ैसला मैनेजमेंट के हाथ में होने से पैसा कभी नहीं आ सकता है।",
+        "spot": "अधिकतम, प्रदर्शन के आधार पर, अपनी मर्ज़ी, कंपनी नीति के अधीन, और वेतन का कोई ब्रेकअप नहीं।",
+        "counter": "क्या वेरिएबल हिस्से के लक्ष्य और तारीखें दिखाती हस्ताक्षरित वेतन सूची जोड़ सकते हैं?"
+      }
+    },
+    "reviewStatus": "native review pending"
+  },
+  {
+    "id": "rent-escalation-ramp",
+    "slug": "rent-escalation-ramp",
+    "docTypes": ["rental"],
+    "severity": "high",
+    "relatedRules": ["RENTAL_ESCALATION_HIGH"],
+    "example": "Rent may be increased by 15 percent per annum at the landlord's discretion.",
+    "copy": {
+      "en": {
+        "title": "Rent escalation ramp",
+        "subtitle": "A small start price that climbs too fast.",
+        "how": "The rent rises by a steep rate or whenever the landlord decides. Your budget grows each year with little warning.",
+        "spot": "Increase per annum, revise from time to time, as may be decided, or a percentage with no cap.",
+        "counter": "Could we cap the yearly rise and give written notice before it takes effect?"
+      },
+      "ta": {
+        "title": "வாடகை ஏறும் படி",
+        "subtitle": "குறைந்த தொடக்க விலை, விரைவான உயர்வு.",
+        "how": "வாடகை அதிக சதவீதத்தில் அல்லது உரிமையாளர் விருப்பப்படி உயரும். எச்சரிக்கை இல்லாமல் ஒவ்வொரு ஆண்டும் செலவு கூடும்.",
+        "spot": "ஆண்டுக்கு உயர்வு, இடையிடையே மாற்றம், முடிவு செய்யப்படும் விதம், வரம்பில்லாத சதவீதம்.",
+        "counter": "ஆண்டு உயர்விற்கு வரம்பு நிர்ணயித்து, அமலுக்கு முன் எழுத்து அறிவிப்பு தரலாமா?"
+      },
+      "hi": {
+        "title": "किराया चढ़ने की सीढ़ी",
+        "subtitle": "कम शुरुआती किराया, तेज़ वृद्धि।",
+        "how": "किराया ज़्यादा दर से या मकान मालिक की मर्ज़ी से बढ़ता है। बिना चेतावनी हर साल बजट बढ़ता जाता है।",
+        "spot": "वार्षिक वृद्धि, समय-समय पर संशोधन, जैसा तय किया जाए, या बिना सीमा का प्रतिशत।",
+        "counter": "क्या सालाना वृद्धि की सीमा तय करें और लागू होने से पहले लिखित सूचना दें?"
+      }
+    },
+    "reviewStatus": "native review pending"
+  },
+  {
+    "id": "exit-fee-maze",
+    "slug": "exit-fee-maze",
+    "docTypes": ["rental"],
+    "severity": "critical",
+    "relatedRules": ["RENTAL_LOCKIN_PENALTY", "RENTAL_NO_TERMINATION_CLAUSE"],
+    "example": "The tenant shall pay six months rent as penalty for early termination.",
+    "copy": {
+      "en": {
+        "title": "Exit fee maze",
+        "subtitle": "No way out, and a fee if you find one.",
+        "how": "The lease fixes you for the full term with a large early exit penalty and no stated process to hand back the flat.",
+        "spot": "Lock-in period, penalty equivalent to months of rent, no provision for early termination.",
+        "counter": "Could we add an exit process and cap the early exit cost at a reasonable amount?"
+      },
+      "ta": {
+        "title": "வெளியேறும் கட்டண சிக்கல்",
+        "subtitle": "வழி இல்லை, வழி கண்டால் கட்டணம் உள்ளது.",
+        "how": "ஒப்பந்தம் முழு காலத்திற்கும் கட்டுகிறது. முன்கூட்டிய வெளியேற பெரும் தண்டம் உள்ளது. வீட்டை ஒப்படைக்கும் வழியும் கூறப்படவில்லை.",
+        "spot": "நிலை காலம், பல மாத வாடகைக்கு சமமான தண்டம், முன்கூட்டிய முடிப்பு விதி இல்லை.",
+        "counter": "வெளியேறும் வழிமுறை சேர்த்து, தண்டத்திற்கு நியாயமான வரம்பு நிர்ணயிக்கலாமா?"
+      },
+      "hi": {
+        "title": "एग्ज़िट फ़ी का जाल",
+        "subtitle": "कोई रास्ता नहीं, ढूंढें तो शुल्क।",
+        "how": "समझौता पूरी अवधि के लिए बाँधता है, जल्दी जाने पर भारी जुर्माना है और घर सौंपने की प्रक्रिया भी नहीं बताई गई है।",
+        "spot": "लॉक-इन अवधि, कई महीने के किराये के बराबर जुर्माना, समय से पहले समाप्ति का कोई प्रावधान नहीं।",
+        "counter": "क्या बाहर जाने की प्रक्रिया जोड़ें और जुर्माने की उचित सीमा तय करें?"
+      }
+    },
+    "reviewStatus": "native review pending"
+  },
+  {
+    "id": "entry-without-knock",
+    "slug": "entry-without-knock",
+    "docTypes": ["rental"],
+    "severity": "high",
+    "relatedRules": ["RENTAL_ENTRY_NO_NOTICE"],
+    "example": "The Landlord shall be entitled to enter the premises at any time without prior notice.",
+    "copy": {
+      "en": {
+        "title": "Entry without knock",
+        "subtitle": "Your home stops feeling like your own.",
+        "how": "The landlord can walk in whenever they want. There is no agreed notice, so you cannot plan around a visit.",
+        "spot": "At any time, without prior notice, right of entry, for inspection or any purpose.",
+        "counter": "Could we agree on written notice before visits, except for a real emergency?"
+      },
+      "ta": {
+        "title": "அறிவிப்பின்றி வருகை",
+        "subtitle": "வீடு உங்கள் சொந்ததாக இல்லாததுபோல உணரும்.",
+        "how": "உரிமையாளர் எப்போது வேண்டும் என்றாலும் உள்ளே வரலாம். ஒப்புக்கொண்ட அறிவிப்பு இல்லாததால் வருகைக்கு தயாராக இருக்க முடியாது.",
+        "spot": "எந்நேரமும், முன் அறிவிப்பு இல்லாமல், நுழைவு உரிமை, பரிசோதனை அல்லது எந்த நோக்கத்திற்கும்.",
+        "counter": "அவசரம் தவிர, வருகைக்கு முன் எழுத்து அறிவிப்பு தர ஒப்புக்கொள்ளலாமா?"
+      },
+      "hi": {
+        "title": "बिना ठोककर प्रवेश",
+        "subtitle": "घर आपका अपना लगना बंद हो जाता है।",
+        "how": "मकान मालिक जब चाहे तब आ सकता है। कोई तय सूचना नहीं होने से आप यात्रा के लिए तैयार नहीं हो पाते।",
+        "spot": "किसी भी समय, बिना पूर्व सूचना, प्रवेश का अधिकार, निरीक्षण या किसी उद्देश्य से।",
+        "counter": "क्या असली आपदा को छोड़कर आने से पहले लिखित सूचना दे सकते हैं?"
+      }
+    },
+    "reviewStatus": "native review pending"
+  },
+  {
+    "id": "paint-and-patch-bill",
+    "slug": "paint-and-patch-bill",
+    "docTypes": ["rental"],
+    "severity": "high",
+    "relatedRules": ["RENTAL_PAINTING_FEE", "RENTAL_MAINTENANCE_TENANT"],
+    "example": "The tenant shall bear repainting charges and all maintenance costs at the time of vacation.",
+    "copy": {
+      "en": {
+        "title": "Paint and patch bill",
+        "subtitle": "A fixed fee plus every repair, whether needed or not.",
+        "how": "You pay a set painting charge at exit and also cover repairs, even for faults you did not cause. The bill may not match the work.",
+        "spot": "Repainting charges, maintenance at tenant cost, wear and tear, as levied by the landlord.",
+        "counter": "Could we charge only for documented work and split structural repairs with the owner?"
+      },
+      "ta": {
+        "title": "வர்ணம் மற்றும் பழுது பில்",
+        "subtitle": "நிர்ணயித்த கட்டணம், தேவையில்லாத பழுதும் உங்களுக்கே.",
+        "how": "வெளியேறும் போது நிர்ணயித்த வர்ண கட்டணம் செலுத்துவதுடன், உங்கள் தவறில்லாத பழுதுகளையும் செலுத்த வேண்டும். பில் வேலைக்கு சமமாக இருக்காது.",
+        "spot": "வர்ணம் கட்டணம், பழுது செலவு குடியிருப்பாளருக்கு, தேய்மானம், உரிமையாளர் விதிக்கும் தொகை.",
+        "counter": "ஆவணப்படுத்தப்பட்ட வேலைக்கு மட்டும் கட்டணம் வசூலித்து, கட்டமைப்பு பழுதை உரிமையாளருடன் பகிரலாமா?"
+      },
+      "hi": {
+        "title": "पेंट और पैच का बिल",
+        "subtitle": "तय शुल्क भी, हर मरम्मत भी, चाहे ज़रूरत हो या नहीं।",
+        "how": "छोड़ते समय पेंटिंग का तय पैसा देना पड़ता है और बिना गलती की मरम्मत भी आपके सिर होती है। बिल असली काम से मेल नहीं खाता।",
+        "spot": "पेंटिंग शुल्क, मरम्मत का खर्च किरायेदार पर, टूट-फूट, मकान मालिक द्वारा निर्धारित राशि।",
+        "counter": "क्या सिर्फ़ दस्तावेज़ी काम का पैसा लें और ढाँचे की मरम्मत मकान मालिक के साथ बाँटें?"
+      }
+    },
+    "reviewStatus": "native review pending"
+  },
+  {
+    "id": "unilateral-change-switch",
+    "slug": "unilateral-change-switch",
+    "docTypes": ["employment", "terms", "loan"],
+    "severity": "high",
+    "relatedRules": ["EMP_UNILATERAL_POLICY", "TERMS_UNILATERAL_TERMS", "TERMS_UNILATERAL_PRICE", "COMMON_NO_AMENDMENT_WRITING"],
+    "example": "The Company may modify the terms and policies from time to time at its discretion.",
+    "copy": {
+      "en": {
+        "title": "Unilateral change switch",
+        "subtitle": "They keep the right to rewrite the deal later.",
+        "how": "One clause lets the other side change policies, prices, or terms on their own. Even verbal changes may count, so your agreed deal can move.",
+        "spot": "From time to time, at its discretion, continued use means acceptance, may be amended verbally.",
+        "counter": "Could we require signed written changes plus notice before any new term applies to me?"
+      },
+      "ta": {
+        "title": "ஒருதலையான மாற்று சுவிச்",
+        "subtitle": "ஒப்பந்தத்தை பிறகு மாற்றும் உரிமையை அவர்கள் வைத்திருக்கிறார்கள்.",
+        "how": "கொள்கை, விலை, விதிமுறைகளை தாமாக மாற்றும் ஒரு விதி உள்ளது. வாய் மாற்றங்களும் ஏற்கப்படலாம். ஒப்புக்கொண்டது மாறிவிடலாம்.",
+        "spot": "இடையிடையே, சொந்த விருப்பம், தொடர்ந்த பயன்பாடு ஏற்றுக்கொள்ளல், வாய்வழி மாற்றம் செல்லும்.",
+        "counter": "எந்த மாற்றத்திற்கும் கையொப்பமிட்ட எழுத்து வேண்டும் எனவும், அமலுக்கு முன் அறிவிப்பு தரவும் கூறலாமா?"
+      },
+      "hi": {
+        "title": "एकतरफ़ा बदलाव",
+        "subtitle": "सौदे को बाद में बदलने का अधिकार उनके पास है।",
+        "how": "एक शर्त से नीतियाँ, कीमतें या शर्तें अकेले बदली जा सकती हैं। मौखिक बदलाव भी मान्य हो सकते हैं, इसलिए तय सौदा बदल सकता है।",
+        "spot": "समय-समय पर, अपने विवेक से, इस्तेमाल जारी रखना स्वीकृति, मौखिक संशोधन मान्य।",
+        "counter": "क्या हर बदलाव हस्ताक्षरित लिखित में हो और लागू होने से पहले सूचना मिले?"
+      }
+    },
+    "reviewStatus": "native review pending"
+  },
+  {
+    "id": "data-broker-deal",
+    "slug": "data-broker-deal",
+    "docTypes": ["terms", "loan"],
+    "severity": "high",
+    "relatedRules": ["TERMS_DATA_SHARING", "LOAN_DATA_SHARING"],
+    "example": "We may share your personal information with affiliates and marketing partners.",
+    "copy": {
+      "en": {
+        "title": "Data broker deal",
+        "subtitle": "Your details become someone else's list.",
+        "how": "Personal or loan data can go to partners and advertisers for their own use. Once shared, you have little say over it.",
+        "spot": "Share with affiliates, marketing partners, for their own purposes, as permitted by law.",
+        "counter": "Could we name every recipient and give me an opt-out before any sharing?"
+      },
+      "ta": {
+        "title": "தரவு தரகர் ஒப்பந்தம்",
+        "subtitle": "உங்கள் விவரங்கள் வேறொருவரின் பட்டியலாகின.",
+        "how": "தனிப்பட்ட அல்லது கடன் தகவல்கள் கூட்டாளர்கள் மற்றும் விளம்பரதாரர்களுக்கு அவர்கள் பயன்பாட்டிற்கு செல்லலாம். பகிர்ந்த பிறகு உங்கள் கட்டுப்பாடு குறைவு.",
+        "spot": "தொடர்புடைய நிறுவனங்களுடன் பகிர்வு, சந்தைப்படுத்தல் கூட்டாளர்கள், அவர்கள் நோக்கங்களுக்காக.",
+        "counter": "பகிர்வு பெறுபவர்கள் அனைவரையும் பட்டியலிட்டு, அதற்கு முன் நிராகரிக்கும் விருப்பம் தரலாமா?"
+      },
+      "hi": {
+        "title": "डेटा ब्रोकर का सौदा",
+        "subtitle": "आपकी जानकारी किसी और की सूची बन जाती है।",
+        "how": "व्यक्तिगत या ऋण डेटा साझेदारों और विज्ञापनदाताओं को उनके उपयोग के लिए जा सकता है। बाँटने के बाद आपका नियंत्रण कम हो जाता है।",
+        "spot": "सहायक कंपनियों के साथ साझा करना, मार्केटिंग साझेदार, उनके अपने उद्देश्यों के लिए।",
+        "counter": "क्या सभी प्राप्तकर्ताओं के नाम बताएँ और साझा करने से पहले मुझे ऑप्ट-आउट दें?"
+      }
+    },
+    "reviewStatus": "native review pending"
+  },
+  {
+    "id": "arbitration-shield",
+    "slug": "arbitration-shield",
+    "docTypes": ["terms", "loan", "rental"],
+    "severity": "high",
+    "relatedRules": ["TERMS_ARBITRATION", "TERMS_CLASS_WAIVER", "LOAN_ARBITRATION", "COMMON_NO_GOVERNING_LAW"],
+    "example": "All disputes shall be resolved by binding arbitration chosen by the Company.",
+    "copy": {
+      "en": {
+        "title": "Arbitration shield",
+        "subtitle": "The exit from a dispute is narrowed before it starts.",
+        "how": "Disputes go to private arbitration chosen by the other side, and you also give up joining others. Costs can rise and a public forum may be lost.",
+        "spot": "Binding arbitration, sole arbitrator, waive class action, no governing law named.",
+        "counter": "Could we keep a consumer forum option and choose a neutral forum together?"
+      },
+      "ta": {
+        "title": "நடுவர்மன்ற கேடயம்",
+        "subtitle": "சர்ச்சை தொடங்குவதற்கு முன்பே வழி குறுக்கப்படுகிறது.",
+        "how": "சர்ச்சை மற்ற தரப்பு தேர்ந்தெடுத்த தனியார் நடுவர்மன்றத்திற்கு செல்கிறது. மற்றவர்களுடன் இணையும் உரிமையும் போகிறது. செலவு அதிகரிக்கலாம்.",
+        "spot": "கட்டுப்படுத்தும் நடுவர்மன்றம், ஒரே நடுவர், குழு உரிமை தியாகம், ஆளும் சட்டம் குறிப்பில்லை.",
+        "counter": "நுகர்வோர் மன்ற விருப்பம் தக்க வைத்து, நடுநிலை மன்றத்தை இருவரும் சேர்ந்து தேர்ந்தெடுக்கலாமா?"
+      },
+      "hi": {
+        "title": "आर्बिट्रेशन की ढाल",
+        "subtitle": "विवाद शुरू होने से पहले ही रास्ता सिमट जाता है।",
+        "how": "विवाद दूसरे पक्ष द्वारा चुने गए निजी आर्बिट्रेशन में जाता है और दूसरों से जुड़ने का अधिकार भी चला जाता है। खर्च बढ़ सकता है।",
+        "spot": "बाध्यकारी आर्बिट्रेशन, एकमात्र आर्बिट्रेटर, सामूहिक कार्रवाई छोड़ना, लागू कानून का ज़िक्र नहीं।",
+        "counter": "क्या उपभोक्ता मंच का विकल्प रखें और तटस्थ मंच दोनों मिलकर चुनें?"
+      }
+    },
+    "reviewStatus": "native review pending"
+  },
+  {
+    "id": "liability-umbrella",
+    "slug": "liability-umbrella",
+    "docTypes": ["terms"],
+    "severity": "high",
+    "relatedRules": ["TERMS_LIABILITY_CAP"],
+    "example": "The Provider's total liability shall not exceed the fees paid in the previous month.",
+    "copy": {
+      "en": {
+        "title": "Liability umbrella",
+        "subtitle": "A tiny cap shelters the provider, not you.",
+        "how": "The most you can recover is one small month of fees, even if the service fails badly and your loss is much larger.",
+        "spot": "Total liability shall not exceed, aggregate liability, fees paid, consequential losses excluded.",
+        "counter": "Could we raise the cap for direct losses caused by the service?"
+      },
+      "ta": {
+        "title": "பொறுப்பு குடை",
+        "subtitle": "சிறிய வரம்பு வழங்குநரை காப்பாற்றும், உங்களை அல்ல.",
+        "how": "சேவை கடுமையாக தோல்வியடைந்தாலும் ஒரு மாத கட்டணம் வரை மட்டுமே மீட்க முடியும். உங்கள் இழப்பு அதை விட பெரியதாகலாம்.",
+        "spot": "மொத்த பொறுப்பு அதிகமாக இருக்காது, செலுத்திய கட்டணம் வரை, தொடர்புடைய இழப்புகள் விலக்கப்பட்டுள்ளன.",
+        "counter": "சேவையால் ஏற்பட்ட நேரடி இழப்பிற்கு பொறுப்பு வரம்பை உயர்த்தலாமா?"
+      },
+      "hi": {
+        "title": "ज़िम्मेदारी की छाता",
+        "subtitle": "छोटी सीमा प्रदाता को बचाती है, आपको नहीं।",
+        "how": "सेवा बुरी तरह फ़ेल होने पर भी आपको सिर्फ़ एक महीने के शुल्क तक मिल सकता है, जबकि नुकसान कहीं ज़्यादा हो।",
+        "spot": "कुल ज़िम्मेदारी इससे अधिक नहीं, भुगतान किए गए शुल्क तक, परिणामी हानि अपवर्जित।",
+        "counter": "क्या सेवा से हुए सीधे नुकसान के लिए सीमा बढ़ा सकते हैं?"
+      }
+    },
+    "reviewStatus": "native review pending"
+  },
+  {
+    "id": "probation-trapdoor",
+    "slug": "probation-trapdoor",
+    "docTypes": ["employment"],
+    "severity": "caution",
+    "relatedRules": ["EMP_PROBATION_EXTEND"],
+    "example": "The probation period may be extended at the discretion of the Company.",
+    "copy": {
+      "en": {
+        "title": "Probation trapdoor",
+        "subtitle": "The finish line keeps moving.",
+        "how": "Probation can be extended again and again without reasons. Benefits and job security stay uncertain for longer than you planned.",
+        "spot": "May be extended, at the discretion of the company, for such period as it deems fit.",
+        "counter": "Could we set a maximum probation period and require written reasons for any extension?"
+      },
+      "ta": {
+        "title": "பரீட்சார்த்த பொறி",
+        "subtitle": "இலக்கு நகர்ந்துகொண்டே இருக்கும்.",
+        "how": "பரீட்சார்த்த காலத்தை காரணம் இல்லாமல் மீண்டும் நீட்டிக்கலாம். சலுகைகளும் வேலை நிலைத்தன்மையும் நீண்ட காலம் உறுதியற்றதாக இருக்கும்.",
+        "spot": "நீட்டிக்கப்படலாம், நிறுவன விருப்பம், தகுந்ததாக கருதும் காலத்திற்கு.",
+        "counter": "அதிகபட்ச பரீட்சார்த்த காலம் நிர்ணயித்து, நீட்டிப்பிற்கு எழுத்து காரணம் கேட்கலாமா?"
+      },
+      "hi": {
+        "title": "प्रोबेशन का जाल",
+        "subtitle": "मंज़िल आगे सरकती रहती है।",
+        "how": "प्रोबेशन बिना कारण बार-बार बढ़ाया जा सकता है। सुविधाएँ और नौकरी की स्थिरता सोचे से ज़्यादा समय तक अनिश्चित रहती हैं।",
+        "spot": "बढ़ाया जा सकता है, कंपनी के विवेक पर, जितना उपयुक्त समझे।",
+        "counter": "क्या अधिकतम प्रोबेशन तय करें और बढ़ाने पर लिखित कारण दें?"
+      }
+    },
+    "reviewStatus": "native review pending"
+  },
+  {
+    "id": "ip-grab",
+    "slug": "ip-grab",
+    "docTypes": ["employment"],
+    "severity": "high",
+    "relatedRules": ["EMP_IP_OVERREACH"],
+    "example": "All intellectual property created by the Employee during or outside working hours shall belong to the Company.",
+    "copy": {
+      "en": {
+        "title": "IP grab",
+        "subtitle": "Your side project may not be yours anymore.",
+        "how": "The clause claims every idea you make, including work done off the clock. A personal project or creative work can be taken as company property.",
+        "spot": "All intellectual property, during or outside working hours, whether or not related to company business.",
+        "counter": "Could we limit this to work made for the company and exclude my personal projects?"
+      },
+      "ta": {
+        "title": "காப்புரிமை கைப்பற்றல்",
+        "subtitle": "உங்கள் தனிப்பட்ட திட்டம் உங்களுடையதாக இல்லாமல் போகலாம்.",
+        "how": "வேலை நேரத்திற்கு வெளியே உருவாக்கும் யோசனைகள் அனைத்தையும் இந்த விதி கோருகிறது. தனிப்பட்ட திட்டம் நிறுவன சொத்தாகலாம்.",
+        "spot": "அனைத்து அறிவுசார் சொத்து, வேலை நேரத்திலும் வெளியேயும், நிறுவனத்துடன் தொடர்பு இருந்தாலும் இல்லாவிட்டாலும்.",
+        "counter": "நிறுவனத்திற்காக செய்த பணிக்கு மட்டும் உரிமை வரையறுத்து, என் தனிப்பட்ட திட்டங்களை விலக்கலாமா?"
+      },
+      "hi": {
+        "title": "बौद्धिक संपत्ति पर कब़्ज़ा",
+        "subtitle": "आपका साइड प्रोजेक्ट आपका नहीं रह सकता।",
+        "how": "यह खंड ऑफ़िस समय के बाहर बने हर विचार पर हक जताता है। निजी प्रोजेक्ट या रचना कंपनी की संपत्ति बन सकती है।",
+        "spot": "सभी बौद्धिक संपत्ति, कार्य समय के दौरान या बाहर, कंपनी से संबंधित हो या नहीं।",
+        "counter": "क्या हक सिर्फ़ कंपनी के लिए किए काम तक सीमित करें और मेरे निजी प्रोजेक्ट हटा दें?"
+      }
+    },
+    "reviewStatus": "native review pending"
+  },
+  {
+    "id": "prepayment-penalty",
+    "slug": "prepayment-penalty",
+    "docTypes": ["loan"],
+    "severity": "critical",
+    "relatedRules": ["LOAN_PREPAYMENT_FEE_HIGH", "LOAN_DEFAULT_ACCELERATION", "LOAN_NO_PREPAYMENT_RIGHT"],
+    "example": "Prepayment of the loan shall attract a fee of 5 percent of the amount prepaid.",
+    "copy": {
+      "en": {
+        "title": "Prepayment penalty",
+        "subtitle": "You pay to get out of debt early.",
+        "how": "The loan has no clear right to prepay, a high fee if you try, and a clause that makes the full balance due after a missed payment.",
+        "spot": "Prepayment charges, not permitted before tenure, entire amount shall become due on default.",
+        "counter": "Could we add a prepayment right, remove the fee, and give a grace period before the full amount is due?"
+      },
+      "ta": {
+        "title": "முன்கூட்டிய திருப்பிச் செலுத்து தண்டம்",
+        "subtitle": "கடனை முன்னே அடைக்க நீங்கள் பணம் செலுத்துகிறீர்கள்.",
+        "how": "முன்கூட்டியே அடைக்கும் உரிமை தெளிவாக இல்லை. முயன்றால் அதிக கட்டணம். ஒரு தவணை தவறினால் மொத்த தொகை கோரப்படலாம்.",
+        "spot": "முன்கூட்டிய கட்டணம், காலத்திற்கு முன் அனுமதி இல்லை, தவறானால் மொத்த தொகை கோரப்படும்.",
+        "counter": "முன்கூட்டிய அடைப்பு உரிமை சேர்த்து, கட்டணம் நீக்கி, மொத்த தொகை கோருவதற்கு முன் அவகாசம் தரலாமா?"
+      },
+      "hi": {
+        "title": "प्रीपेमेंट का जुर्माना",
+        "subtitle": "कर्ज़ जल्दी चुकाने के लिए आपको पैसा देना पड़ता है।",
+        "how": "ऋण में जल्दी चुकाने का स्पष्ट अधिकार नहीं है, कोशिश करने पर भारी शुल्क है और एक किस्त चूकने पर पूरा बकाया मांगा जा सकता है।",
+        "spot": "प्रीपेमेंट शुल्क, अवधि से पहले अनुमति नहीं, डिफ़ॉल्ट पर पूरा ऋण देय।",
+        "counter": "क्या प्रीपेमेंट का अधिकार जोड़ें, शुल्क हटाएँ और पूरा पैसा मांगने से पहले समय दें?"
+      }
+    },
+    "reviewStatus": "native review pending"
+  },
+  {
+    "id": "document-hostage",
+    "slug": "document-hostage",
+    "docTypes": ["employment"],
+    "severity": "high",
+    "relatedRules": ["EMP_DOCUMENT_RETENTION"],
+    "example": "Original certificates and identity documents shall remain with the Company during employment.",
+    "copy": {
+      "en": {
+        "title": "Document hostage",
+        "subtitle": "Your own papers are not in your hands.",
+        "how": "The company keeps your original certificates or ID for the whole job. When you need them for something else, you may have to ask and wait.",
+        "spot": "Original documents retained, shall remain in custody, to be returned on receipt of clearance.",
+        "counter": "Could we keep copies instead and return the originals shortly after joining?"
+      },
+      "ta": {
+        "title": "ஆவண பணயம்",
+        "subtitle": "உங்கள் சொந்த காகிதங்கள் உங்களிடம் இல்லை.",
+        "how": "வேலை காலம் முழுவதும் அசல் சான்றிதழ்கள் அல்லது அடையாள ஆவணங்கள் நிறுவனத்திடம் இருக்கும். வேறு தேவைக்கு அவை கிடைக்க காத்திருக்க வேண்டும்.",
+        "spot": "அசல் ஆவணங்கள் வைத்திருப்பு, பாதுகாப்பில் இருக்கும், அனுமதி கிடைத்த பிறகு திரும்ப தரப்படும்.",
+        "counter": "அசலுக்கு பதில் நகல்கள் வைத்து, அசலை சேர்ந்த சிறிது காலத்தில் திரும்ப தரலாமா?"
+      },
+      "hi": {
+        "title": "दस्तावेज़ों की बंधक",
+        "subtitle": "आपके अपने कागज़ आपके हाथ में नहीं हैं।",
+        "how": "कंपनी पूरी नौकरी के दौरान असली प्रमाणपत्र या पहचान पत्र रखती है। दूसरे काम के लिए चाहिए तो माँगना और इंतज़ार करना पड़ता है।",
+        "spot": "मूल दस्तावेज़ सुरक्षित रहेंगे, कस्टडी में रहेंगे, क्लीयरेंस मिलने पर लौटाए जाएँगे।",
+        "counter": "क्या असली के बजाय प्रतियाँ रखें और असली जुड़ने के थोड़े समय बाद लौटा दें?"
+      }
+    },
+    "reviewStatus": "native review pending"
+  },
+  {
+    "id": "full-final-delay",
+    "slug": "full-final-delay",
+    "docTypes": ["employment"],
+    "severity": "high",
+    "relatedRules": ["EMP_FNF_DELAY"],
+    "example": "Full and final settlement shall be processed after completion of exit formalities.",
+    "copy": {
+      "en": {
+        "title": "Full and final delay",
+        "subtitle": "Your last salary waits with no clock attached.",
+        "how": "Final pay depends on exit formalities with no fixed date or written breakup. Money you earned can stay unpaid for months.",
+        "spot": "After completion of formalities, in due course, at the discretion of the company, no timeline.",
+        "counter": "Could we settle all dues within a fixed number of days with a written breakdown?"
+      },
+      "ta": {
+        "title": "இறுதி தீர்ப்பு தாமதம்",
+        "subtitle": "கடைசி சம்பளத்திற்கு காலம் நிர்ணயம் இல்லை.",
+        "how": "வெளியேற்ற நடைமுறைகள் முடிந்த பிறகு என்ன, உறுதி தேதி இல்லை, எழுத்து விவரமும் இல்லை. சம்பாதித்த பணம் மாதங்களாக கிடக்கலாம்.",
+        "spot": "நடைமுறைகள் முடிந்த பிறகு, ஏற்ற சமயத்தில், நிறுவன விருப்பம், காலவரையறை இல்லை.",
+        "counter": "நிர்ணயித்த நாட்களுக்குள் எழுத்து விவரத்துடன் அனைத்து பணத்தையும் தீர்க்கலாமா?"
+      },
+      "hi": {
+        "title": "फ़ाइनल सेटलमेंट की देरी",
+        "subtitle": "आख़िरी वेतन बिना किसी तय समय के रुका है।",
+        "how": "अंतिम भुगतान निकासी प्रक्रियाओं पर निर्भर है, न कोई तारीख न लिखित हिसाब। आपकी कमाई महीनों तक रुक सकती है।",
+        "spot": "प्रक्रियाएँ पूरी होने के बाद, उपयुक्त समय पर, कंपनी के विवेक से, कोई समय सीमा नहीं।",
+        "counter": "क्या तय दिनों के भीतर लिखित हिसाब के साथ सभी बकाया दी जा सकती हैं?"
+      }
+    },
+    "reviewStatus": "native review pending"
+  },
+  {
+    "id": "sublet-stranglehold",
+    "slug": "sublet-stranglehold",
+    "docTypes": ["rental"],
+    "severity": "caution",
+    "relatedRules": ["RENTAL_SUBLET_BAN"],
+    "example": "The tenant shall not sublet or permit any other person to occupy the premises.",
+    "copy": {
+      "en": {
+        "title": "Sublet stranglehold",
+        "subtitle": "No sharing, even when your plans change.",
+        "how": "A total ban means you keep paying full rent even if you must leave for a while. A short stay by a friend can also breach the lease.",
+        "spot": "Shall not sublet, permit any other person, without prior written consent.",
+        "counter": "Could we allow short stays with notice while I remain responsible for the flat?"
+      },
+      "ta": {
+        "title": "உபகுத்தளை இறுக்கம்",
+        "subtitle": "பகிர்ந்து கொள்ள முடியாது, திட்டம் மாறினாலும் கூட.",
+        "how": "முழு தடையால் சிறிது காலம் வெளியேற வேண்டும் என்றாலும் முழு வாடகை செலுத்த வேண்டும். நண்பர் தங்குவதும் விதி மீறலாகலாம்.",
+        "spot": "உபகுத்தளை செய்யக் கூடாது, வேறு யாரும் தங்க அனுமதிக்கக் கூடாது, முன் எழுத்து ஒப்புதல் இல்லாமல்.",
+        "counter": "குறுகிய காலம் தங்க அறிவிப்புடன் அனுமதித்து, வீட்டிற்கு நான் பொறுப்பாக இருக்கலாமா?"
+      },
+      "hi": {
+        "title": "सबलेट पर शिकंजा",
+        "subtitle": "साझा नहीं कर सकते, चाहे योजना बदल जाए।",
+        "how": "पूरी पाबंदी से थोड़े समय के लिए जाना हो तब भी पूरा किराया देना पड़ता है। दोस्त के ठहरने पर भी शर्त टूट सकती है।",
+        "spot": "सबलेट नहीं करेगा, किसी अन्य को नहीं रहने देगा, बिना पूर्व लिखित सहमति।",
+        "counter": "क्या थोड़े दिनों के ठहरने की अनुमति दे सकते हैं, ज़िम्मेदारी मेरी रहे?"
+      }
+    },
+    "reviewStatus": "native review pending"
+  },
+  {
+    "id": "utility-bill-drift",
+    "slug": "utility-bill-drift",
+    "docTypes": ["rental"],
+    "severity": "caution",
+    "relatedRules": ["RENTAL_UTILITY_CHARGES_VAGUE"],
+    "example": "Utility charges shall be payable by the tenant as determined by the Landlord.",
+    "copy": {
+      "en": {
+        "title": "Utility bill drift",
+        "subtitle": "A monthly cost with no visible meter.",
+        "how": "Utilities are billed at whatever the landlord decides, with no list or breakdown. The amount can drift upward without a clear way to check it.",
+        "spot": "As determined by the landlord, other charges, no separate meter, bill not provided.",
+        "counter": "Could we list the utilities I pay and share the actual bills each month?"
+      },
+      "ta": {
+        "title": "பயன்பாட்டு பில் நழுவல்",
+        "subtitle": "மாத செலவு, மீட்டர் தெரியாது.",
+        "how": "பயன்பாட்டு கட்டணங்கள் உரிமையாளர் முடிவுப்படி வசூலிக்கப்படுகின்றன. பட்டியலும் விவரமும் இல்லை. தொகை தெரியாமல் அதிகரிக்கலாம்.",
+        "spot": "உரிமையாளர் நிர்ணயித்த விதம், பிற கட்டணங்கள், தனி மீட்டர் இல்லை, பில் தரப்படவில்லை.",
+        "counter": "நான் செலுத்தும் பயன்பாட்டு கட்டணங்களை பட்டியலிட்டு, உண்மையான பில் மாதந்தோறும் பகிரலாமா?"
+      },
+      "hi": {
+        "title": "उपयोगिता बिल का बहाव",
+        "subtitle": "महीने का खर्च, मीटर दिखता नहीं।",
+        "how": "उपयोगिता शुल्क मकान मालिक की मर्ज़ी से वसूले जाते हैं, न सूची न ब्रेकअप। राशि बिना जाँच के बढ़ सकती है।",
+        "spot": "मकान मालिक द्वारा निर्धारित, अन्य शुल्क, अलग मीटर नहीं, बिल नहीं दिया जाता।",
+        "counter": "क्या मैं किन उपयोगिताओं का पैसा दूँ, यह सूची दें और हर महीने असली बिल साझा करें?"
+      }
+    },
+    "reviewStatus": "native review pending"
+  },
+  {
+    "id": "salary-clawback",
+    "slug": "salary-clawback",
+    "docTypes": ["employment"],
+    "severity": "high",
+    "relatedRules": ["EMP_SALARY_WITHHOLD", "EMP_CLAWBACK"],
+    "example": "The Company may recover any excess payment made to the Employee at any time.",
+    "copy": {
+      "en": {
+        "title": "Salary clawback",
+        "subtitle": "Paid today, taken back tomorrow.",
+        "how": "The company can withhold part of your pay or recover money already paid if it changes its calculation. A past payment can become a debt.",
+        "spot": "Recover any excess payment, hold back salary, unsatisfactory performance, at any time.",
+        "counter": "Could we limit recovery to clear errors and raise it within a short written notice period?"
+      },
+      "ta": {
+        "title": "சம்பள திரும்ப பெறல்",
+        "subtitle": "இன்று கிடைத்த பணம் நாளை பறிபோகலாம்.",
+        "how": "கணக்கு மாற்றம் காரணமாக சம்பளத்தை நிறுத்தவும், ஏற்கனவே செலுத்திய பணத்தை திரும்ப பெறவும் நிறுவனத்திற்கு உரிமை உள்ளது. பணம் கடனாகலாம்.",
+        "spot": "அதிகமாக செலுத்தியதை திரும்ப பெறலாம், சம்பளம் நிறுத்தி வைக்கலாம், திருப்தியற்ற செயல்திறன், எந்நேரமும்.",
+        "counter": "தெளிவான பிழைகளுக்கு மட்டும் திரும்ப பெறலாமா? குறுகிய எழுத்து அறிவிப்புக்குள் தெரிவிக்கலாமா?"
+      },
+      "hi": {
+        "title": "वेतन की वसूली",
+        "subtitle": "आज मिला पैसा कल वापस लिया जा सकता है।",
+        "how": "कंपनी हिसाब बदलकर वेतन रोक सकती है या पहले दिया पैसा वापस ले सकती है। पुराना भुगतान कर्ज़ बन सकता है।",
+        "spot": "अधिक भुगतान की वसूली, वेतन रोकना, असंतोषजनक प्रदर्शन, किसी भी समय।",
+        "counter": "क्या वसूली सिर्फ़ स्पष्ट गलती तक रखें और थोड़े दिनों की लिखित सूचना दें?"
+      }
+    },
+    "reviewStatus": "native review pending"
+  },
+  {
+    "id": "relocation-reroute",
+    "slug": "relocation-reroute",
+    "docTypes": ["employment"],
+    "severity": "caution",
+    "relatedRules": ["EMP_RELOCATION_TRANSFER"],
+    "example": "The Employee may be transferred to any location or role as required by the Company.",
+    "copy": {
+      "en": {
+        "title": "Relocation reroute",
+        "subtitle": "Your job location can change without asking.",
+        "how": "You can be sent to any city or role at the company's discretion. A sudden move can raise living costs and disturb family plans.",
+        "spot": "Any location, at the discretion of the company, as may be required, without consent.",
+        "counter": "Could we require written consent and advance notice before any location change?"
+      },
+      "ta": {
+        "title": "இடமாற்ற வழித் திருத்தம்",
+        "subtitle": "வேலை இடம் கேட்காமல் மாறலாம்.",
+        "how": "நிறுவனம் உங்களை எந்த நகரத்திற்கும் பதவிக்கும் அனுப்பலாம். சடுதி மாற்றம் வாழ்க்கை செலவை அதிகரிக்கும். குடும்பத் திட்டங்கள் பாதிக்கலாம்.",
+        "spot": "எந்த இடத்திற்கும், நிறுவன விருப்பம், தேவையான விதம், ஒப்புதல் இல்லாமல்.",
+        "counter": "இடம் மாற்றத்திற்கு முன் எழுத்து ஒப்புதலும் முன்னறிவிப்பும் தரலாமா?"
+      },
+      "hi": {
+        "title": "स्थानांतरण का मोड़",
+        "subtitle": "जगह बदलने के लिए आपसे पूछा नहीं जाता।",
+        "how": "कंपनी आपको किसी भी शहर या भूमिका में भेज सकती है। अचानक बदलाव से खर्च बढ़ता है और पारिवारिक योजनाएँ बिगड़ सकती हैं।",
+        "spot": "किसी भी स्थान पर, कंपनी के विवेक से, ज़रूरत के अनुसार, बिना सहमति।",
+        "counter": "क्या जगह बदलने से पहले लिखित सहमति और समय पर सूचना लें?"
+      }
+    },
+    "reviewStatus": "native review pending"
+  },
+  {
+    "id": "cancellation-maze",
+    "slug": "cancellation-maze",
+    "docTypes": ["terms"],
+    "severity": "high",
+    "relatedRules": ["TERMS_CANCEL_FRICTION", "TERMS_NON_REFUNDABLE", "TERMS_NO_CANCELLATION", "TERMS_NO_REFUND_TIMELINE"],
+    "example": "All fees are non-refundable and the subscription cannot be cancelled once purchased.",
+    "copy": {
+      "en": {
+        "title": "Cancellation maze",
+        "subtitle": "Hard to leave and harder to get money back.",
+        "how": "Cancelling takes several steps, fees are never refunded, and any approved refund has no deadline. The cost of leaving keeps growing.",
+        "spot": "Non-refundable, cannot be cancelled, contact support, refund processed in due course.",
+        "counter": "Could we allow one-click cancellation and a refund deadline for unused time?"
+      },
+      "ta": {
+        "title": "ரத்து செய்யும் சிக்கல் வலையம்",
+        "subtitle": "வெளியேற கடினம், பணம் திரும்புவதும் கடினம்.",
+        "how": "ரத்து செய்ய பல படிகள். கட்டணம் ஒருபோதும் திரும்பாது. ஒப்புக்கொண்ட பணத்திற்கும் தேதி இல்லை. செலவு தொடர்ந்து அதிகரிக்கும்.",
+        "spot": "திரும்பப்படாது, ரத்து செய்யக் கடினம், உதவி மையத்தை தொடர்பு கொள்ளவும், ஏற்ற சமயத்தில் பணம் தரப்படும்.",
+        "counter": "ஒரு கிளிக்கில் ரத்து செய்யலாமா? பயன்படுத்தாத காலத்திற்கு திரும்பும் தேதியும் நிர்ணயிக்கலாமா?"
+      },
+      "hi": {
+        "title": "कैंसल करने का जंगल",
+        "subtitle": "छोड़ना मुश्किल, पैसा वापस पाना और भी मुश्किल।",
+        "how": "कैंसल करने में कई चरण हैं, शुल्क कभी वापस नहीं मिलता और स्वीकृत रिफंड की कोई तारीख नहीं। जाने का खर्च बढ़ता जाता है।",
+        "spot": "गैर-रिफंडेबल, कैंसल नहीं हो सकता, सपोर्ट से संपर्क करें, रिफंड उपयुक्त समय पर।",
+        "counter": "क्या एक क्लिक से कैंसल हो और बचे समय का पैसा तय दिनों में लौटे?"
+      }
+    },
+    "reviewStatus": "native review pending"
+  },
+  {
+    "id": "loan-collateral-sweep",
+    "slug": "loan-collateral-sweep",
+    "docTypes": ["loan"],
+    "severity": "high",
+    "relatedRules": ["LOAN_COLLATERAL_SWEEP"],
+    "example": "The lender may set off amounts due from any account of the borrower.",
+    "copy": {
+      "en": {
+        "title": "Loan collateral sweep",
+        "subtitle": "One default can reach every account you hold.",
+        "how": "The lender can take money from any of your accounts, not only the assets named as security. Savings or salary funds may be pulled in.",
+        "spot": "Set off, any account, all monies, collateral including future accounts, at the lender's discretion.",
+        "counter": "Could we limit the claim to the assets listed in the loan schedule?"
+      },
+      "ta": {
+        "title": "கடன் அடமான சேகரிப்பு",
+        "subtitle": "ஒரு தவறு அனைத்து கணக்குகளையும் தொடலாம்.",
+        "how": "கடன் வழங்குநர் அடமானம் கொடுத்த சொத்துக்கள் மட்டுமல்ல, உங்கள் எந்த கணக்கிலும் உள்ள பணத்தை கோரலாம். சேமிப்பும் சம்பளமும் ஆபத்தில் இருக்கலாம்.",
+        "spot": "ஈடு செய்தல், எந்த கணக்கும், அனைத்து தொகைகள், எதிர்கால கணக்குகள் உட்பட, வழங்குநர் விருப்பம்.",
+        "counter": "கோரிக்கையை கடன் அட்டவணையில் பட்டியலிடப்பட்ட சொத்துக்களுக்கு மட்டும் வரையறுக்கலாமா?"
+      },
+      "hi": {
+        "title": "ऋण गिरवी की लूट",
+        "subtitle": "एक चूक आपके हर खाते तक पहुँच सकती है।",
+        "how": "ऋणदाता सिर्फ़ गिरवी दी संपत्ति नहीं, आपके किसी भी खाते का पैसा ले सकता है। बचत और वेतन का पैसा जोखिम में पड़ सकता है।",
+        "spot": "सेट-ऑफ़, कोई भी खाता, सभी राशियाँ, भविष्य के खाते सहित, ऋणदाता के विवेक से।",
+        "counter": "क्या दावा सिर्फ़ ऋण सूची की संपत्तियों तक सीमित कर सकते हैं?"
+      }
+    },
+    "reviewStatus": "native review pending"
+  }
+]
